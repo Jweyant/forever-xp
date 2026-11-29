@@ -57,4 +57,4 @@ Examples:
 - Icefury Wand (7514): sp_frost 0 here, 9 in wowsims
 - Phantom Blade (7961): dps 32.9 here, 32.5 in wowsims
 
-Sources: cmangos 04bc476, AtlasLoot 8e99341, opendata 4f68475, wowsims 747b712, Questie 01902c6
+Sources: cmangos 04bc476, AtlasLoot 8e99341, opendata 4f68475, wowsims 0b9749a, Questie 46d104c
