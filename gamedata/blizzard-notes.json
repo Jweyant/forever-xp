@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02",
- "blue_seen": "2026-12-01T21:58:48Z",
+ "updated": "2026-12-03",
+ "blue_seen": "2026-12-03T18:02:05Z",
  "sources": [
   {
    "id": 2360696,
@@ -83,13 +83,21 @@
  ],
  "announcements": [
   {
+   "id": 2437758,
+   "date": "2026-12-03",
+   "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. @Joardee",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-e280aajoardee/2437758",
+   "category": "General Discussion",
+   "kind": "Forum post"
+  },
+  {
    "id": 2429074,
    "date": "2026-11-25",
    "title": "Alterac Valley Adjustments - November 25",
    "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074",
    "category": "General Discussion",
    "kind": "Forum post",
-   "excerpt": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustme…"
+   "excerpt": "We've seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we've made some adjustments…"
   },
   {
    "id": 2429007,
@@ -98,7 +106,7 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
    "category": "General Discussion",
    "kind": "Forum post",
-   "excerpt": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0…"
+   "excerpt": "With changes that are now live, we've adjusted Druid talents to improve the talent flow and experience for players as they're leveling up Balance. Clas…"
   },
   {
    "id": 2422535,
