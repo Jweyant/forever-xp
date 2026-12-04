@@ -982,16 +982,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,5206,Marauders of Darrowshire,60,50,6600,3400,3.2,3125,Carlin Redpath,71.7,50.04,Carlin Redpath,1423,71.7,50.04,"[5168, 5181]",5941,,no location: Resonating Skull
 1423,9033,Echoes of War,60,60,9950,7934,6.5,2751,Commander Eligor Dawnbringer,71.72,48.59,Commander Eligor Dawnbringer,1423,71.72,48.59,"[9121, 9122, 9123]",9229,elite,no location: Deathknight Captain; no location: Venom Stalker; no location: Living Monstrosity; no location: Stoneskin Gargoyle
 1423,84319,Oh No Ye Don't!,58,54,6200,692,2.9,2396,Orthas,53.44,58.53,Orthas,1423,53.44,58.53,[84318],,,
-1423,9022,Anthion's Parting Words,60,58,9950,2274,5.6,2194,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
-1423,8957,Anthion's Parting Words,60,58,9950,2240,5.6,2188,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
-1423,9019,Anthion's Parting Words,60,58,9950,2242,5.6,2188,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,9020,Anthion's Parting Words,60,58,9950,2242,5.6,2188,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,9017,Anthion's Parting Words,60,58,9950,2208,5.6,2182,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,9021,Anthion's Parting Words,60,58,9950,2208,5.6,2182,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
-1423,9016,Anthion's Parting Words,60,58,9950,2174,5.6,2176,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
 1423,5529,Plagued Hatchlings,58,55,6200,7260,6.2,2171,Betina Bigglezink,71.66,49.94,Betina Bigglezink,1423,71.66,49.94,,5582,,no location: Plagued Hatchling
 1423,5513,Mantles of the Dawn,60,55,6600,6800,6.2,2161,Quartermaster Miranda Breechlock,71.79,50.25,Quartermaster Miranda Breechlock,1423,71.79,50.25,,,,no location: Argent Dawn Valor Token
-1423,9018,Anthion's Parting Words,60,58,9950,1988,5.6,2143,Anthion Harmon,26.11,11.3,Mokvar,1454,34.95,38.29,[9015],9032,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,5282,The Restless Souls,60,55,8300,0,4.7,1766,Egan,11.36,26.6,Egan,1423,11.36,26.6,[5281],,,no location: Restless Soul
 1423,84330,A Wee Bit O' Necromancy,59,54,6400,770,4.1,1759,Orthas,53.44,58.53,Rotting Dwarf Corpse,1423,23.05,73.52,,,,no location: Necrotic Runestone
 1423,5846,Of Love and Family,58,52,6200,0,3.7,1678,Tirion Fordring,5.16,35.57,Artist Renfray,1422,65.77,75.37,[5845],5848,,
@@ -999,16 +991,16 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,5211,Defenders of Darrowshire,55,50,5650,5430,6.7,1663,Carlin Redpath,71.7,50.04,Carlin Redpath,1423,71.7,50.04,,,,
 1423,97186,Manna-Enriched Horse Feed,60,60,6600,13600,12.2,1656,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,,,,no location: Enriched Manna Biscuit
 1423,6026,That's Asking A Lot,58,54,6200,12540,11.6,1616,Smokey LaRue,70.88,48.43,Smokey LaRue,1423,70.88,48.43,,6041,,no location: Thorium Bar; no location: Golden Rod; no location: Hi-Explosive Bomb; no location: Unstable Trigger
-1423,97413,Anthion's Parting Words,60,58,6600,2340,5.6,1605,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
-1423,84194,Anthion's Parting Words,60,58,6600,2274,5.6,1593,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
+1423,97413,Anthion's Parting Words,60,58,6600,2340,5.6,1605,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
+1423,84194,Anthion's Parting Words,60,58,6600,2274,5.6,1593,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
 1423,97988,Orgrimmar's Windshapers,57,53,6000,0,3.8,1591,Adon,50.92,11.48,Corswyn Aseril,1454,38.1,39.01,[98109],,,
-1423,84190,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,84191,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,84192,Anthion's Parting Words,60,58,6600,2240,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
-1423,84188,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,84193,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
-1423,84187,Anthion's Parting Words,60,58,6600,2174,5.6,1575,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
-1423,84189,Anthion's Parting Words,60,58,6600,1988,5.6,1541,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,,,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
+1423,84190,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
+1423,84191,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
+1423,84192,Anthion's Parting Words,60,58,6600,2240,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
+1423,84188,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
+1423,84193,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
+1423,84187,Anthion's Parting Words,60,58,6600,2174,5.6,1575,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
+1423,84189,Anthion's Parting Words,60,58,6600,1988,5.6,1541,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,5544,Carrion Grubbage,56,52,5800,9600,10.3,1497,Tirion Fordring,5.16,35.57,Tirion Fordring,1423,5.16,35.57,,,,
 1423,8947,Anthion's Strange Request,60,58,6600,20400,18.2,1484,Anthion Harmon,26.11,11.3,Anthion Harmon,1423,26.11,11.3,[8946],8948,,no location: Dark Iron Bar; no location: Enchanted Leather; no location: Mooncloth; no location: Cured Rugged Hide
 1423,9121,The Dread Citadel - Naxxramas,60,60,6600,1964,5.8,1474,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9033,,no location: Nexus Crystal
@@ -1050,14 +1042,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,6024,Hameya's Plea,60,54,6600,714,12.4,589,Torn Scroll,22.9,72.96,Mound of Dirt,1423,23.58,73.79,,,,
 1423,6147,Return to Nathanos,60,56,3300,0,5.7,584,Crusader Lord Valdelmar,75.21,71.17,Nathanos Blightcaller,1423,22.23,63.51,[6146],6148,,
 1423,9239,Glacial Gloves,60,60,6600,1208,13.6,573,Craftsman Wilhelm,71.24,49.9,Craftsman Wilhelm,1423,71.24,49.9,[9233],,elite,no location: Frozen Rune; no location: Bolt of Runecloth
-1423,8954,Anthion's Parting Words,60,58,9950,2340,22.3,551,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
-1423,8959,Anthion's Parting Words,60,58,9950,2274,22.3,548,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
-1423,8955,Anthion's Parting Words,60,58,9950,2242,22.3,546,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,8956,Anthion's Parting Words,60,58,9950,2242,22.3,546,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,8952,Anthion's Parting Words,60,58,9950,2208,22.3,545,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,8958,Anthion's Parting Words,60,58,9950,2208,22.3,545,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
-1423,8951,Anthion's Parting Words,60,58,9950,2174,22.3,543,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
-1423,8953,Anthion's Parting Words,60,58,9950,1988,22.3,535,Anthion Harmon,26.11,11.3,Deliana,1455,43.53,52.64,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,9237,Glacial Cloak,60,60,6600,604,13.6,528,Craftsman Wilhelm,71.24,49.9,Craftsman Wilhelm,1423,71.24,49.9,[9233],,elite,no location: Frozen Rune; no location: Bolt of Runecloth
 1423,9153,Under the Shadow,60,50,6600,0,12.6,522,Commander Thomas Helleran,71.15,50.61,Commander Thomas Helleran,1423,71.15,50.61,,,,
 1423,6041,"When Smokey Sings, I Get Violent",58,54,6200,0,12.1,514,Smokey LaRue,70.88,48.43,Smokey LaRue,1423,70.88,48.43,[6026],,,
@@ -1066,13 +1050,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,6021,Zaeldarr the Outcast,55,50,4200,660,10.7,452,Caretaker Alen,69.93,53.72,Caretaker Alen,1423,69.93,53.72,,,,
 1423,9126,Bonescythe Digs,60,55,6600,2220,19.5,452,Rohan the Assassin,71.62,48.91,Rohan the Assassin,1423,71.62,48.91,,9127,elite,
 1423,9128,The Elemental Equation,60,55,6600,2220,20.6,428,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9129,elite,
-1423,84182,Anthion's Parting Words,60,58,6600,2340,22.3,400,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
-1423,84186,Anthion's Parting Words,60,58,6600,2274,22.3,397,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
-1423,84183,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,84184,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,84180,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,84179,Anthion's Parting Words,60,58,6600,2174,22.3,393,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
-1423,84181,Anthion's Parting Words,60,58,6600,1988,22.3,385,Anthion Harmon,26.11,11.3,Deliana,1426,58.07,29.54,,,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
+1423,84182,Anthion's Parting Words,60,58,6600,2340,22.3,400,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
+1423,84186,Anthion's Parting Words,60,58,6600,2274,22.3,397,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
+1423,84183,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
+1423,84184,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
+1423,97449,Anthion's Parting Words,60,58,6600,2240,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
+1423,84180,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
+1423,84185,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
+1423,84179,Anthion's Parting Words,60,58,6600,2174,22.3,393,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
+1423,84181,Anthion's Parting Words,60,58,6600,1988,22.3,385,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,9665,Bolstering Our Defenses,60,55,6600,0,18.9,349,Emmisary Gormok,70.37,47.94,Emmisary Gormok,1423,70.37,47.94,,,elite,
 1423,9664,Establishing New Outposts,60,55,6600,0,19.1,345,Emmisary Whitebeard,71.51,49.66,Emmisary Whitebeard,1423,71.51,49.66,,,elite,
 1423,5941,Return to Chromie,60,50,3300,0,10.1,328,Carlin Redpath,71.7,50.04,Chromie,1422,39.46,66.76,[5206],5721,,
@@ -1237,20 +1223,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1426,8653,Goldwell the Elder,60,1,6600,0,0.2,13200,Elder Goldwell,46.82,51.61,Elder Goldwell,1426,46.82,51.61,,,,
 1426,99207,Swift as the Wind,60,60,6600,0,0.7,9240,Binjy Featherwhistle,49.15,48.13,Milli Featherwhistle,1426,49.13,47.95,,,,
 1426,99209,Swift as the Wind,60,60,6600,0,0.8,8779,Ultham Ironhorn,63.94,50.1,Veron Amberstill,1426,63.47,50.56,,,,
-1426,97448,Just Compensation,60,58,9950,1090,1.4,7886,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Cord of Elements; no location: Gauntlets of Elements
 1426,4126,Hurley Blackbreath,55,50,5650,560,0.8,7762,Ragnar Thunderbrew,46.83,52.36,Ragnar Thunderbrew,1426,46.83,52.36,,,,no location: Lost Thunderbrew Recipe
 1426,99212,An Epic Ride,60,60,6600,0,1.1,5867,Milli Featherwhistle,49.13,47.95,Milli Featherwhistle,1426,49.13,47.95,,,,
-1426,84195,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Wildheart Cowl; no location: Wildheart Vest
-1426,84196,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Beaststalker's Cap; no location: Beaststalker's Tunic
-1426,84200,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Shadowcraft Cap; no location: Shadowcraft Tunic
-1426,84202,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Helm of Valor; no location: Breastplate of Valor
-1426,84170,Just Compensation,60,58,6600,1352,1.4,5680,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Belt of Valor; no location: Gauntlets of Valor
-1426,84169,Just Compensation,60,58,6600,1284,1.4,5631,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Dreadmist Belt; no location: Dreadmist Wraps
-1426,84165,Just Compensation,60,58,6600,1132,1.4,5523,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Magister's Belt; no location: Magister's Gloves
-1426,84167,Just Compensation,60,58,6600,1090,1.4,5493,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Devout Belt; no location: Devout Gloves
-1426,84164,Just Compensation,60,58,6600,1056,1.4,5469,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
-1426,84168,Just Compensation,60,58,6600,980,1.4,5414,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
-1426,84163,Just Compensation,60,58,6600,904,1.4,5360,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Wildheart Belt; no location: Wildheart Gloves
 1426,99210,An Epic Ride,60,60,6600,0,1.3,4959,Veron Amberstill,63.47,50.56,Veron Amberstill,1426,63.47,50.56,,,,
 1426,97188,Learning to Ride,40,40,3150,288,0.7,4813,Binjy Featherwhistle,49.15,48.13,Milli Featherwhistle,1426,49.13,47.95,,,,Binjy Featherwhistle level 50
 1426,1806,The Test of Righteousness,22,20,2200,0,0.2,4400,Jordan Stilwell,52.49,36.92,Jordan Stilwell,1426,52.49,36.92,[1654],,,
@@ -1264,15 +1238,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1426,314,Protecting the Herd,12,6,910,200,1.4,791,Rudra Amberstill,63.08,49.85,Rudra Amberstill,1426,63.08,49.85,,,,
 1426,94818,Contingency Plan,20,20,390,0,0.2,780,High Priestess Mims,55.05,22.38,High Priestess Mims,1426,55.05,22.38,,,,
 1426,6064,Taming the Beast,10,10,840,60,1.2,748,Grif Wildheart,45.81,53.04,Grif Wildheart,1426,45.81,53.04,,6084,,
-1426,84148,An Earnest Proposition,60,58,6600,5210,16.9,697,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Beaststalker's Bindings
-1426,97447,An Earnest Proposition,60,58,6600,5210,16.9,697,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Bindings of Elements
-1426,84147,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Wildheart Bracers
-1426,84150,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Lightforge Bracers
-1426,84151,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Devout Bracers
 1426,99161,Rime's Wrath,8,5,700,168,1.3,687,Father Gavin,57.73,44.88,Father Gavin,1426,57.73,44.88,[99160],,,
-1426,84149,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Magister's Bindings
-1426,84153,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Dreadmist Bracers
-1426,84154,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Bracers of Valor
 1426,312,Tundra MacGrann's Stolen Stash,12,7,910,0,1.4,671,Tundra MacGrann,34.57,51.65,Tundra MacGrann,1426,34.57,51.65,,,,
 1426,8860,New Year Celebrations!,60,1,6600,0,10.0,662,Wonderform Operator,53.16,35.62,Innkeeper Allison,1453,60.39,75.27,,,,
 1426,94375,Call of Earth,4,4,445,0,0.8,576,Minor Manifestation of Earth,24.84,61.86,Teo Hammerstorm,1426,28.79,66.18,[94374],,,
@@ -1293,7 +1259,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1426,94817,Confounding Flash,10,10,210,0,0.2,420,High Priestess Mims,55.05,22.38,High Priestess Mims,1426,55.05,22.38,,,,
 1426,99160,Rime's Wrath,8,5,530,840,3.3,419,Father Gavin,57.73,44.88,Father Gavin,1426,57.73,44.88,[99159],99161,,
 1426,95214,Stolen Blasting Powder,10,7,840,3008,10.4,369,Quarrymaster Thesten,69.16,54.8,Quarrymaster Thesten,1426,69.16,54.8,[95213],,,
-1426,84152,An Earnest Proposition,60,58,6600,5058,32.0,365,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,
 1426,96046,Camping 101: Mining,6,4,270,84,1.0,361,Eric Brighthammer,46.7,53.94,Yarr Hammerstone,1426,50.01,50.31,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Yarr Hammerstone level 10
 1426,2926,Gnogaine,27,20,2200,350,7.1,360,Ozzie Togglevolt,45.89,49.39,Ozzie Togglevolt,1426,45.89,49.39,,2962,,
 1426,320,Return to Bellowfiz,8,2,880,0,2.5,357,Rejold Barleybrew,30.19,45.73,Pilot Bellowfiz,1426,49.43,48.41,[319],,,
@@ -1321,7 +1286,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1426,98319,Secure the Mountain,8,4,350,64,1.7,245,Mountaineer Gretchen,44.1,57.07,Mountaineer Gretchen,1426,44.1,57.07,[98322],98323,,
 1426,183,The Boar Hunter,3,1,250,684,3.9,241,Talin Keeneye,22.6,71.43,Talin Keeneye,1426,22.6,71.43,,,,
 1426,3364,Scalding Mornbrew Delivery,5,4,225,0,1.1,210,Nori Pridedrift,24.98,75.96,Durnan Furcutter,1426,28.77,66.37,,3365,,
-1426,84166,Just Compensation,60,58,6600,1208,37.4,209,Deliana,58.07,29.54,Deliana,1426,58.07,29.54,,,,no location: Lightforge Gauntlets
 1426,2239,Onin's Report,10,10,840,0,4.5,185,Onin MacHammar,25.16,44.45,Hulfdan Blackbeard,1455,51.96,14.84,[2238],,,
 1426,233,Coldridge Valley Mail Delivery,3,1,190,0,1.1,179,Sten Stoutarm,29.93,71.2,Talin Keeneye,1426,22.6,71.43,[179],234,,
 1426,170,A New Threat,2,1,170,624,4.5,177,Balir Frosthammer,29.71,71.25,Balir Frosthammer,1426,29.71,71.25,[179],,,
@@ -2876,7 +2840,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1446,2865,Scarab Shells,45,40,3900,2910,3.2,2128,Tran'rek,51.57,26.76,Tran'rek,1446,51.57,26.76,,,,no location: Uncracked Scarab Shell
 1446,97534,Gritty Business,45,40,2900,0,1.5,1990,Quinn,51.12,27.88,Quinn,1446,51.12,27.88,,,,
 1446,8577,"Stewvul, Ex-B.F.F.",60,60,6600,0,3.8,1750,Narain Soothfancy,65.24,18.58,Inconspicuous Crate,1421,46.19,86.68,[8576],8578,elite,
-1446,8977,Return to Deliana,60,58,6600,0,3.8,1750,Mux Manascrambler,52.47,27.23,Deliana,1455,43.53,52.64,[8928],8937,,
+1446,8977,Return to Deliana,60,58,6600,0,3.8,1750,Mux Manascrambler,52.47,27.23,Deliana,1455,43.56,52.65,[8928],84170,,
 1446,7653,Imperial Plate Belt,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,7655,Imperial Plate Bracer,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,7659,Imperial Plate Shoulders,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
@@ -2937,7 +2901,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1446,8599,Love Song for Narain,60,60,3300,0,8.7,378,Meridith the Mermaiden,59.43,96.05,Narain Soothfancy,1446,65.24,18.58,,,elite,
 1446,1189,Safety First,41,29,820,0,2.5,330,Shreev,50.96,27.24,Razzeric,1441,80.33,76.09,[1188],,,
 1446,3042,Troll Temper,45,40,3900,0,12.2,320,Trenton Lighthammer,51.41,28.75,Trenton Lighthammer,1446,51.41,28.75,,,,no location: Troll Temper
-1446,8978,Return to Mokvar,60,58,6600,0,21.7,304,Mux Manascrambler,52.47,27.23,Mokvar,1454,34.95,38.29,[8928],,,
+1446,8978,Return to Mokvar,60,58,6600,0,21.7,303,Mux Manascrambler,52.47,27.23,Mokvar,1454,34.96,38.26,[8928],,,
 1446,8924,Hunting for Ectoplasm,60,58,6600,14448,72.5,290,Mux Manascrambler,52.47,27.23,Mux Manascrambler,1446,52.47,27.23,[8921],8925,,
 1446,8584,Never Ask Me About My Business,60,60,660,0,2.5,262,Narain Soothfancy,65.24,18.58,Dirge Quikcleave,1446,52.63,28.11,[8576],8585,elite,
 1446,32,Rise of the Silithid,48,39,5450,0,21.7,252,Senior Surveyor Fizzledowser,50.21,27.48,Zilzibin Drumlore,1454,56.26,46.68,[113],,,
@@ -3622,45 +3586,35 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,6984,A Smokywood Pastures' Thank You!,60,30,4950,0,0.3,9900,Kaymard Copperpinch,53.33,66.49,Great-father Winter,1454,52.49,69.18,[6983],,,
 1454,7668,The Darkreaver Menace,60,58,6600,780,0.8,9225,Sagorne Creststrider,38.66,35.92,Sagorne Creststrider,1454,38.66,35.92,[7667],,,no location: Darkreaver's Head
 1454,99204,Swift as the Wind,60,60,6600,0,0.7,9177,Kildar,69.41,13.1,Ogunaro Wolfrunner,1454,69.38,12.24,,,,
-1454,8944,Just Compensation,60,58,9950,1352,1.4,8073,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Belt of Valor; no location: Gauntlets of Valor
-1454,8943,Just Compensation,60,58,9950,1284,1.4,8024,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Dreadmist Belt; no location: Dreadmist Wraps
-1454,8939,Just Compensation,60,58,9950,1132,1.4,7916,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Magister's Belt; no location: Magister's Gloves
 1454,7784,The Lord of Blackrock,60,60,9950,0,1.3,7896,Thrall,31.73,37.82,High Overlord Saurfang,1454,50.95,75.7,[7783],,,
-1454,8940,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Devout Belt; no location: Devout Gloves
-1454,8942,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Cord of Elements; no location: Gauntlets of Elements
-1454,84174,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Devout Belt; no location: Devout Gloves
-1454,8938,Just Compensation,60,58,9950,1056,1.4,7861,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
+1454,84174,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Devout Belt; no location: Devout Gloves
 1454,7491,For All To See,60,60,9950,0,1.3,7826,Thrall,31.73,37.82,Overlord Runthak,1454,51.71,75.46,[7490],7493,,
-1454,8941,Just Compensation,60,58,9950,980,1.4,7807,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
-1454,84175,Just Compensation,60,58,9950,980,1.4,7807,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
-1454,8927,Just Compensation,60,58,9950,904,1.4,7753,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8978],8930,,no location: Wildheart Belt; no location: Wildheart Gloves
+1454,84175,Just Compensation,60,58,9950,980,1.4,7807,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
 1454,96376,State Secrets,53,48,5250,610,0.8,7325,Nazgrel,32.3,35.75,Nazgrel,1454,32.3,35.75,[96337],,,no location: Document Box
 1454,99215,An Epic Ride,60,60,6600,0,1.1,5820,Ogunaro Wolfrunner,69.38,12.24,Ogunaro Wolfrunner,1454,69.38,12.24,,,,
-1454,84203,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Wildheart Cowl; no location: Wildheart Vest
-1454,84208,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Coif of Elements; no location: Vest of Elements
-1454,84210,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Helm of Valor; no location: Breastplate of Valor
-1454,84178,Just Compensation,60,58,6600,1352,1.4,5680,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Belt of Valor; no location: Gauntlets of Valor
-1454,84177,Just Compensation,60,58,6600,1284,1.4,5631,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Dreadmist Belt; no location: Dreadmist Wraps
-1454,84173,Just Compensation,60,58,6600,1132,1.4,5523,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Magister's Belt; no location: Magister's Gloves
-1454,84176,Just Compensation,60,58,6600,1090,1.4,5493,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Cord of Elements; no location: Gauntlets of Elements
-1454,84172,Just Compensation,60,58,6600,1056,1.4,5469,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
-1454,84171,Just Compensation,60,58,6600,904,1.4,5360,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Wildheart Belt; no location: Wildheart Gloves
+1454,84203,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Wildheart Cowl; no location: Wildheart Vest
+1454,84204,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Beaststalker's Cap; no location: Beaststalker's Tunic
+1454,84205,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Magister's Crown; no location: Magister's Robes
+1454,84206,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Devout Crown; no location: Devout Robe
+1454,84207,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Shadowcraft Cap; no location: Shadowcraft Tunic
+1454,84208,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Coif of Elements; no location: Vest of Elements
+1454,84209,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Dreadmist Mask; no location: Dreadmist Robe
+1454,84210,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Helm of Valor; no location: Breastplate of Valor
+1454,97414,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Lightforge Helm; no location: Lightforge Breastplate
+1454,84178,Just Compensation,60,58,6600,1352,1.4,5680,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Belt of Valor; no location: Gauntlets of Valor
+1454,84177,Just Compensation,60,58,6600,1284,1.4,5631,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Dreadmist Belt; no location: Dreadmist Wraps
+1454,84173,Just Compensation,60,58,6600,1132,1.4,5523,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Magister's Belt; no location: Magister's Gloves
+1454,84176,Just Compensation,60,58,6600,1090,1.4,5493,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Cord of Elements; no location: Gauntlets of Elements
+1454,84172,Just Compensation,60,58,6600,1056,1.4,5469,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
+1454,84171,Just Compensation,60,58,6600,904,1.4,5360,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Wildheart Belt; no location: Wildheart Gloves
 1454,2284,"Necklace Recovery, Take 2",41,37,2450,0,0.2,4900,Dran Droffers,59.49,36.57,Remains of a Paladin,,,,[2283],2318,,
 1454,97194,Learning to Ride,40,40,3150,288,0.7,4780,Kildar,69.41,13.1,Ogunaro Wolfrunner,1454,69.38,12.24,,,,Kildar level 50
 1454,7541,Service to the Horde,40,30,1950,0,0.2,3900,Zor Lonetree,38.93,38.4,Zor Lonetree,1454,38.93,38.4,[1262],,,
 1454,95697,Changing Tastes,31,24,2500,390,0.8,3612,Borstan,57.2,53.32,Borstan,1454,57.2,53.32,,,,no location: Thicket Raptor Meat
-1454,9032,Bodley's Unfortunate Fate,60,58,1650,0,0.2,3300,Mokvar,34.95,38.29,Bodley,,,,"[8957, 9016, 9017, 9018, 9019, 9020, 9021, 9022]",8961,,
+1454,8960,Bodley's Unfortunate Fate,60,58,1650,0,0.2,3300,Mokvar,34.96,38.26,Bodley,,,,"[84179, 84180, 84181, 84182, 84183, 84184, 84185, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84193, 84194, 97413, 97449]",8961,,
 1454,2841,Rig Wars,35,25,2750,430,1.0,3290,Nogg,75.99,25.41,Nogg,1454,75.99,25.41,,,,no location: Rig Blueprints; no location: Thermaplugg's Safe Combination
 1454,5502,A Warden of the Horde,60,10,1650,680,0.8,2871,Orcish Orphan,70.92,25.62,Orphan Matron Battlewail,1454,70.72,25.19,"[915, 925]",,,no location: Orcish Orphan Whistle
 1454,3924,Samophlange Manual,19,10,1800,270,0.8,2588,Rilli Greasygob,76.52,24.41,Rilli Greasygob,1454,76.52,24.41,[3923],,,no location: Samophlange Manual
-1454,9007,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Wildheart Cowl; no location: Wildheart Vest
-1454,9008,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Beaststalker's Cap; no location: Beaststalker's Tunic
-1454,9009,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Devout Crown; no location: Devout Robe
-1454,9010,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Shadowcraft Cap; no location: Shadowcraft Tunic
-1454,9011,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Coif of Elements; no location: Vest of Elements
-1454,9012,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Dreadmist Mask; no location: Dreadmist Robe
-1454,9013,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Helm of Valor; no location: Breastplate of Valor
-1454,9014,Saving the Best for Last,60,58,1650,1528,1.4,2270,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,[8998],,,no location: Magister's Crown; no location: Magister's Robes
 1454,96994,Your First Riding Wolf,40,40,3150,0,1.5,2172,Ogunaro Wolfrunner,69.38,12.24,Ogunaro Wolfrunner,1454,69.38,12.24,,,,
 1454,8588,The Horde Needs Heavy Leather!,60,1,6600,6800,6.2,2161,Skinner Jamani,36.0,73.4,Skinner Jamani,1454,36.0,73.4,,8589,,no location: Heavy Leather
 1454,8590,The Horde Needs Thick Leather!,60,1,6600,6800,6.2,2161,Sergeant Umala,34.0,72.7,Sergeant Umala,1454,34.0,72.7,,8591,,no location: Thick Leather
@@ -3669,7 +3623,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,5761,Slaying the Beast,16,9,1150,252,0.8,1752,Neeru Fireblade,49.47,50.59,Neeru Fireblade,1454,49.47,50.59,,,,no location: Taragaman the Hungerer's Heart
 1454,7241,In Defense of Frostwolf,60,51,6600,0,3.8,1750,Frostwolf Ambassador Rokhstrom,49.61,71.19,Warmaster Laggrond,1416,62.27,58.89,,7161,elite,
 1454,8900,"Dearest Elenia,",60,1,6600,0,3.8,1750,Orok Deathbane,51.29,70.19,Elenia Haydon,1458,66.93,45.24,,8979,,
-1454,8930,In Search of Anthion,60,58,6600,0,3.8,1750,Mokvar,34.95,38.29,Anthion Harmon,1423,26.11,11.3,"[8927, 8938, 8939, 8940, 8941, 8942, 8943, 8944]",8945,,
+1454,8930,In Search of Anthion,60,58,6600,0,3.8,1750,Mokvar,34.96,38.26,Anthion Harmon,1423,26.11,11.3,"[84171, 84172, 84173, 84174, 84175, 84176, 84177, 84178, 97412]",8945,,
 1454,79483,Stolen Winter Veil Treats,60,25,6600,0,3.8,1750,Kaymard Copperpinch,53.2,66.4,Strange Snowman,1416,35.4,72.4,,,,
 1454,97177,Acts of Mercy,60,60,6600,0,3.8,1750,Zayus,35.72,86.9,Danitha Morr,1420,22.09,44.66,,,,
 1454,5730,Hidden Enemies,16,9,1450,0,0.9,1692,Neeru Fireblade,49.47,50.59,Thrall,1454,31.73,37.82,[5729],,,
@@ -3700,7 +3654,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,4002,The Eastern Kingdom,54,48,540,0,0.2,1080,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,[4001],4003,,
 1454,91548,Vek'zol,55,44,7050,660,7.9,971,Zevrost,48.47,45.43,Zevrost,1454,48.47,45.43,[91547],,,
 1454,6566,What the Wind Carries,60,55,660,0,0.7,941,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,[4974],6567,,
-1454,97412,Just Compensation,60,58,6600,1208,8.5,914,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Lightforge Gauntlets
+1454,97412,Just Compensation,60,58,6600,1208,8.5,914,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Lightforge Gauntlets
 1454,649,Ripple Recovery,48,42,440,0,0.2,880,Dran Droffers,59.49,36.57,Malton Droffers,1454,59.65,36.94,,650,,
 1454,8799,The Hero of the Day,60,40,6600,0,7.8,842,Kaymard Copperpinch,53.33,66.49,Holly Preserver,1454,53.57,67.17,[8746],,,
 1454,1858,The Shattered Hand,13,10,455,210,0.8,831,Therzok,42.73,53.55,Therzok,1454,42.73,53.55,[1963],,,no location: Tazan's Logbook
@@ -3727,34 +3681,26 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,2283,Necklace Recovery,41,37,2450,272,7.9,343,Dran Droffers,59.49,36.57,Dran Droffers,1454,59.49,36.57,,2284,,
 1454,8613,The Horde Needs Spotted Yellowtail!,60,1,6600,0,19.3,341,Fisherman Lin'do,29.0,68.5,Fisherman Lin'do,1454,29.0,68.5,,8614,,
 1454,2458,Deep Cover,20,20,1150,0,3.5,326,Shenthul,43.05,53.74,Taskmaster Fizzule,1413,55.44,5.56,[2460],2478,,
-1454,8917,An Earnest Proposition,60,58,6600,6168,39.3,325,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,
-1454,84159,An Earnest Proposition,60,58,6600,6168,39.3,325,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,
+1454,84159,An Earnest Proposition,60,58,6600,6168,39.3,325,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,
 1454,9263,Investigate the Scourge of Orgrimmar,10,1,630,360,3.1,318,Lieutenant Dagel,51.6,82.0,Lieutenant Dagel,1454,51.6,82.0,,,,
 1454,5727,Hidden Enemies,12,9,455,120,1.8,317,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,[5726],5728,,Neeru Fireblade level 37
 1454,1501,Creature of the Void,11,10,880,0,2.8,314,Gan'rul Bloodeye,48.25,45.28,Gan'rul Bloodeye,1454,48.25,45.28,,1504,,
 1454,97326,Rocks to Rests,15,5,540,0,1.7,312,Thra,36.54,28.49,Thra,1454,36.54,28.49,[97249],,,
-1454,8923,A Supernatural Device,60,58,6600,0,21.7,304,Mokvar,34.95,38.29,Mux Manascrambler,1446,52.47,27.23,"[8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920]",8921,,
+1454,8923,A Supernatural Device,60,58,6600,0,21.7,303,Mokvar,34.96,38.26,Mux Manascrambler,1446,52.47,27.23,"[84155, 84156, 84157, 84158, 84159, 84160, 84161, 84162, 97411]",8921,,
 1454,2479,Hinott's Assistance,26,20,1050,0,3.8,278,Shenthul,43.05,53.74,Serge Hinott,1424,61.63,19.19,[2478],2480,,
 1454,2950,Nogg's Ring Redo,35,28,2750,0,10.2,269,Nogg,75.99,25.41,Nogg,1454,75.99,25.41,[2949],,,
 1454,1945,Laughing Sisters,26,26,1600,4080,21.5,265,Deino,38.45,86.13,Kil'hala,1413,52.2,31.7,[1944],1946,,
 1454,6623,Horde Trauma,45,35,970,0,3.8,257,Arnok,34.18,84.58,Doctor Gregory Victor,1417,73.41,36.89,,6622,,
 1454,5726,Hidden Enemies,12,9,910,170,4.2,256,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,,5727,,
-1454,8914,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Beaststalker's Bindings
-1454,8918,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Bindings of Elements
-1454,84156,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Beaststalker's Bindings
-1454,84160,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Bindings of Elements
+1454,84156,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Beaststalker's Bindings
+1454,84160,An Earnest Proposition,60,58,6600,6320,54.5,237,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Bindings of Elements
 1454,96875,Beasts of Thunder Ridge,10,6,840,1300,9.0,237,Kamari,63.28,44.75,Kamari,1454,63.28,44.75,,,,no location: Cured Light Hide
-1454,8913,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Wildheart Bracers
-1454,8916,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Devout Bracers
-1454,84155,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Wildheart Bracers
-1454,84158,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Devout Bracers
-1454,97411,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Lightforge Bracers
-1454,8915,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Magister's Bindings
-1454,8919,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Dreadmist Bracers
-1454,8920,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.95,38.29,Mokvar,1454,34.95,38.29,,8923,,no location: Bracers of Valor
-1454,84157,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Magister's Bindings
-1454,84161,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Dreadmist Bracers
-1454,84162,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,,,no location: Bracers of Valor
+1454,84155,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Wildheart Bracers
+1454,84158,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Devout Bracers
+1454,97411,An Earnest Proposition,60,58,6600,6244,54.5,236,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Lightforge Bracers
+1454,84157,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Magister's Bindings
+1454,84161,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Dreadmist Bracers
+1454,84162,An Earnest Proposition,60,58,6600,6016,54.5,231,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,,8923,,no location: Bracers of Valor
 1454,6567,The Champion of the Horde,60,55,3300,0,14.8,223,Thrall,31.73,37.82,Rexxar,1443,54.0,2.0,[6566],6568,,
 1454,96874,This Is Spinal Axe,10,6,840,1840,12.2,220,Ug'thok,80.77,23.7,Ug'thok,1454,80.77,23.7,,,,no location: Rough Grinding Stone
 1454,7831,A Donation of Mageweave,60,40,3300,0,15.9,208,Rashona Straglash,63.6,51.23,Rashona Straglash,1454,63.6,51.23,,,,
@@ -3827,15 +3773,25 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,2964,A Future Task,50,45,4700,0,0.4,9400,Historian Karnik,77.54,11.82,High Explorer Magellas,1455,69.93,18.55,[2977],,,
 1455,97169,The Darkreaver Menace,60,58,6600,780,0.8,9225,Eldrun Stormbreaker,47.1,13.79,Eldrun Stormbreaker,1455,47.1,13.79,,,,no location: Darkreaver's Head
 1455,1139,The Lost Tablets of Will,45,35,5850,0,0.7,8357,Advisor Belgrum,77.34,9.71,Advisor Belgrum,1455,77.34,9.71,[762],,,no location: Tablet of Will
-1455,8937,Just Compensation,60,58,9950,1352,1.4,8073,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Belt of Valor; no location: Gauntlets of Valor
-1455,8936,Just Compensation,60,58,9950,1284,1.4,8024,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Dreadmist Belt; no location: Dreadmist Wraps
-1455,8932,Just Compensation,60,58,9950,1132,1.4,7916,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Magister's Belt; no location: Magister's Gloves
-1455,8934,Just Compensation,60,58,9950,1090,1.4,7886,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Devout Belt; no location: Devout Gloves
-1455,8931,Just Compensation,60,58,9950,1056,1.4,7861,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
-1455,8935,Just Compensation,60,58,9950,980,1.4,7807,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
-1455,8926,Just Compensation,60,58,9950,904,1.4,7753,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Wildheart Belt; no location: Wildheart Gloves
+1455,97448,Just Compensation,60,58,9950,1090,1.4,7886,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Cord of Elements; no location: Gauntlets of Elements
 1455,82662,The Way of the Weaponsmith,40,40,3150,0,0.2,6300,Ironus Coldsteel,50.33,43.56,Ironus Coldsteel,1455,50.33,43.56,,,,
 1455,1709,Klockmort's Creation,30,20,3050,0,0.2,6100,Klockmort Spannerspan,67.92,46.1,Klockmort Spannerspan,1455,67.92,46.1,[1708],,,
+1455,84195,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Wildheart Cowl; no location: Wildheart Vest
+1455,84196,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Beaststalker's Cap; no location: Beaststalker's Tunic
+1455,84197,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Magister's Crown; no location: Magister's Robes
+1455,84198,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Lightforge Helm; no location: Lightforge Breastplate
+1455,84199,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Devout Crown; no location: Devout Robe
+1455,84200,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Shadowcraft Cap; no location: Shadowcraft Tunic
+1455,84201,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Dreadmist Mask; no location: Dreadmist Robe
+1455,84202,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Helm of Valor; no location: Breastplate of Valor
+1455,97450,Saving the Best for Last,60,58,6600,1528,1.4,5806,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8997],,,no location: Coif of Elements; no location: Vest of Elements
+1455,84170,Just Compensation,60,58,6600,1352,1.4,5680,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Belt of Valor; no location: Gauntlets of Valor
+1455,84169,Just Compensation,60,58,6600,1284,1.4,5631,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Dreadmist Belt; no location: Dreadmist Wraps
+1455,84165,Just Compensation,60,58,6600,1132,1.4,5523,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Magister's Belt; no location: Magister's Gloves
+1455,84167,Just Compensation,60,58,6600,1090,1.4,5493,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Devout Belt; no location: Devout Gloves
+1455,84164,Just Compensation,60,58,6600,1056,1.4,5469,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
+1455,84168,Just Compensation,60,58,6600,980,1.4,5414,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
+1455,84163,Just Compensation,60,58,6600,904,1.4,5360,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Wildheart Belt; no location: Wildheart Gloves
 1455,2930,Data Rescue,30,25,3650,0,0.7,5214,Master Mechanic Castpipe,69.83,48.1,Master Mechanic Castpipe,1455,69.83,48.1,,,,no location: Prismatic Punch Card
 1455,2200,Back to Uldaman,42,37,2550,0,0.2,5100,Talvash del Kissel,36.38,3.61,Remains of a Paladin,,,,[2199],2201,,
 1455,1050,Mythology of the Titans,38,28,3550,0,0.7,5071,Librarian Mae Paledust,74.97,12.48,Librarian Mae Paledust,1455,74.97,12.48,,,,no location: Mythology of the Titans
@@ -3843,23 +3799,14 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,2929,The Grand Betrayal,35,25,2750,215,0.7,4236,High Tinker Mekkatorque,68.75,48.97,High Tinker Mekkatorque,1455,68.75,48.97,,,,no location: Mekgineer Thermaplugg
 1455,700,A King's Tribute,31,25,2500,0,0.6,4166,Grand Mason Marblesten,39.04,88.05,King Magni Bronzebeard,1455,39.09,56.2,[689],,,
 1455,971,Knowledge in the Deeps,23,18,2750,0,0.7,3929,Gerrig Bonegrip,50.83,5.62,Gerrig Bonegrip,1455,50.83,5.62,,,,no location: Lorgalis Manuscript
-1455,8960,Bodley's Unfortunate Fate,60,58,1650,0,0.2,3300,Deliana,43.53,52.64,Bodley,,,,"[8951, 8952, 8953, 8954, 8955, 8956, 8958, 8959]",8961,,
 1455,725,Passing Word of a Threat,40,35,1550,0,0.2,3100,Historian Karnik,77.54,11.82,Advisor Belgrum,1455,77.34,9.71,[724],726,,
 1455,8769,A Ticking Present,40,40,1550,0,0.2,3100,Ticking Present,33.9,66.68,Ticking Present,1455,33.9,66.68,,,,
 1455,1785,The Tome of Divinity,13,12,1150,0,0.3,2300,Muiredon Battleforge,23.54,8.3,Tiza Battleforge,1455,27.63,12.18,[1784],,,
-1455,8999,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Wildheart Cowl; no location: Wildheart Vest
-1455,9000,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Beaststalker's Cap; no location: Beaststalker's Tunic
-1455,9001,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Magister's Crown; no location: Magister's Robes
-1455,9002,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Lightforge Helm; no location: Lightforge Breastplate
-1455,9003,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Devout Crown; no location: Devout Robe
-1455,9004,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Shadowcraft Cap; no location: Shadowcraft Tunic
-1455,9005,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Dreadmist Mask; no location: Dreadmist Robe
-1455,9006,Saving the Best for Last,60,58,1650,1528,1.4,2270,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8997],,,no location: Helm of Valor; no location: Breastplate of Valor
 1455,8511,The Alliance Needs Light Leather!,60,1,6600,6800,6.2,2161,Bonnie Stoneflayer,58.0,75.9,Bonnie Stoneflayer,1455,58.0,75.9,,8512,,no location: Light Leather
 1455,8515,The Alliance Needs Thick Leather!,60,1,6600,6800,6.2,2161,Marta Finespindle,57.1,75.0,Marta Finespindle,1455,57.1,75.0,,8516,,no location: Thick Leather
 1455,686,A King's Tribute,30,25,1200,0,0.6,2000,King Magni Bronzebeard,39.09,56.2,Grand Mason Marblesten,1455,39.04,88.05,[683],689,,
 1455,683,Sara Balloo's Plea,30,25,1200,0,0.7,1764,Sara Balloo,63.5,67.3,King Magni Bronzebeard,1455,39.09,56.2,[637],686,,
-1455,8922,A Supernatural Device,60,58,6600,0,3.8,1750,Deliana,43.53,52.64,Mux Manascrambler,1446,52.47,27.23,"[8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912]",8921,,
+1455,8922,A Supernatural Device,60,58,6600,0,3.8,1750,Deliana,43.56,52.65,Mux Manascrambler,1446,52.47,27.23,"[84147, 84148, 84149, 84150, 84151, 84152, 84153, 84154, 97447]",8921,,
 1455,8492,The Alliance Needs Copper Bars!,60,1,6600,13600,12.2,1656,Sergeant Stonebrow,64.1,65.5,Sergeant Stonebrow,1455,64.1,65.5,,8493,,no location: Copper Bar
 1455,8494,The Alliance Needs Iron Bars!,60,1,6600,13600,12.2,1656,Corporal Carnes,65.5,63.9,Corporal Carnes,1455,65.5,63.9,,8495,,no location: Iron Bar
 1455,8499,The Alliance Needs Thorium Bars!,60,1,6600,13600,12.2,1656,Dame Twinbraid,63.9,68.2,Dame Twinbraid,1455,63.9,68.2,,8500,,no location: Thorium Bar
@@ -3895,14 +3842,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,8768,A Gaily Wrapped Present,20,20,390,0,0.2,780,Gaily Wrapped Present,33.78,66.4,Gaily Wrapped Present,1455,33.78,66.4,,,,
 1455,8503,The Alliance Needs Stranglekelp!,60,1,6600,0,8.6,765,Private Draxlegauge,70.3,74.3,Private Draxlegauge,1455,70.3,74.3,,8504,,
 1455,8275,Taking Back Silithus,55,54,2800,0,3.8,742,Cenarion Emissary Jademoon,58.54,47.32,Windcaller Proudhorn,1451,51.15,38.29,,8280,,
-1455,8906,An Earnest Proposition,60,58,6600,5210,16.9,697,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Beaststalker's Bindings
-1455,8905,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Wildheart Bracers
-1455,8908,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Lightforge Bracers
-1455,8909,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Devout Bracers
+1455,84148,An Earnest Proposition,60,58,6600,5210,16.9,697,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Beaststalker's Bindings
+1455,97447,An Earnest Proposition,60,58,6600,5210,16.9,697,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Bindings of Elements
+1455,84147,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Wildheart Bracers
+1455,84150,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Lightforge Bracers
+1455,84151,An Earnest Proposition,60,58,6600,5134,16.9,693,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Devout Bracers
 1455,96403,Important Heirlooms,15,10,1050,0,1.5,685,Thom Filch,32.18,44.5,Thom Filch,1455,32.18,44.5,,,,no location: Dwarven Heirloom
-1455,8907,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Magister's Bindings
-1455,8911,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Dreadmist Bracers
-1455,8912,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,no location: Bracers of Valor
+1455,84149,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Magister's Bindings
+1455,84153,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Dreadmist Bracers
+1455,84154,An Earnest Proposition,60,58,6600,4906,16.9,679,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,no location: Bracers of Valor
 1455,1179,The Brassbolts Brothers,30,28,2450,0,3.8,650,Pilot Longbeard,72.73,94.01,Wizzle Brassbolts,1441,78.14,77.12,,,,
 1455,7805,A Donation of Runecloth,60,50,6600,0,10.2,647,Mistina Steelshield,43.22,31.57,Mistina Steelshield,1455,43.22,31.57,"[7802, 7803, 7804]",7806,,no location: Runecloth
 1455,7811,A Donation of Runecloth,60,50,6600,0,10.2,647,Bubulo Acerbus,74.09,48.22,Bubulo Acerbus,1455,74.09,48.22,"[7807, 7808, 7809]",7812,,no location: Runecloth
@@ -3925,7 +3873,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,8803,A Festive Gift,10,10,210,0,0.2,420,Festive Gift,33.96,65.86,Festive Gift,1455,33.96,65.86,,,,
 1455,762,An Ambassador of Evil,44,35,4650,462,12.7,402,Historian Karnik,77.54,11.82,Advisor Belgrum,1455,77.34,9.71,[726],1139,,
 1455,2439,The Platinum Discs,47,40,420,0,1.0,400,High Explorer Magellas,69.93,18.55,Dinita Stonemantle,1455,33.88,59.15,[2279],2963,,
-1455,8910,An Earnest Proposition,60,58,6600,5058,32.0,365,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,,8922,,
+1455,84152,An Earnest Proposition,60,58,6600,5058,32.0,365,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,,8922,,
 1455,1804,Tome of the Cabal,30,30,2450,882,9.3,359,Krom Stoutarm,74.19,9.39,Strahad Farsan,1413,62.63,35.5,[1802],1795,,
 1455,4965,Knowledge of the Orb of Orahil,35,35,1350,0,3.8,358,Briarthorn,50.35,5.66,Menara Voidrender,1413,62.51,35.45,,1799,,
 1455,1453,Reclaimers' Business in Desolace,33,30,1300,0,3.8,345,Roetten Stonehammer,69.95,21.26,Kreldig Ungor,1443,66.2,9.63,,,,
@@ -3933,9 +3881,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,8528,The Alliance Needs Spotted Yellowtail!,60,1,6600,0,19.3,341,Huntress Swiftriver,73.0,68.5,Huntress Swiftriver,1455,73.0,68.5,,8529,,
 1455,3450,An Easy Pickup,52,45,510,0,1.6,328,Tymor,30.96,4.83,Xiggs Fuselighter,1455,70.87,94.56,,3451,,
 1455,3701,The Smoldering Ruins of Thaurissan,54,50,5450,0,16.6,328,Royal Historian Archesonus,38.37,55.31,Royal Historian Archesonus,1455,38.37,55.31,[3702],4341,,
-1455,8929,In Search of Anthion,60,58,6600,0,20.5,322,Deliana,43.53,52.64,Anthion Harmon,1423,26.11,11.3,"[8926, 8931, 8932, 8933, 8934, 8935, 8936, 8937]",8945,,
+1455,8929,In Search of Anthion,60,58,6600,0,20.5,322,Deliana,43.56,52.65,Anthion Harmon,1423,26.11,11.3,"[84163, 84164, 84165, 84166, 84167, 84168, 84169, 84170, 97448]",8945,,
 1455,1360,Reclaimed Treasures,43,33,3600,0,11.6,311,Krom Stoutarm,74.19,9.39,Krom Stoutarm,1455,74.19,9.39,,,,
-1455,8933,Just Compensation,60,58,9950,1208,37.4,298,Deliana,43.53,52.64,Deliana,1455,43.53,52.64,[8977],8929,,no location: Lightforge Gauntlets
 1455,737,Forbidden Knowledge,40,30,2350,0,8.3,283,Gerrig Bonegrip,50.83,5.62,Theldurin the Lost,1418,51.22,76.78,"[735, 736]",,,
 1455,1578,Supplying the Front,12,1,910,2400,11.9,279,Tormus Deepforge,48.64,42.48,Thorvald Deepforge,1432,23.67,74.32,,,,no location: Copper Axe; no location: Copper Chain Belt
 1455,2922,Save Techbot's Brain!,26,20,2650,356,10.8,279,Tinkmaster Overspark,69.55,50.33,Tinkmaster Overspark,1455,69.55,50.33,,,,
@@ -3951,6 +3898,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,1708,Iron Coral,29,20,1750,0,7.7,226,Klockmort Spannerspan,67.92,46.1,Klockmort Spannerspan,1455,67.92,46.1,[1782],1709,,
 1455,1074,Ineptitude + Chemicals = Fun,21,17,830,0,3.8,220,Lomac Gearstrip,72.08,51.88,Gaxim Rustfizzle,1442,59.52,67.15,[1073],,,
 1455,6392,Return to Brock,10,10,1050,0,4.8,218,Gryth Thurden,55.5,47.74,Brock Stoneseeker,1432,37.02,47.81,[6388],,,
+1455,84166,Just Compensation,60,58,6600,1208,37.4,209,Deliana,43.56,52.65,Deliana,1455,43.56,52.65,[8977],8929,,no location: Lightforge Gauntlets
 1455,9261,Investigate the Scourge of Ironforge,10,1,630,360,4.9,200,Lieutenant Nevell,53.0,35.0,Lieutenant Nevell,1455,53.0,35.0,,,,
 1455,1618,Gearing Redridge,16,1,1150,1920,16.0,192,Tormus Deepforge,48.64,42.48,Verner Osgood,1433,25.88,47.27,,,,no location: Runed Copper Belt; no location: Heavy Copper Maul
 1455,7804,A Donation of Mageweave,60,40,3300,0,17.3,190,Mistina Steelshield,43.22,31.57,Mistina Steelshield,1455,43.22,31.57,,,,
