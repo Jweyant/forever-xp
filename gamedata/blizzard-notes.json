@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "blue_seen": "2026-12-04T00:06:30Z",
+ "updated": "2026-12-05",
+ "blue_seen": "2026-12-04T21:13:46Z",
  "sources": [
   {
    "id": 2360696,
@@ -25,6 +25,14 @@
    "kind": "Known issues",
    "updated": "2026-10-08",
    "rows": 58
+  },
+  {
+   "id": 2438971,
+   "title": "Class Tuning Incoming – December 4, 7",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971",
+   "kind": "Development notes",
+   "updated": "2026-12-05",
+   "rows": 36
   },
   {
    "id": 2404092,
@@ -83,12 +91,23 @@
  ],
  "announcements": [
   {
+   "id": 2438971,
+   "date": "2026-12-04",
+   "title": "Class Tuning Incoming – December 4, 7",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-e28093-december-4-7/2438971",
+   "category": "General Discussion",
+   "kind": "Forum post",
+   "excerpt": "Over the last couple of weeks, we’ve seen an increasing number of WoW: Forever players completing their leveling journey to 60. We’ve gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data. We’ve co…",
+   "notes": 1
+  },
+  {
    "id": 2437758,
    "date": "2026-12-03",
    "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. @Joardee",
    "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-e280aajoardee/2437758",
    "category": "General Discussion",
-   "kind": "Forum post"
+   "kind": "Forum post",
+   "excerpt": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast https://www.youtube.com/watch Get Ready for Raiding ft. @Joardee | Episode 9…"
   },
   {
    "id": 2429074,
@@ -693,6 +712,466 @@
   }
  ],
  "rows": [
+  {
+   "id": "f490bf669c",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "fb636c3b3d",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "f5cfe13956",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Lacerate weapon damage per stack increased to 20% (was 10%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "9837fb70c0",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Maul threat generated is now on a multiplier of 1.2 (was 1.75).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "c7368824df",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "132f1e9059",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "0c2b138bd0",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Druid"
+   ],
+   "text": "Primal Bite threat generated is now on a multiplier of 2.1 (was 3).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Druid"
+  },
+  {
+   "id": "79046a90f0",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter",
+   "dev": 1
+  },
+  {
+   "id": "122fc269de",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "e99feabadf",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "a4f0a12303",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "2f2b18f2a0",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "cabea4f6b2",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "b2e2f7ca9e",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Volley now has a 30 second cooldown.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter"
+  },
+  {
+   "id": "526c9ad779",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Hunter"
+   ],
+   "text": "Summon Hawk damage reduced by approximately 25%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Hunter",
+   "note": [
+    "This change accounts for an unintended increase to pet damage that was part of a previous fix."
+   ]
+  },
+  {
+   "id": "1cfbe23420",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin"
+   ],
+   "text": "Righteous Fury bonus to all threat generated increased to 80% (was 33%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin"
+  },
+  {
+   "id": "2ba1c2d5b7",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin"
+   ],
+   "text": "Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin"
+  },
+  {
+   "id": "762f72ee85",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin"
+   ],
+   "text": "Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin"
+  },
+  {
+   "id": "437dd84765",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin"
+   ],
+   "text": "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin"
+  },
+  {
+   "id": "0b26f05f1c",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin",
+    "Holy"
+   ],
+   "text": "Holy Shock base healing value before modifiers increased by 20%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin",
+   "spec": "Holy"
+  },
+  {
+   "id": "e20c501f1d",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Paladin",
+    "Holy"
+   ],
+   "text": "Oath of Light’s benefits increased by approximately 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Paladin",
+   "spec": "Holy"
+  },
+  {
+   "id": "ce384ddc17",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Priest",
+    "Shadow"
+   ],
+   "text": "Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Priest",
+   "spec": "Shadow"
+  },
+  {
+   "id": "d9e63f4fd7",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Priest",
+    "Shadow"
+   ],
+   "text": "Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Priest",
+   "spec": "Shadow"
+  },
+  {
+   "id": "bdc393a074",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue"
+   ],
+   "text": "Eviscerate damage increased by 11%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue"
+  },
+  {
+   "id": "0aa7ed38fb",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue"
+   ],
+   "text": "Deadly Poison damage increased by 35%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue"
+  },
+  {
+   "id": "208a832717",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue"
+   ],
+   "text": "Instant Poison damage increased by 20%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue"
+  },
+  {
+   "id": "ed6f7ebeae",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue"
+   ],
+   "text": "Garrote damage increased by 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue"
+  },
+  {
+   "id": "3f00de0ea5",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue"
+   ],
+   "text": "Rupture damage increased by 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue"
+  },
+  {
+   "id": "062cfdc6c4",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue",
+    "Assassination"
+   ],
+   "text": "Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue",
+   "spec": "Assassination"
+  },
+  {
+   "id": "454e6f9b61",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue",
+    "Combat"
+   ],
+   "text": "Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue",
+   "spec": "Combat"
+  },
+  {
+   "id": "7fb647aa98",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue",
+   "spec": "Subtlety"
+  },
+  {
+   "id": "e6bdf146d6",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue",
+   "spec": "Subtlety"
+  },
+  {
+   "id": "306c190030",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Death Mark’s cap on stored damage has been increased by 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Rogue",
+   "spec": "Subtlety"
+  },
+  {
+   "id": "46580bc288",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Shaman",
+    "Elemental"
+   ],
+   "text": "Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Shaman",
+   "spec": "Elemental"
+  },
+  {
+   "id": "772da3ec31",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Shaman",
+    "Elemental"
+   ],
+   "text": "Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Shaman",
+   "spec": "Elemental"
+  },
+  {
+   "id": "82ef3e6715",
+   "date": "2026-12-04",
+   "kind": "Development notes",
+   "section": "Classes",
+   "path": [
+    "Shaman",
+    "Enhancement"
+   ],
+   "text": "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "cls": "Shaman",
+   "spec": "Enhancement"
+  },
   {
    "id": "92422a3483",
    "date": "2026-12-03",
