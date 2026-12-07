@@ -446,8 +446,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1416,8374,Claiming Arathi Basin,29,20,2350,1110,2.0,1730,Alliance Brigadier General,39.29,82.33,Alliance Brigadier General,1416,39.29,82.33,,,,no location: Arathi Basin Mark of Honor
 1416,8399,Fight for Warsong Gulch,29,20,2350,1110,2.0,1730,Alliance Brigadier General,39.29,82.33,Alliance Brigadier General,1416,39.29,82.33,,,,no location: Warsong Gulch Mark of Honor
 1416,98895,Darkspear Islands Clash,39,30,1500,1410,2.0,1455,Alliance Brigadier General,39.29,82.33,Alliance Brigadier General,1416,39.29,82.33,,,,no location: Darkspear Islands Mark of Honor
-1416,7141,The Battle of Alterac,60,51,9950,0,7.3,1355,Prospector Stonehewer,40.65,79.56,Prospector Stonehewer,1416,40.65,79.56,,8271,elite,
-1416,7142,The Battle for Alterac,60,51,9950,0,7.3,1355,Voggah Deathgrip,63.84,60.47,Voggah Deathgrip,1416,63.84,60.47,,8272,elite,
+1416,7141,The Battle of Alterac,60,58,9950,390,7.6,1353,Prospector Stonehewer,40.65,79.56,Prospector Stonehewer,1416,40.65,79.56,,8271,elite,
+1416,7142,The Battle for Alterac,60,58,9950,390,7.6,1353,Voggah Deathgrip,63.84,60.47,Voggah Deathgrip,1416,63.84,60.47,,8272,elite,
 1416,8271,Hero of the Stormpike,60,51,660,0,0.2,1320,Prospector Stonehewer,40.65,79.56,Prospector Stonehewer,1416,40.65,79.56,[7141],,,
 1416,8272,Hero of the Frostwolf,60,51,660,0,0.2,1320,Voggah Deathgrip,63.84,60.47,Voggah Deathgrip,1416,63.84,60.47,[7142],,,
 1416,96783,A Way In,36,24,2800,0,2.3,1214,Myrokos Silentform,84.93,80.38,Syndicate Footlocker,1417,32.29,26.57,[6681],96784,,
@@ -597,9 +597,9 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1418,3821,Dreadmaul Rock,52,48,5100,0,3.3,1538,Thal'trak Proudtusk,3.36,48.06,Sha'ni Proudtusk,1428,79.95,45.4,,3822,,
 1418,4081,KILL ON SIGHT: Dark Iron Dwarves,52,48,5100,8735,9.3,1484,WANTED,3.74,47.43,Warlord Goretooth,1418,5.81,47.52,,4082,,no location: Anvilrage Guardsman; no location: Anvilrage Warden; no location: Anvilrage Footman
 1418,711,Study of the Elements: Rock,39,35,3000,1548,3.1,1459,Lotwil Veriatus,25.95,44.87,Lotwil Veriatus,1418,25.95,44.87,[710],712,,
+1418,98325,Blood and Thunder,60,55,660,357,0.7,1453,Warlord Goretooth,5.81,47.52,Warlord Goretooth,1418,5.81,47.52,,,,
 1418,4063,The Rise of the Machines,58,52,6200,11000,12.2,1410,Lotwil Veriatus,25.95,44.87,Lotwil Veriatus,1418,25.95,44.87,[4062],,,no location: Head of Argelmach; no location: Intact Elemental Core
 1418,706,Fiery Blaze Enchantments,45,40,3900,470,3.2,1352,Sigrun Ironhew,53.8,43.3,Sigrun Ironhew,1418,53.8,43.3,,,,
-1418,98325,Blood and Thunder,60,55,660,0,0.2,1320,Warlord Goretooth,5.81,47.52,Warlord Goretooth,1418,5.81,47.52,,,,
 1418,723,Prospect of Faith,40,35,2350,0,1.8,1314,Hammertoe Grez,37.9,10.59,Prospector Ryedol,1418,53.42,43.39,[722],724,,
 1418,782,Broken Alliances,43,40,3600,510,3.4,1200,Gorn,2.91,45.6,Gorn,1418,2.91,45.6,,793,,
 1418,710,Study of the Elements: Rock,37,35,2850,5160,6.7,1194,Lotwil Veriatus,25.95,44.87,Lotwil Veriatus,1418,25.95,44.87,,711,,
@@ -2697,7 +2697,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1444,3841,An Orphan Looking For a Home,47,38,1050,0,12.2,86,Kindal Moonweaver,65.94,45.65,Quentin,1441,78.35,74.72,[2972],3842,,
 1444,2939,In Search of Knowledge,47,42,420,0,32.0,13,Troyas Moonbreeze,31.78,45.5,Daryn Lightwind,1438,55.41,92.23,,2940,,
 1444,4267,Rise of the Silithid,46,40,405,0,33.9,12,Shandris Feathermoon,30.28,46.17,Gracina Spiritmight,1457,41.83,85.62,[4266],,,
-1445,96332,A Little Payback,53,48,5250,0,0.2,10500,Sergeant Ulka,70.3,18.85,Sergeant Ulka,1445,70.3,18.85,[95285],,,
 1445,96381,A Bit of Wet Work,53,48,5250,0,0.2,10500,Sully McCleary,63.45,42.33,Sully McCleary,1445,63.45,42.33,[95198],,,
 1445,1267,The Missing Diplomat,38,28,4300,0,0.2,8600,Lady Jaina Proudmoore,66.27,49.04,Lady Jaina Proudmoore,1445,66.27,49.04,[1324],,,
 1445,81765,"Elrick, Paladin of the Silver Hand",50,45,5900,161,0.7,8425,Elrick,66.51,45.42,Innkeeper Janene,1445,66.59,45.22,[81764],,,
@@ -2729,6 +2728,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1445,1204,Mudrock Soup and Bugs,38,33,2850,3680,5.9,1114,Morgan Stern,66.34,45.47,Morgan Stern,1445,66.34,45.47,,1258,,
 1445,98215,"Dragon Scales, Post Burnt Tails",44,39,3750,9240,12.2,1061,Drazzit Dripvalve,41.01,75.73,Drazzit Dripvalve,1445,41.01,75.73,,,,
 1445,95198,The Return of the King?,53,48,1300,2562,3.7,1047,Sully McCleary,63.45,42.33,Sully McCleary,1445,63.45,42.33,[95196],95262,,Theramore Guard level 57
+1445,96332,A Little Payback,53,48,5250,610,5.6,1046,Sergeant Ulka,70.3,18.85,Sergeant Ulka,1445,70.3,18.85,[95285],,,no location: Strashaz Soldier; no location: Strashaz Enchantress; no location: Ca'zass's Head
 1445,6583,"The Test of Skulls, Somnus",60,55,6600,780,7.9,929,Emberstrife,56.66,87.72,Emberstrife,1445,56.66,87.72,[6570],,elite,
 1445,6585,"The Test of Skulls, Axtroz",60,55,6600,780,7.9,929,Emberstrife,56.66,87.72,Emberstrife,1445,56.66,87.72,"[6582, 6583, 6584]",6601,elite,
 1445,1169,Identifying the Brood,43,38,5350,15300,23.7,871,Draz'Zilb,37.15,33.09,Draz'Zilb,1445,37.15,33.09,,1170,,
@@ -3762,7 +3762,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,8866,Bronzebeard the Elder,60,1,6600,0,0.2,13200,Elder Bronzebeard,29.2,17.05,Elder Bronzebeard,1455,29.2,17.05,,,,
 1455,60860,Your Reward has Arrived!,60,1,6600,0,0.2,13200,Innkeeper Firebrew,18.15,51.45,Innkeeper Firebrew,1455,18.15,51.45,,,,
 1455,79492,Metzen the Reindeer,60,25,6600,0,0.2,13200,Wulmort Jinglepocket,32.4,67.4,Wulmort Jinglepocket,1455,32.4,67.4,,,,
-1455,95925,Mapping the Way Forward,60,55,6600,0,0.2,13200,Curator Thorius,71.5,15.74,Curator Thorius,1455,71.5,15.74,,,,
 1455,4341,Kharan Mighthammer,59,50,6400,0,0.2,12800,King Magni Bronzebeard,39.09,56.2,Kharan Mighthammer,,,,[3701],4342,,
 1455,4362,The Fate of the Kingdom,59,50,8050,351,0.7,12001,King Magni Bronzebeard,39.09,56.2,Princess Moira Bronzebeard,,,,[4361],4363,,no location: Emperor Dagran Thaurissan
 1455,2361,Restoring the Necklace,44,37,5600,0,0.2,11200,Talvash del Kissel,36.38,3.61,Talvash del Kissel,1455,36.38,3.61,[2204],,,
@@ -3796,6 +3795,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,2929,The Grand Betrayal,35,25,2750,215,0.7,4236,High Tinker Mekkatorque,68.75,48.97,High Tinker Mekkatorque,1455,68.75,48.97,,,,no location: Mekgineer Thermaplugg
 1455,700,A King's Tribute,31,25,2500,0,0.6,4166,Grand Mason Marblesten,39.04,88.05,King Magni Bronzebeard,1455,39.09,56.2,[689],,,
 1455,971,Knowledge in the Deeps,23,18,2750,0,0.7,3929,Gerrig Bonegrip,50.83,5.62,Gerrig Bonegrip,1455,50.83,5.62,,,,no location: Lorgalis Manuscript
+1455,95925,Mapping the Way Forward,60,55,6600,0,1.7,3882,Curator Thorius,71.5,15.74,Curator Thorius,1455,71.5,15.74,,,,no location: [DNT] Kill Credit: Pillar of Assimilation; no location: [DNT] Kill Credit: Drained Crystal; no location: [DNT] Kill Credit: The Doors; no location: [DNT] Kill Credit: Regrowth Vestibule; no location: [DNT] Kill Credit: Destroyed Watcher
 1455,725,Passing Word of a Threat,40,35,1550,0,0.2,3100,Historian Karnik,77.54,11.82,Advisor Belgrum,1455,77.34,9.71,[724],726,,
 1455,8769,A Ticking Present,40,40,1550,0,0.2,3100,Ticking Present,33.9,66.68,Ticking Present,1455,33.9,66.68,,,,
 1455,1785,The Tome of Divinity,13,12,1150,0,0.3,2300,Muiredon Battleforge,23.54,8.3,Tiza Battleforge,1455,27.63,12.18,[1784],,,
