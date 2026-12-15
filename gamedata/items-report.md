@@ -1,31 +1,31 @@
 # Gear database
 
-Forever client build 1.60.1.71346.
+Forever client build 1.60.1.71427.
 
-- Equippable items: 12959 (by quality: {0: 439, 1: 1196, 2: 5125, 3: 3894, 4: 2282, 5: 13, 6: 10})
+- Equippable items: 12963 (by quality: {0: 439, 1: 1196, 2: 5125, 3: 3894, 4: 2285, 5: 14, 6: 10})
 - Item sets: 235
-- Items with a known source: 11634
-- Items with no known source yet: 1325
-- Items with a display id (3D model): 12563
-- New in Forever (not in the classic item list): 3715
+- Items with a known source: 11847
+- Items with no known source yet: 1116
+- Items with a display id (3D model): 12567
+- New in Forever (not in the classic item list): 3719
 - Changed in Forever: 566
-- Gear the client lists without stats: 11131. Stats from wowsims: 5642; classic stats only: 738; left out (no source has it): 4751
-- Sources from wowsims (no other database lists one): 1659
+- Gear the client lists without stats: 11131. Stats from wowsims: 5643; classic stats only: 738; left out (no source has it): 4750
+- Sources from wowsims (no other database lists one): 1872
 - Other items (consumables, trade goods, recipes, quest items...): 10210 (10173 with an icon)
 
 Dungeon journal:
 - JournalInstance: unavailable (HTTP Error 400: Bad Request)
 
-Cross-check with wowsims (items both have stats for): 5787 compared, 1003 differ.
+Cross-check with wowsims (items both have stats for): 5790 compared, 1006 differ.
 - armor: 419
-- dps: 278
+- dps: 281
 - blockv: 121
-- sp: 107
+- sp: 110
 - sta: 51
 - sp_shadow: 50
 - sp_fire: 47
 - sp_frost: 36
-- heal: 29
+- heal: 32
 - sp_arcane: 22
 - str: 21
 - sp_holy: 18
@@ -57,4 +57,4 @@ Examples:
 - Icefury Wand (7514): sp_frost 0 here, 9 in wowsims
 - Phantom Blade (7961): dps 32.9 here, 32.5 in wowsims
 
-Sources: cmangos 5d2fd8f, AtlasLoot 8e99341, opendata 4f68475, wowsims 72db81e, Questie 52ebcc9
+Sources: cmangos 199a4bb, AtlasLoot 8e99341, opendata 4f68475, wowsims 35c4570, Questie 52ebcc9
