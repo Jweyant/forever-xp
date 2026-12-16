@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "blue_seen": "2026-12-16T02:13:28Z",
+ "blue_seen": "2026-12-16T21:18:34Z",
  "sources": [
   {
    "id": 2447984,
@@ -41,6 +41,14 @@
    "kind": "Known issues",
    "updated": "2026-11-05",
    "rows": 8
+  },
+  {
+   "id": 2453136,
+   "title": "PTR Patch 1.60.2 Development Notes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136",
+   "kind": "Development notes",
+   "updated": "2026-12-16",
+   "rows": 0
   }
  ],
  "articles": [
@@ -66,6 +74,16 @@
   }
  ],
  "announcements": [
+  {
+   "id": 2453136,
+   "date": "2026-12-16",
+   "title": "PTR Patch 1.60.2 Development Notes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136",
+   "category": "Patch 1.60.2 PTR",
+   "kind": "Forum post",
+   "excerpt": "We’ve now enabled the Hardcore ruleset on the WoW Forever PTR for initial testing. [image] Please note that this is in an early playtesting state, and the PTR may be taken offline at any time, potentially without notice. If you encounter any issues, make sure to report them usin…",
+   "notes": 1
+  },
   {
    "id": 2452302,
    "date": "2026-12-16",
@@ -101,7 +119,7 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823",
    "category": "General Discussion",
    "kind": "Forum post",
-   "excerpt": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could…"
+   "excerpt": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of th…"
   },
   {
    "id": 2447585,
