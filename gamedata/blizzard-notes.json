@@ -1,13 +1,13 @@
 {
  "updated": "2026-12-16",
- "blue_seen": "2026-12-16T00:04:43Z",
+ "blue_seen": "2026-12-16T02:13:28Z",
  "sources": [
   {
    "id": 2447984,
    "title": "WoW Forever Class Tuning Incoming - December 15",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
    "kind": "Development notes",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "rows": 20
   },
   {
@@ -67,6 +67,15 @@
  ],
  "announcements": [
   {
+   "id": 2452302,
+   "date": "2026-12-16",
+   "title": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "category": "General Discussion",
+   "kind": "Forum post",
+   "excerpt": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms…"
+  },
+  {
    "id": 2452142,
    "date": "2026-12-16",
    "title": "The WoW Forever Patch 1.60.2 Public Test Realm",
@@ -101,7 +110,7 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585",
    "category": "General Discussion",
    "kind": "Forum post",
-   "excerpt": "Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningf…"
+   "excerpt": "Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we've been keeping a close eye on raid consumable usage and…"
   },
   {
    "id": 2446356,
