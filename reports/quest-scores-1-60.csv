@@ -2812,8 +2812,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1446,96914,Field of Honor: Week 3,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96913],96915,,
 1446,96915,Field of Honor: Week 4,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96914],96916,,
 1446,96916,Field of Honor: Week 5,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96915],96917,,
-1446,96917,Field of Honor: Week 6,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96916],,,
-1446,96918,Field of Honor: Week 7,60,0,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,,,,
+1446,96917,Field of Honor: Week 6,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96916],96918,,
+1446,96918,Field of Honor: Week 7,60,60,6600,0,0.2,13200,Wizzik Dustfizz,51.9,27.22,Wizzik Dustfizz,1446,51.9,27.22,[96917],,,
 1446,8181,Confront Yeh'kinya,58,40,6200,0,0.4,12400,Prospector Ironboot,66.89,24.03,Yeh'kinya,1446,66.99,22.36,[4788],8182,,
 1446,3447,Secret of the Circle,51,46,6100,0,0.2,12200,Marvon Rivetseeker,52.71,45.92,Idol of Hakkar,,,,[3444],,,
 1446,4788,The Final Tablets,58,40,7750,0,0.7,11071,Prospector Ironboot,66.89,24.03,Prospector Ironboot,1446,66.89,24.03,[5065],8181,,no location: Fifth Mosh'aru Tablet; no location: Sixth Mosh'aru Tablet
@@ -3747,7 +3747,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,1800,Lordaeron Throne Room,60,10,660,0,7.3,90,Orcish Orphan,70.92,25.62,Orcish Orphan,1454,70.92,25.62,[172],,,
 1454,1522,Call of Fire,10,10,420,0,5.0,84,Searn Firewarder,37.96,37.73,Kranal Fiss,1413,56.03,19.89,,1524,,
 1454,93739,Exploring the Horde,13,7,1150,504,20.9,79,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,[95350],,,Nazgrel level 62; Vol'jin level 60; Cairne Bloodhoof level 63; Lady Sylvanas Windrunner level 63
-1454,7834,A Donation of Wool,60,26,1650,0,21.4,77,Vehena,37.7,87.9,Vehena,1454,37.7,87.9,,,,
+1454,7834,A Donation of Silk,60,26,1650,0,21.4,77,Vehena,37.7,87.9,Vehena,1454,37.7,87.9,,,,
 1454,1432,Alliance Relations,30,30,1200,0,15.8,76,Keldran,22.56,52.63,Takata Steelblade,1443,52.57,54.39,[1431],,,
 1454,2842,Chief Engineer Scooty,35,20,275,0,3.8,73,Sovik,75.49,25.36,Scooty,1434,27.6,77.48,,2843,,
 1454,97242,Yelmak's Medley,15,9,105,0,1.5,71,Kor'geld,56.05,34.12,Kor'geld,1454,56.05,34.12,,97275,,
@@ -4251,7 +4251,10 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1459,7301,Fallen Sky Lords,60,51,6600,0,10.5,627,Commander Duffy,49.03,14.61,Commander Duffy,1459,49.03,14.61,,,elite,
 1459,7302,Fallen Sky Lords,60,51,6600,0,11.7,564,Commander Mulfort,49.8,88.93,Commander Mulfort,1459,49.8,88.93,,,elite,
 2482,92169,Paying Back the Pact,59,54,8050,0,0.2,16100,Tiala Whitemane,68.85,50.6,Tiala Whitemane,2482,68.85,50.6,[90647],92833,,
+2482,96344,Friendly Advice,60,60,6600,0,0.2,13200,Aisarra Nightmeadow,71.07,51.16,Aisarra Nightmeadow,2482,71.07,51.16,,,,
 2482,96351,Skill Issue,60,60,6600,0,0.2,13200,Rhylin Stonethorn,70.66,51.25,Aisarra Nightmeadow,2482,71.07,51.16,,,,
+2482,96414,Choice Ammunition,60,60,6600,0,0.2,13200,Aisarra Nightmeadow,71.07,51.16,Aisarra Nightmeadow,2482,71.07,51.16,,,,
+2482,96422,Dust to Dust,60,60,6600,0,0.2,13200,Aisarra Nightmeadow,71.07,51.16,Aisarra Nightmeadow,2482,71.07,51.16,,,,
 2482,95316,The Experimental Method,57,54,6000,0,0.2,12000,Curious Crow,48.26,85.72,Curious Crow,2482,48.26,85.72,"[95380, 96262]",,,
 2482,96558,Soldier's Solace,60,56,8300,0,0.7,11252,Veteran of the Third War,27.5,50.9,Battle Cache,2482,29.0,52.8,[93567],,,
 2482,92329,Drum Up Trouble,60,54,8300,374,0.8,10426,Kaylaena Springwhisper,60.1,61.18,Kaylaena Springwhisper,2482,60.1,61.18,[92328],,,
@@ -4263,6 +4266,12 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,94504,Barkskin Beginnings,57,54,3000,0,0.2,6000,Elder Mistpaw,21.77,78.98,Elder Mistpaw,2482,21.77,78.98,[92111],,,
 2482,96559,Supply Drop,57,54,3000,0,0.3,6000,Fenwick Togglespring,25.31,75.87,Personal Survival Pack,2482,25.46,74.62,[92064],93383,,
 2482,96666,Burrow Bonding,57,54,3000,0,0.2,6000,Elder Pinespeaker,21.77,79.37,Elder Pinespeaker,2482,21.77,79.37,,,,
+2482,99008,Blood Pact,60,60,6600,1428,1.4,5734,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Gloves of the Warden; no location: Blood of Immol'thar
+2482,99010,Blood Pact,60,60,6600,1428,1.4,5734,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Gloves of the Sentinel; no location: Blood of Immol'thar
+2482,99015,Blood Pact,60,60,6600,1428,1.4,5734,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Gloves of the Harbinger; no location: Blood of Immol'thar
+2482,99027,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Harbinger; no location: Crown Jewels of Eldre'Thalas
+2482,99030,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Sentinel; no location: Crown Jewels of Eldre'Thalas
+2482,99033,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Warden; no location: Crown Jewels of Eldre'Thalas
 2482,91698,Barkskin Breakout,58,54,4650,692,1.0,5184,Barkskin Matriarch,31.5,58.59,Barkskin Matriarch,2482,31.5,58.59,,91696,,
 2482,96322,A Revenge Now Bitter,58,54,7750,293,1.7,4824,Felflick,48.58,73.54,Curious Crow,2482,48.26,85.72,"[96255, 95379]",,,
 2482,96255,Amalgamated Marrow,58,54,7750,346,1.7,4721,Bone Pile,40.83,80.24,Felflick,2482,48.58,73.54,[96435],96322,,
@@ -4271,7 +4280,13 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,98969,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Helm of the Harbinger; no location: Eye of Blackhand; no location: Eye of Drakkisath
 2482,98970,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Eye of Blackhand; no location: Eye of Drakkisath; no location: Corrupted Helm of the Warden
 2482,98974,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Helm of the Sentinel; no location: Eye of Blackhand; no location: Eye of Drakkisath
+2482,99036,The Path of Frost,60,60,6600,2208,2.0,4404,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Boots of the Harbinger; no location: Everfrost Sample; no location: Gandling's Signet Ring
+2482,99039,The Path of Frost,60,60,6600,2208,2.0,4404,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Boots of the Sentinel; no location: Everfrost Sample; no location: Gandling's Signet Ring
+2482,99042,The Path of Frost,60,60,6600,2208,2.0,4404,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Boots of the Warden; no location: Everfrost Sample; no location: Gandling's Signet Ring
 2482,93567,Ends Meet,58,56,3100,0,0.7,4386,Veteran of the Third War,27.5,50.9,Veteran of the Third War,2482,27.5,50.9,[92102],96558,,
+2482,99019,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Harbinger; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
+2482,99020,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Warden; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
+2482,99025,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Sentinel; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
 2482,91883,Spear of the Skylord,59,55,4800,702,1.4,3914,Skylord Omnuron,54.31,63.95,Skylord Omnuron,2482,54.31,63.95,,,,
 2482,93422,Blackthorne Blackout,60,54,8300,1071,2.5,3802,Rhylin Stonethorn,70.66,51.25,Rhylin Stonethorn,2482,70.66,51.25,,,,
 2482,90702,Disturbed Grave,58,54,6200,692,1.8,3754,Unmarked Grave,22.51,48.64,Sefira Everbright,2482,15.67,54.66,,,,
@@ -4356,6 +4371,9 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,96991,Trail Assist,59,56,4800,0,4.5,1076,Galvinquam Leafsyre,32.89,54.44,Marn Euhorn,2482,68.3,46.71,[96979],,,
 2482,96252,Tarnished Treasures,58,55,3100,0,3.0,1037,Phoebe Highfeather,54.48,63.91,Phoebe Highfeather,2482,54.48,63.91,,,,
 2482,93827,Windswept Wards,58,54,6200,11072,17.0,1019,Thobon Sapclaw,18.52,78.6,Thobon Sapclaw,2482,18.52,78.6,[91697],,,
+2482,98979,The Weight of the World,60,60,6600,2240,9.1,967,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Pauldrons of the Sentinel; no location: Shattered Pauldron of Rivendare
+2482,98981,The Weight of the World,60,60,6600,2240,9.1,967,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Pauldrons of the Harbinger; no location: Shattered Pauldron of Rivendare
+2482,99004,The Weight of the World,60,60,6600,2240,9.1,967,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Pauldrons of the Warden; no location: Shattered Pauldron of Rivendare
 2482,92011,Rubble Rummage,58,54,6200,0,6.5,950,Kaylaena Springwhisper,60.1,61.18,Kaylaena Springwhisper,2482,60.1,61.18,[92009],92328,,
 2482,93521,Challenger of the Gods,60,57,1650,0,1.7,947,Bookshelf,76.92,35.4,Tiala Whitemane,2482,68.85,50.6,[92169],,,
 2482,91696,Open Season,58,54,6200,0,6.9,903,Barkskin Matriarch,31.5,58.59,Brerufa,2482,20.56,71.73,[91698],,,
