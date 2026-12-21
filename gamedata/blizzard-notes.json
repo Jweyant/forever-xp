@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "blue_seen": "2026-12-19T01:26:25Z",
+ "blue_seen": "2026-12-21T18:54:02Z",
  "sources": [
   {
    "id": 2447984,
@@ -74,6 +74,15 @@
   }
  ],
  "announcements": [
+  {
+   "id": 2457893,
+   "date": "2026-12-21",
+   "title": "Mage Tuning Incoming - December 22",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893",
+   "category": "General Discussion",
+   "kind": "Forum post",
+   "excerpt": "With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data. Classes Mage Pyroblast (non-periodic) base impact damage increased by 11%. Fire B…"
+  },
   {
    "id": 2455660,
    "date": "2026-12-19",
