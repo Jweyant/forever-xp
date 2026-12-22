@@ -4,24 +4,24 @@ Forever client build 1.60.1.71542.
 
 - Equippable items: 13024 (by quality: {0: 439, 1: 1196, 2: 5125, 3: 3894, 4: 2346, 5: 14, 6: 10})
 - Item sets: 235
-- Items with a known source: 12042
-- Items with no known source yet: 982
+- Items with a known source: 12156
+- Items with no known source yet: 868
 - Items with a display id (3D model): 12616
 - New in Forever (not in the classic item list): 3780
 - Changed in Forever: 566
 - Gear the client lists without stats: 11129. Stats from wowsims: 5702; classic stats only: 738; left out (no source has it): 4689
-- Sources from wowsims (no other database lists one): 1913
+- Sources from wowsims (no other database lists one): 2027
 - Other items (consumables, trade goods, recipes, quest items...): 10211 (10174 with an icon)
 
 Dungeon journal:
 - JournalInstance: unavailable (HTTP Error 400: Bad Request)
 
-Cross-check with wowsims (items both have stats for): 5792 compared, 1030 differ.
+Cross-check with wowsims (items both have stats for): 5792 compared, 1025 differ.
 - armor: 419
 - dps: 293
 - blockv: 121
 - sp: 112
-- sta: 51
+- sta: 50
 - sp_shadow: 50
 - sp_fire: 47
 - sp_frost: 36
@@ -29,8 +29,8 @@ Cross-check with wowsims (items both have stats for): 5792 compared, 1030 differ
 - sp_arcane: 22
 - str: 21
 - sp_holy: 18
-- spi: 17
-- int: 14
+- spi: 15
+- int: 13
 - frost_res: 11
 - arcane_res: 10
 - fire_res: 10
@@ -41,11 +41,10 @@ Cross-check with wowsims (items both have stats for): 5792 compared, 1030 differ
 - mp5: 6
 - def: 5
 - block: 4
-- agi: 4
+- agi: 3
 - crit: 3
 - rap: 2
 - spen: 2
-- parry: 1
 
 Examples:
 - Green Iron Hauberk (3844): armor 238 here, 358 in wowsims
@@ -57,4 +56,4 @@ Examples:
 - Icefury Wand (7514): sp_frost 0 here, 9 in wowsims
 - Phantom Blade (7961): dps 32.9 here, 32.5 in wowsims
 
-Sources: cmangos 9f8848e, AtlasLoot 8e99341, opendata 4f68475, wowsims 005dd0c, Questie 05524ae
+Sources: cmangos 9f8848e, AtlasLoot 8e99341, opendata 4f68475, wowsims 41895b4, Questie 5a68449
