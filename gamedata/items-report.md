@@ -10,7 +10,7 @@ Forever client build 1.60.1.71619.
 - New in Forever (not in the classic item list): 3781
 - Changed in Forever: 566
 - Gear the client lists without stats: 11129. Stats from wowsims: 5704; classic stats only: 737; left out (no source has it): 4688
-- Sources from wowsims (no other database lists one): 2044
+- Sources from wowsims (no other database lists one): 2038
 - Other items (consumables, trade goods, recipes, quest items...): 10211 (10174 with an icon)
 
 Dungeon journal:
@@ -56,4 +56,4 @@ Examples:
 - Icefury Wand (7514): sp_frost 0 here, 9 in wowsims
 - Phantom Blade (7961): dps 32.9 here, 32.5 in wowsims
 
-Sources: cmangos 1324a15, AtlasLoot 8e99341, opendata 4f68475, wowsims 38e7a8b, Questie f310acf
+Sources: cmangos c68b2b7, AtlasLoot 8e99341, opendata 4f68475, wowsims 98b4a38, Questie 0d50b8d

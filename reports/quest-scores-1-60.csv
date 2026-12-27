@@ -127,8 +127,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1412,99196,A Donation of Wool,60,12,6600,0,6.4,1036,Oura Stormspinner,34.19,22.45,Oura Stormspinner,1412,34.19,22.45,,,,
 1412,96261,The Broodmother,30,23,3050,199,3.6,905,Muln Earthfury,33.4,22.58,Muln Earthfury,1412,33.4,22.58,[96259],,,
 1412,96241,"Talkin' bout Toxins, Mon",29,23,2350,1940,4.8,902,Mazu'kon,32.5,20.66,Mazu'kon,1412,32.5,20.66,,,,
-1412,96260,Stronger than Steel,29,23,1750,1110,3.4,839,Yorn Grimtotem,32.47,19.98,Yorn Grimtotem,1412,32.47,19.98,,,,
-1412,96259,Defending the Dead,29,23,2350,3790,8.0,767,Muln Earthfury,33.4,22.58,Muln Earthfury,1412,33.4,22.58,,96261,,
+1412,96260,Stronger than Steel,29,23,1750,1110,3.4,838,Yorn Grimtotem,32.47,19.98,Yorn Grimtotem,1412,32.47,19.98,,,,
+1412,96259,Defending the Dead,29,23,2350,3790,8.0,766,Muln Earthfury,33.4,22.58,Muln Earthfury,1412,33.4,22.58,,96261,,
 1412,6087,Taming the Beast,10,10,840,75,1.6,580,Yaw Sharpmane,46.93,59.65,Yaw Sharpmane,1412,46.93,59.65,[6061],6088,,
 1412,96605,The Great Outdoors,6,4,405,0,0.7,567,Kaga Wildhoof,46.13,67.4,Kaga Wildhoof,1412,46.13,67.4,,,,
 1412,99411,Kyle's Gone Missing!,7,5,630,90,1.5,491,Ahab Wheathoof,47.28,57.63,Ahab Wheathoof,1412,47.28,57.63,,,,Kyle the Frenzied level 12
@@ -318,11 +318,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1413,1062,Goblin Invaders,19,13,1450,2115,11.7,304,Seereth Stonebreak,35.26,27.88,Seereth Stonebreak,1413,35.26,27.88,,,,
 1413,1838,Brutal Armor,30,20,3650,7076,36.4,295,Thun'grim Firegaze,57.23,30.34,Thun'grim Firegaze,1413,57.23,30.34,[1824],1848,,no location: Iron Bar; no location: Vial of Phlogiston
 1413,893,Weapons of Choice,24,17,1950,936,10.0,288,Tatternack Steelforge,45.1,57.68,Tatternack Steelforge,1413,45.1,57.68,,1153,,
-1413,97253,Parts and Pieces,15,9,1050,0,3.7,286,Wrenix the Wretched,63.07,36.32,Wrenix the Wretched,1413,63.07,36.32,,,,
 1413,891,The Guns of Northwatch,20,13,1550,2287,13.6,282,Captain Thalo'thas Brightsun,62.29,39.03,Captain Thalo'thas Brightsun,1413,62.29,39.03,,,,
 1413,1060,Letter to Jin'Zil,20,15,1550,0,5.5,282,Darsok Swiftdagger,51.62,30.9,Witch Doctor Jin'Zil,1442,74.54,97.94,[876],,,
 1413,848,Fungal Spores,15,10,1050,0,3.7,281,Apothecary Helbrim,51.44,30.15,Apothecary Helbrim,1413,51.44,30.15,,853,,
 1413,852,Hezrul Bloodmark,19,11,1100,282,4.9,281,Regthar Deathgate,45.34,28.41,Regthar Deathgate,1413,45.34,28.41,[851],4021,,
+1413,97253,Parts and Pieces,15,9,1050,0,3.7,281,Wrenix the Wretched,63.07,36.32,Wrenix the Wretched,1413,63.07,36.32,,,,
 1413,842,Crossroads Conscription,12,10,910,0,3.3,279,Kargal Battlescar,62.26,19.38,Sergra Darkthorn,1413,52.23,31.01,[840],,,
 1413,3301,Mura Runetotem,15,10,1050,0,3.8,278,Tonga Runetotem,52.26,31.93,Mura Runetotem,1421,42.91,41.99,[880],,,
 1413,877,The Stagnant Oasis,16,10,1150,0,4.2,273,Tonga Runetotem,52.26,31.93,Tonga Runetotem,1413,52.26,31.93,[870],880,,
@@ -430,6 +430,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1416,96772,The Dragon's Journal,53,46,5250,610,0.8,7325,Archmage Lan'dalock,15.3,73.93,Archmage Lan'dalock,1416,15.3,73.93,,,,no location: Zarla's Journal
 1416,96770,The Witch Doctor's Head,46,39,5050,566,0.8,7020,Archmage Lan'dalock,15.3,73.93,Archmage Lan'dalock,1416,15.3,73.93,,,,no location: Zum'rah's Head
 1416,80411,The Talisman of Kazdor,50,45,4700,0,0.7,6714,Fahrad,84.45,80.32,Fahrad,1416,84.45,80.32,[80526],,,no location: Talisman of Kazdor
+1416,99191,A Donation of Wool,60,12,6600,0,1.0,6486,Belanaa Windveil,11.66,57.8,Belanaa Windveil,1416,11.66,57.8,,,,
 1416,99192,A Donation of Silk,60,26,6600,0,1.0,6486,Belanaa Windveil,11.66,57.8,Belanaa Windveil,1416,11.66,57.8,,,,
 1416,96771,Vengeance of the Highborne,45,37,3900,0,0.7,5571,Ranath Nightstride,17.8,65.95,Ranath Nightstride,1416,17.8,65.95,,,,no location: Zalfan Moonshadow
 1416,8375,Remember Alterac Valley!,60,51,8300,2040,2.0,5170,Alliance Brigadier General,39.29,82.33,Alliance Brigadier General,1416,39.29,82.33,,,,no location: Alterac Valley Mark of Honor
@@ -476,15 +477,14 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1416,7124,Capture a Mine,60,51,6600,0,7.6,864,Corporal Teeka Bloodsnarl,65.55,55.13,Corporal Teeka Bloodsnarl,1416,65.55,55.13,,,elite,
 1416,8234,Sealed Azure Bag,52,50,5100,600,6.6,858,Lord Jorach Ravenholdt,86.02,78.88,Archmage Xylem,1447,29.25,40.21,,8235,,
 1416,96609,A Taste of Home,52,44,5100,6000,13.3,832,Arille Azuregaze,18.51,65.68,Arille Azuregaze,1416,18.51,65.68,,,,
-1416,6983,You're a Mean One...,60,30,3450,0,4.6,742,Strange Snowman,35.44,72.46,Kaymard Copperpinch,1454,53.33,66.49,[6963],6984,,
+1416,6983,You're a Mean One...,60,30,3300,0,4.6,710,Strange Snowman,35.44,72.46,Kaymard Copperpinch,1454,53.33,66.49,[6963],6984,,
 1416,535,Valik,34,29,270,420,1.1,652,Henchman Valik,57.17,69.51,Henchman Valik,1416,57.17,69.51,,,,
-1416,99191,A Donation of Wool,60,12,660,0,1.0,649,Belanaa Windveil,11.66,57.8,Belanaa Windveil,1416,11.66,57.8,,,,
+1416,96781,What's the Big Idea?,36,24,2800,462,5.1,646,Myrokos Silentform,84.93,80.38,Myrokos Silentform,1416,84.93,80.38,[6681],96782,,
 1416,96779,Syndicate Sabotage,24,24,1950,168,3.3,645,Myrokos Silentform,84.93,80.38,Myrokos Silentform,1416,84.93,80.38,[6681],,,
-1416,96781,What's the Big Idea?,36,24,2800,462,5.1,645,Myrokos Silentform,84.93,80.38,Myrokos Silentform,1416,84.93,80.38,[6681],96782,,
 1416,80454,One Last Drop,50,45,4700,0,7.6,618,Zan Shivsproket,85.95,79.96,Dead Drop,1421,47.12,70.99,[80453],,,
 1416,79365,With Wind Beneath Your Wings,40,30,1550,0,3.8,411,Bath'rah the Windwatcher,80.5,66.92,Rau Cliffrunner,1441,46.14,51.71,,,,
 1416,96782,Covert Extraction,36,24,2800,0,8.0,350,Myrokos Silentform,84.93,80.38,Myrokos Silentform,1416,84.93,80.38,[96781],,,
-1416,7043,You're a Mean One...,60,30,3450,0,13.5,255,Strange Snowman,35.44,72.46,Wulmort Jinglepocket,1455,33.7,67.23,[7042],7045,,
+1416,7043,You're a Mean One...,60,30,3300,0,13.5,244,Strange Snowman,35.44,72.46,Wulmort Jinglepocket,1455,33.7,67.23,[7042],7045,,
 1416,96797,The Orphan,54,45,4100,0,28.1,146,Orphan Matron Aria,21.62,73.18,Lieutenant Connar,1419,66.07,19.4,,96798,,
 1416,1712,Cyclonian,40,30,2350,6840,77.6,118,Bath'rah the Windwatcher,80.5,66.92,Bath'rah the Windwatcher,1416,80.5,66.92,[1791],1713,,no location: Essence of the Exile
 1416,8411,Mastering the Elements,50,50,3800,0,43.5,87,Bath'rah the Windwatcher,80.5,66.92,Bath'rah the Windwatcher,1416,80.5,66.92,,8412,,
@@ -966,10 +966,10 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,7621,A Warning,60,60,6600,0,0.2,13200,Eris Havenfire,17.21,12.79,Eris Havenfire,1423,17.21,12.79,,,,
 1423,8650,Snowcrown the Elder,60,1,6600,0,0.2,13200,Elder Snowcrown,71.69,50.72,Elder Snowcrown,1423,71.69,50.72,,,,
 1423,8688,Windrun the Elder,60,1,6600,0,0.2,13200,Elder Windrun,34.06,64.1,Elder Windrun,1423,34.06,64.1,,,,
-1423,8948,Anthion's Old Friend,60,58,6600,0,0.2,13200,Anthion Harmon,26.11,11.3,Falrin Treeshaper,,,,[8947],8949,,
+1423,8948,Anthion's Old Friend,60,58,6600,0,0.2,13200,Anthion Harmon,26.11,11.66,Falrin Treeshaper,,,,[8947],8949,,
 1423,9123,The Dread Citadel - Naxxramas,60,60,6600,0,0.2,13200,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9033,,
 1423,5251,The Archivist,60,55,8300,357,0.7,12367,Duke Nicholas Zverenhoff,71.63,50.09,Duke Nicholas Zverenhoff,1423,71.63,50.09,,5262,,no location: Archivist Galford; no location: Scarlet Archive
-1423,8945,Dead Man's Plea,60,58,8300,357,0.7,12367,Anthion Harmon,26.11,11.3,Ysida Harmon,,,,"[8929, 8930]",8946,,no location: Ysida Harmon
+1423,8945,Dead Man's Plea,60,58,8300,357,0.7,12367,Anthion Harmon,26.11,11.66,Ysida Harmon,,,,"[8929, 8930]",8946,,no location: Ysida Harmon
 1423,5263,Above and Beyond,60,55,8300,780,0.8,11350,Duke Nicholas Zverenhoff,71.63,50.09,Duke Nicholas Zverenhoff,1423,71.63,50.09,[5262],5264,,no location: Head of Baron Rivendare
 1423,5214,The Great Ezra Grimm,60,55,8300,748,0.8,11310,Smokey LaRue,70.88,48.43,Smokey LaRue,1423,70.88,48.43,,,,no location: Grimm's Premium Tobacco
 1423,84332,A Thane's Gratitude,59,54,4800,0,0.2,9600,Mysterious Chest,23.1,73.52,Mysterious Chest,1423,23.1,73.52,[84414],,,
@@ -998,19 +998,18 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,5211,Defenders of Darrowshire,55,50,5650,5430,6.7,1663,Carlin Redpath,71.7,50.04,Carlin Redpath,1423,71.7,50.04,,,,
 1423,97186,Manna-Enriched Horse Feed,60,60,6600,13600,12.2,1656,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,,,,no location: Enriched Manna Biscuit
 1423,6026,That's Asking A Lot,58,54,6200,12540,11.6,1616,Smokey LaRue,70.88,48.43,Smokey LaRue,1423,70.88,48.43,,6041,,no location: Thorium Bar; no location: Golden Rod; no location: Hi-Explosive Bomb; no location: Unstable Trigger
-1423,97413,Anthion's Parting Words,60,58,6600,2340,5.6,1605,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
-1423,84194,Anthion's Parting Words,60,58,6600,2274,5.6,1593,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
+1423,97413,Anthion's Parting Words,60,58,6600,2340,5.6,1605,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
+1423,84194,Anthion's Parting Words,60,58,6600,2274,5.6,1593,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
 1423,97988,Orgrimmar's Windshapers,57,53,6000,0,3.8,1591,Adon,50.92,11.48,Corswyn Aseril,1454,38.1,39.01,[98109],,,
-1423,84190,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,84191,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,84192,Anthion's Parting Words,60,58,6600,2240,5.6,1587,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
-1423,84188,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,84193,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
-1423,84187,Anthion's Parting Words,60,58,6600,2174,5.6,1575,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
-1423,84189,Anthion's Parting Words,60,58,6600,1988,5.6,1541,Anthion Harmon,26.11,11.3,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
+1423,84190,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
+1423,84191,Anthion's Parting Words,60,58,6600,2242,5.6,1587,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
+1423,84192,Anthion's Parting Words,60,58,6600,2240,5.6,1587,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
+1423,84188,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
+1423,84193,Anthion's Parting Words,60,58,6600,2208,5.6,1581,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
+1423,84187,Anthion's Parting Words,60,58,6600,2174,5.6,1575,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
+1423,84189,Anthion's Parting Words,60,58,6600,1988,5.6,1541,Anthion Harmon,26.11,11.66,Mokvar,1454,34.96,38.26,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,5544,Carrion Grubbage,56,52,5800,9600,10.3,1497,Tirion Fordring,5.16,35.57,Tirion Fordring,1423,5.16,35.57,,,,
-1423,8947,Anthion's Strange Request,60,58,6600,20400,18.2,1484,Anthion Harmon,26.11,11.3,Anthion Harmon,1423,26.11,11.3,[8946],8948,,no location: Dark Iron Bar; no location: Enchanted Leather; no location: Mooncloth; no location: Cured Rugged Hide
-1423,9121,The Dread Citadel - Naxxramas,60,60,6600,1964,5.8,1474,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9033,,no location: Nexus Crystal
+1423,8947,Anthion's Strange Request,60,58,6600,20400,18.2,1484,Anthion Harmon,26.11,11.66,Anthion Harmon,1423,26.11,11.66,[8946],8948,,no location: Dark Iron Bar; no location: Enchanted Leather; no location: Mooncloth; no location: Cured Rugged Hide
 1423,6164,Augustus' Receipt Book,55,50,1400,0,1.0,1384,Augustus the Touched,11.36,26.37,Augustus the Touched,1423,11.36,26.37,,,,
 1423,5742,Redemption,56,52,580,384,0.7,1377,Tirion Fordring,5.16,35.57,Tirion Fordring,1423,5.16,35.57,"[5542, 5543, 5544]",5781,,Tirion Fordring level 61
 1423,9232,The Only Song I Know...,60,60,6600,604,5.4,1326,Craftsman Wilhelm,71.24,49.9,Craftsman Wilhelm,1423,71.24,49.9,[9033],,elite,no location: Frozen Rune
@@ -1028,11 +1027,12 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,9243,Polar Tunic,60,60,6600,15790,19.5,1147,Craftsman Wilhelm,71.24,49.9,Craftsman Wilhelm,1423,71.24,49.9,[9233],,elite,no location: Frozen Rune; no location: Enchanted Leather; no location: Cured Rugged Hide
 1423,5503,Argent Dawn Commission,55,50,560,0,0.2,1120,Duke Nicholas Zverenhoff,71.63,50.09,Duke Nicholas Zverenhoff,1423,71.63,50.09,,,,
 1423,9246,Icy Scale Breastplate,60,60,6600,21834,25.5,1114,Craftsman Wilhelm,71.24,49.9,Craftsman Wilhelm,1423,71.24,49.9,[9233],,elite,no location: Frozen Rune; no location: Heavy Scorpid Scale; no location: Cured Rugged Hide
+1423,9121,The Dread Citadel - Naxxramas,60,60,6600,1964,7.8,1098,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9033,,no location: Nexus Crystal
+1423,6148,"The Scarlet Oracle, Demetria",60,56,8300,374,8.0,1086,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,[6147],,,
 1423,5212,The Flesh Does Not Lie,60,55,6600,0,6.2,1065,Betina Bigglezink,71.66,49.94,Betina Bigglezink,1423,71.66,49.94,,5213,,no location: Plagued Flesh Sample
 1423,5281,The Restless Souls,60,55,6600,0,6.5,1019,Caretaker Alen,69.93,53.72,Egan,1423,11.36,26.6,,5282,,
 1423,9085,Shadows of Doom,60,50,6600,357,6.9,1003,Commander Thomas Helleran,71.15,50.61,Commander Thomas Helleran,1423,71.15,50.61,,,,
 1423,6042,Un-Life's Little Annoyances,58,54,6200,9320,15.6,993,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,,,,
-1423,6148,"The Scarlet Oracle, Demetria",60,56,8300,374,8.9,971,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,[6147],,,
 1423,5781,Of Forgotten Memories,57,52,6000,682,7.3,913,Tirion Fordring,5.16,35.57,Tirion Fordring,1423,5.16,35.57,[5742],5845,,
 1423,5247,Fragments of the Past,57,53,6000,3900,11.1,891,Aurora Skycaller,46.49,16.03,Aurora Skycaller,1423,46.49,16.03,[5246],,,no location: Enchanted Thorium Bar; no location: Crystal Restore
 1423,6136,The Corpulent One,60,56,6600,374,7.9,881,Nathanos Blightcaller,22.23,63.51,Nathanos Blightcaller,1423,22.23,63.51,"[6022, 6042, 6133]",,,
@@ -1057,15 +1057,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1423,9126,Bonescythe Digs,60,55,6600,2220,19.5,452,Rohan the Assassin,71.62,48.91,Rohan the Assassin,1423,71.62,48.91,,9127,elite,
 1423,9128,The Elemental Equation,60,55,6600,2220,20.6,428,Archmage Angela Dosantos,71.7,48.69,Archmage Angela Dosantos,1423,71.7,48.69,,9129,elite,
 1423,8152,Rapid Escape,57,53,3000,0,7.1,421,Argent Wayfinder,4.04,32.99,Argent Medic,1423,70.88,48.21,[7790],97986,,
-1423,84182,Anthion's Parting Words,60,58,6600,2340,22.3,400,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
-1423,84186,Anthion's Parting Words,60,58,6600,2274,22.3,397,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
-1423,84183,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
-1423,84184,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
-1423,97449,Anthion's Parting Words,60,58,6600,2240,22.3,396,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
-1423,84180,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
-1423,84185,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
-1423,84179,Anthion's Parting Words,60,58,6600,2174,22.3,393,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
-1423,84181,Anthion's Parting Words,60,58,6600,1988,22.3,385,Anthion Harmon,26.11,11.3,Deliana,1455,43.56,52.65,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
+1423,84182,Anthion's Parting Words,60,58,6600,2340,22.3,401,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Lightforge Boots; no location: Lightforge Legplates; no location: Lightforge Spaulders
+1423,84186,Anthion's Parting Words,60,58,6600,2274,22.3,398,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Valor; no location: Legplates of Valor; no location: Spaulders of Valor
+1423,84183,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Devout Sandals; no location: Devout Skirt; no location: Devout Mantle
+1423,84184,Anthion's Parting Words,60,58,6600,2242,22.3,396,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Shadowcraft Boots; no location: Shadowcraft Pants; no location: Shadowcraft Spaulders
+1423,97449,Anthion's Parting Words,60,58,6600,2240,22.3,396,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Boots of Elements; no location: Kilt of Elements; no location: Pauldrons of Elements
+1423,84180,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Beaststalker's Boots; no location: Beaststalker's Pants; no location: Beaststalker's Mantle
+1423,84185,Anthion's Parting Words,60,58,6600,2208,22.3,395,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Dreadmist Sandals; no location: Dreadmist Leggings; no location: Dreadmist Mantle
+1423,84179,Anthion's Parting Words,60,58,6600,2174,22.3,393,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Wildheart Boots; no location: Wildheart Kilt; no location: Wildheart Spaulders
+1423,84181,Anthion's Parting Words,60,58,6600,1988,22.3,385,Anthion Harmon,26.11,11.66,Deliana,1455,43.56,52.65,[9015],8960,,no location: Magister's Boots; no location: Magister's Leggings; no location: Magister's Mantle
 1423,9665,Bolstering Our Defenses,60,55,6600,0,18.9,349,Emmisary Gormok,70.37,47.94,Emmisary Gormok,1423,70.37,47.94,,,elite,
 1423,9664,Establishing New Outposts,60,55,6600,0,19.1,345,Emmisary Whitebeard,71.51,49.66,Emmisary Whitebeard,1423,71.51,49.66,,,elite,
 1423,5941,Return to Chromie,60,50,3300,0,10.1,328,Carlin Redpath,71.7,50.04,Chromie,1422,39.46,66.76,[5206],5721,,
@@ -1082,7 +1082,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1424,96986,The Grave Knight,33,24,2650,0,0.7,3786,Melisara,62.63,20.65,Melisara,1424,62.63,20.65,,,,no location: Atrexis the Grave Knight
 1424,95787,Take Two With Water,40,30,3150,0,0.9,3635,Loremaster Dibbs,50.57,57.09,Loremaster Dibbs,1424,50.57,57.09,[95786],,,no location: The First Tablet of I'lalai; no location: The Second Tablet of I'lalai; no location: The Third Tablet of I'lalai; no location: The Fourth Tablet of I'lalai
 1424,499,Elixir of Suffering,22,19,1750,0,0.2,3500,Apothecary Lydon,61.44,19.06,Umpi,1424,61.55,19.14,[496],,,
-1424,99326,Your First Horse,40,40,3150,0,1.1,2778,Merideth Carlson,52.19,55.48,Merideth Carlson,1424,52.19,55.48,,,,
+1424,99326,Your First Horse,40,40,3150,0,1.1,2775,Merideth Carlson,52.19,55.48,Merideth Carlson,1424,52.19,55.48,,,,
 1424,81944,A Newly Discovered Purpose...,53,45,1300,0,0.2,2600,Brave Stonetorch,67.48,14.8,Brave Stonetorch,1424,67.48,14.8,,,,
 1424,8373,The Power of Pine,60,25,1650,0,0.7,2319,Sergeant Hartman,50.0,57.35,Sergeant Hartman,1424,50.0,57.35,,,,
 1424,2938,Venom to the Undercity,55,40,8450,0,4.8,1750,Apothecary Lydon,61.44,19.06,Master Apothecary Faranell,1458,48.82,69.28,[2937],,,
@@ -1308,7 +1308,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1426,6086,Training the Beast,10,10,420,0,2.6,161,Grif Wildheart,45.81,53.04,Belia Thundergranite,1455,70.86,85.83,[6085],,,
 1426,96050,Camping 101: Fishing,6,4,270,84,2.2,161,Eric Brighthammer,46.7,53.94,Paxton Ganter,1426,35.48,40.22,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Paxton Ganter level 10
 1426,94373,Call of Earth,4,4,270,252,3.4,154,Teo Hammerstorm,28.79,66.18,Teo Hammerstorm,1426,28.79,66.18,,94374,,
-1426,99162,Treacherous Cold,8,5,700,0,4.6,151,Father Gavin,57.73,44.88,Father Gavin,1426,57.73,44.88,[99159],,,
+1426,99162,Treacherous Cold,8,5,700,0,4.7,151,Father Gavin,57.73,44.88,Father Gavin,1426,57.73,44.88,[99159],,,
 1426,420,Senir's Observations,5,1,335,0,2.3,146,Mountaineer Thalos,33.48,71.84,Senir Whitebeard,1426,46.73,53.83,[282],,,
 1426,466,Search for Incendicite,22,20,1750,0,12.0,146,Pilot Stonegear,49.62,48.61,Pilot Stonegear,1426,49.62,48.61,,,,
 1426,2218,Road to Salvation,10,10,420,0,2.9,146,Hogral Bakkan,47.56,52.61,Hulfdan Blackbeard,1455,51.96,14.84,,2238,,
@@ -1402,7 +1402,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1428,4262,Overmaster Pyron,52,48,5100,315,0.7,7736,Jalinda Sprig,85.41,70.06,Jalinda Sprig,1428,85.41,70.06,,4263,,no location: Overmaster Pyron
 1428,3802,Dark Iron Legacy,52,48,5100,690,0.8,7238,Franclorn Forgewright,28.96,28.93,Monument of Franclorn Forgewright,,,,[3801],,,no location: Ironfel
 1428,4023,A Taste of Flame,54,52,5450,650,0.9,6787,Cyrus Therepentous,95.09,31.56,Cyrus Therepentous,1428,95.09,31.56,,4024,,
-1428,4735,Egg Collection,60,57,9950,0,1.5,6489,Tinkee Steamboil,65.24,24.0,Tinkee Steamboil,1428,65.24,24.0,[4734],5522,elite,no location: Rookery Egg
+1428,4735,Egg Collection,60,57,9950,0,1.5,6489,Tinkee Steamboil,65.24,24.0,Tinkee Steamboil,1428,65.24,24.0,[4734],5522,elite,no location: Collected Dragon Egg
 1428,7564,Wildeyes,58,60,3100,0,0.2,6200,Mor'zul Bloodbringer,12.69,31.64,Gorzeeki Wildeyes,1428,12.44,31.63,[7563],,,
 1428,4022,A Taste of Flame,54,52,5450,991,1.2,5373,Cyrus Therepentous,95.09,31.56,Cyrus Therepentous,1428,95.09,31.56,[3481],4024,,
 1428,7630,Arcanite,60,60,6600,2040,2.0,4320,Gorzeeki Wildeyes,12.44,31.63,Gorzeeki Wildeyes,1428,12.44,31.63,"[7626, 7627, 7628]",,,no location: Arcanite Bar
@@ -1415,7 +1415,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1428,7623,Lord Banehollow,58,60,6200,0,3.8,1644,Gorzeeki Wildeyes,12.44,31.63,Lord Banehollow,1448,35.93,44.42,,7624,,
 1428,4183,The True Masters,54,48,4100,0,2.6,1574,Helendis Riverhorn,85.82,68.95,Magistrate Solomon,1433,24.9,44.45,[4182],4184,,
 1428,84211,Poacher's Den,60,58,6600,1208,5.0,1569,Red Bag,53.0,24.4,Nami,1452,61.32,36.9,[84146],84212,,
-1428,3822,Krom'Grul,53,48,5250,670,4.1,1445,Sha'ni Proudtusk,80.01,45.38,Thal'trak Proudtusk,1418,3.36,48.06,[3821],,,
+1428,3822,Krom'Grul,53,48,5250,670,3.9,1509,Sha'ni Proudtusk,80.01,45.38,Thal'trak Proudtusk,1418,3.36,48.06,[3821],,,
 1428,3823,Extinguish the Firegut,52,48,5100,9135,11.3,1264,Oralius,84.56,68.68,Oralius,1428,84.56,68.68,,3824,,
 1428,7627,Wheel of the Black March,60,60,6600,4080,8.8,1215,Mor'zul Bloodbringer,12.69,31.64,Gorzeeki Wildeyes,1428,12.44,31.63,[7564],,,no location: Large Brilliant Shard
 1428,4182,Dragonkin Menace,54,48,5450,12650,16.1,1123,Helendis Riverhorn,85.82,68.95,Helendis Riverhorn,1428,85.82,68.95,,4183,,
@@ -1438,7 +1438,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1429,97170,Learning to Ride,40,40,3150,0,0.7,4274,Randal Hunter,84.32,64.87,Katie Hunter,1429,84.15,65.49,,,,
 1429,97045,Your First Horse,40,40,3150,0,1.3,2487,Katie Hunter,84.15,65.49,Katie Hunter,1429,84.15,65.49,,,,
 1429,75,The Legend of Stalvan,28,22,1150,0,0.8,1455,Marshal Haggard,84.61,69.38,Marshal Haggard,1429,84.61,69.38,[74],78,,
-1429,91738,An Apple Treat,10,7,630,180,0.8,1012,Sergeant De Vries,24.08,73.2,Sergeant De Vries,1429,24.08,73.2,,,,no location: Thunder Applejack
+1429,91738,An Apple Treat,10,7,840,180,0.8,1275,Sergeant De Vries,24.08,73.2,Sergeant De Vries,1429,24.08,73.2,,,,no location: Thunder Applejack
 1429,94793,Training the Beast,10,10,420,0,0.3,840,Josephine Carson,41.15,66.23,Isaac Chan,1429,41.79,66.37,[94864],,,
 1429,346,Return to Kristoff,24,20,1950,0,2.5,766,Brother Paxton,49.61,40.41,Brother Kristoff,1453,55.04,54.16,[347],,,
 1429,3905,Grape Manifest,4,2,355,0,0.4,710,Milly Osworth,50.69,39.35,Brother Neals,1429,49.47,41.59,[3904],,,
@@ -1664,8 +1664,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1432,2501,Badlands Reagent Run II,44,40,3750,1716,10.1,542,Ghak Healtouch,37.07,49.38,Ghak Healtouch,1432,37.07,49.38,"[2500, 17]",,,
 1432,237,In Defense of the King's Lands,15,10,1050,2300,7.2,464,Mountaineer Gravelgaw,23.54,76.4,Mountaineer Gravelgaw,1432,23.54,76.4,[224],263,,
 1432,267,The Trogg Threat,12,10,910,1680,5.8,444,Captain Rugelfuss,23.23,73.68,Captain Rugelfuss,1432,23.23,73.68,,,,
-1432,86758,Twisting the Knife,16,12,1150,240,3.2,436,Marek Ironheart,81.76,61.66,Marek Ironheart,1432,81.76,61.66,,,,
 1432,738,Find Agmond,38,30,1450,0,3.3,435,Prospector Ironband,65.93,65.62,Battered Dwarven Skeleton,1418,50.89,62.4,,739,,
+1432,86758,Twisting the Knife,16,12,1150,240,3.2,435,Marek Ironheart,81.76,61.66,Marek Ironheart,1432,81.76,61.66,,,,
 1432,263,In Defense of the King's Lands,15,10,1050,2520,8.5,421,Mountaineer Wallbang,23.47,74.51,Mountaineer Wallbang,1432,23.47,74.51,[237],,,
 1432,6387,Honor Students,10,10,210,0,0.4,420,Brock Stoneseeker,37.02,47.81,Thorgrum Borrelson,1432,33.94,50.95,,6391,,
 1432,224,In Defense of the King's Lands,12,10,910,2100,7.4,405,Mountaineer Cobbleflint,22.07,73.13,Mountaineer Cobbleflint,1432,22.07,73.13,,237,,
@@ -1715,7 +1715,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1433,125,The Lost Tools,16,15,880,0,1.4,619,Foreman Oslow,27.05,48.64,Foreman Oslow,1433,27.05,48.64,,89,,
 1433,169,WANTED: Gath'Ilzogg,26,15,2650,356,5.0,604,Wanted: Gath'Ilzogg,24.53,46.16,Magistrate Solomon,1433,24.9,44.45,,,,
 1433,128,Blackrock Bounty,25,20,2000,2595,7.6,603,Guard Howe,26.45,57.85,Guard Howe,1433,26.45,57.85,,,,
-1433,95817,Rotgath Stonebeard,60,1,6600,0,11.8,559,Elaine Compton,10.28,70.99,Rotgath Stonebeard,1455,52.36,42.55,[95816],95818,,
 1433,89,The Everstill Bridge,20,15,1550,2480,7.3,554,Foreman Oslow,27.05,48.64,Foreman Oslow,1433,27.05,48.64,[125],98386,,
 1433,131,Delivering Daffodils,15,12,270,0,0.5,540,Martie Jainrose,16.77,46.33,Darcy,1433,21.53,44.3,[130],,,
 1433,2282,Alther's Mill,20,16,1550,0,2.9,535,Lucius,22.97,52.04,Lucius,1433,22.97,52.04,[2281],,,
@@ -1742,6 +1741,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1433,1702,The Shieldsmith,22,20,435,0,7.0,62,Yorus Barleybrew,21.49,44.72,Furen Longbeard,1453,64.62,37.23,[1699],1701,,
 1433,118,The Price of Shoes,18,14,340,0,5.8,59,Verner Osgood,25.88,47.27,Smith Argus,1429,41.71,65.54,,119,,
 1433,143,Messenger to Westfall,14,14,490,0,8.6,57,Magistrate Solomon,24.9,44.45,Gryan Stoutmantle,1436,56.33,47.52,[121],144,,
+1433,95817,Rotgath Stonebeard,60,1,660,0,11.8,56,Elaine Compton,10.28,70.99,Rotgath Stonebeard,1455,52.36,42.55,[95816],95818,,
 1433,1097,Elmore's Task,15,9,105,0,7.5,14,Verner Osgood,25.88,47.27,Grimand Elmore,1453,59.73,33.78,,353,,
 1434,8240,A Bijou for Zanza,60,58,9950,0,0.2,19900,Vinchaxa,14.5,15.83,Vinchaxa,1434,14.5,15.83,,,,
 1434,3721,An OOX of Your Own,50,45,7100,0,0.2,14200,Oglethorpe Obnoticus,28.36,76.35,Oglethorpe Obnoticus,1434,28.36,76.35,"[648, 836, 2767]",,,
@@ -2078,8 +2078,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1437,98815,Highland Hides,28,24,1150,1440,2.6,996,James Halloran,8.55,55.74,James Halloran,1437,8.55,55.74,[484],,,no location: Thicket Raptor Hide
 1437,526,Lightforge Ingots,29,20,1750,1940,3.8,965,Glorin Steelbrow,10.58,60.59,Glorin Steelbrow,1437,10.58,60.59,[321],322,,
 1437,275,Blisters on the Land,26,20,2650,1360,4.2,952,Rethiel the Greenwarden,56.37,40.4,Rethiel the Greenwarden,1437,56.37,40.4,[277],98283,,
-1437,98291,Death to the Dragonmaw,30,22,3050,4776,9.2,853,Howin Kindfeather,49.36,42.13,Howin Kindfeather,1437,49.36,42.13,"[98245, 98246]",98297,,
-1437,98283,Carnage,30,22,3050,650,4.5,825,Rethiel the Greenwarden,56.37,40.4,Rethiel the Greenwarden,1437,56.37,40.4,[275],,,
+1437,98291,Death to the Dragonmaw,30,22,3050,4776,9.2,854,Howin Kindfeather,49.36,42.13,Howin Kindfeather,1437,49.36,42.13,"[98245, 98246]",98297,,
+1437,98283,Carnage,30,22,3050,650,4.5,826,Rethiel the Greenwarden,56.37,40.4,Rethiel the Greenwarden,1437,56.37,40.4,[275],,,
 1437,295,Ormer's Revenge,27,22,2200,3580,7.1,811,Ormer Ironbraid,38.18,50.89,Ormer Ironbraid,1437,38.18,50.89,[294],296,,
 1437,303,The Dark Iron War,30,22,2450,4670,8.8,810,Motley Garmason,49.67,18.23,Motley Garmason,1437,49.67,18.23,,378,,
 1437,286,Return the Statuette,25,20,1500,0,1.9,809,Half-buried Barrel,13.94,34.81,Karl Boran,1437,8.32,58.57,[285],98189,,
@@ -2169,7 +2169,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1438,99053,Escaping Ban'ethil,10,4,840,0,2.5,335,Sentinel Lynessa Duskblossom,44.68,58.91,Sentinel Kyra Starsong,1438,56.0,59.52,,,,
 1438,98403,Twisted Hatred,12,4,910,2480,10.2,333,Tallonkai Swiftroot,55.57,56.95,Tallonkai Swiftroot,1438,55.57,56.95,[932],,,
 1438,6102,Taming the Beast,10,10,840,75,2.8,327,Dazalar,56.68,59.49,Dazalar,1438,56.68,59.49,[6101],6103,,
-1438,99050,The Great Tree Provides,10,4,840,1080,6.2,308,Byancie,55.29,56.82,Byancie,1438,55.29,56.82,[99047],99073,,no location: Empty Vial; no location: Refreshing Spring Water
+1438,99050,The Great Tree Provides,10,4,840,1080,6.2,310,Byancie,55.29,56.82,Byancie,1438,55.29,56.82,[99047],99073,,no location: Empty Vial; no location: Refreshing Spring Water
 1438,488,Zenn's Bidding,5,4,450,1278,6.2,281,Zenn Foulhoof,60.35,56.16,Zenn Foulhoof,1438,60.35,56.16,,489,,
 1438,937,The Enchanted Glade,11,6,440,804,4.5,278,Sentinel Arynia Cloudsbreak,38.32,34.36,Sentinel Arynia Cloudsbreak,1438,38.32,34.36,,98392,,
 1438,935,Crown of the Earth,11,1,1100,0,4.2,263,Corithras Moonrage,56.14,61.71,Arch Druid Fandral Staghelm,1457,34.81,9.26,[7383],98046,,
@@ -2523,7 +2523,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1443,6027,Book of the Ancients,38,30,3550,482,4.5,895,Azore Aldamort,38.88,27.16,Azore Aldamort,1443,38.88,27.16,[5741],,,
 1443,92873,Proof of Concept,41,35,2450,218964,256.5,863,Orgrul,65.4,84.23,Orgrul,1443,65.4,84.23,[92847],92894,,
 1443,1366,Centaur Bounty,31,30,3750,6120,11.6,853,Felgur Twocuts,56.19,59.57,Felgur Twocuts,1443,56.19,59.57,[1365],,,
-1443,96222,Khan Hratha,42,35,4300,524,5.7,852,Umarak,43.47,78.93,Umarak,1443,43.47,78.93,,,,
+1443,96222,Khan Hratha,42,35,4300,524,5.7,851,Umarak,43.47,78.94,Umarak,1443,43.47,78.94,,,,
 1443,1467,Reagents for Reclaimers Inc.,40,30,3150,0,3.8,835,Kreldig Ungor,66.2,9.63,Roetten Stonehammer,1455,69.95,21.26,[1466],,,
 1443,1454,The Karnitol Shipwreck,39,30,3000,0,3.7,801,Kreldig Ungor,66.2,9.63,Karnitol's Chest,1443,36.11,30.45,[1453],1455,,
 1443,93044,A Cleansing Cry,38,35,2150,276,3.1,791,Uthek the Wise,36.22,79.25,Uthek the Wise,1443,36.22,79.25,[93041],93045,,Mulara level 42
@@ -2737,7 +2737,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1445,1322,The Black Shield,37,30,2850,2250,3.7,1362,Do'gol,36.53,30.79,Do'gol,1445,36.53,30.79,[1321],1323,,
 1445,1218,Soothing Spices,35,30,1350,1290,2.0,1320,"""Swamp Eye"" Jarl",55.44,26.27,"""Swamp Eye"" Jarl",1445,55.44,26.27,,1206,,no location: Soothing Spices
 1445,1201,Theramore Spies,35,30,2750,2124,3.8,1288,Nazeer Bloodpike,35.21,30.66,Nazeer Bloodpike,1445,35.21,30.66,,1202,,
-1445,98166,Your First Horse,40,40,1550,0,1.2,1266,Gregor MacVince,65.19,51.5,Gregor MacVince,1445,65.19,51.5,,,,
+1445,98166,Your First Horse,40,40,1550,0,1.2,1268,Gregor MacVince,65.19,51.5,Gregor MacVince,1445,65.19,51.5,,,,
 1445,1204,Mudrock Soup and Bugs,38,33,2850,3680,5.9,1114,Morgan Stern,66.34,45.47,Morgan Stern,1445,66.34,45.47,,1258,,
 1445,98215,"Dragon Scales, Post Burnt Tails",44,39,3750,9240,12.2,1061,Drazzit Dripvalve,41.01,75.73,Drazzit Dripvalve,1445,41.01,75.73,,,,
 1445,95198,The Return of the King?,53,48,1300,2562,3.7,1047,Sully McCleary,63.45,42.33,Sully McCleary,1445,63.45,42.33,[95196],95262,,Theramore Guard level 57
@@ -2853,10 +2853,10 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1446,2865,Scarab Shells,45,40,3900,2910,3.2,2128,Tran'rek,51.57,26.76,Tran'rek,1446,51.57,26.76,,,,no location: Uncracked Scarab Shell
 1446,8577,"Stewvul, Ex-B.F.F.",60,60,6600,0,3.8,1750,Narain Soothfancy,65.24,18.58,Inconspicuous Crate,1421,46.19,86.68,[8576],8578,elite,
 1446,8977,Return to Deliana,60,58,6600,0,3.8,1750,Mux Manascrambler,52.47,27.23,Deliana,1455,43.56,52.65,[8928],84170,,
+1446,97534,Gritty Business,45,40,2900,0,1.7,1734,Quinn,51.12,27.88,Quinn,1446,51.12,27.88,,,,
 1446,7653,Imperial Plate Belt,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,7655,Imperial Plate Bracer,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,7659,Imperial Plate Shoulders,60,50,6600,13600,12.2,1656,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
-1446,97534,Gritty Business,45,40,2900,0,1.8,1612,Quinn,51.12,27.88,Quinn,1446,51.12,27.88,,,,
 1446,7654,Imperial Plate Boots,60,50,6600,27200,24.2,1397,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,7657,Imperial Plate Helm,60,50,6600,34000,30.2,1344,Derotain Mudsipper,51.38,28.67,Derotain Mudsipper,1446,51.38,28.67,[7652],,,no location: Thorium Bar
 1446,864,Return to Apothecary Zinge,46,38,5050,0,3.8,1339,Chief Engineer Bilgewhizzle,52.46,28.51,Apothecary Zinge,1458,50.14,67.97,[654],,,
@@ -2950,18 +2950,18 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1447,3565,Xylem's Payment to Jediga,52,45,3800,0,1.4,2693,Archmage Xylem,29.25,40.21,Jediga,1447,22.56,51.42,[3561],,,
 1447,86927,Running Firewater,53,47,5250,0,2.1,2454,Legashi Cauldron,57.7,21.02,Elder Bramblesnap,1447,41.67,19.54,[86926],86812,,
 1447,88857,Saving a Sentinel,47,45,4200,0,1.9,2212,Sentinel Keldara Sunblade,20.62,61.91,Commander Truesong,1447,11.81,78.36,,,,
-1447,91608,Gettin' Buzzed,48,45,4400,3080,3.4,2170,Kurll,21.82,52.1,Kurll,1447,21.82,52.1,"[89001, 91488]",,,
+1447,91608,Gettin' Buzzed,48,45,4400,3080,3.4,2172,Kurll,21.82,52.1,Kurll,1447,21.82,52.1,"[89001, 91488]",,,
 1447,3509,The Name of the Beast,58,45,6200,0,2.9,2113,Loramus Thalipedes,60.82,66.35,Lord Arkkoroc,1447,77.13,42.79,[3508],3510,,
 1447,91488,Home on the Range,48,45,4400,2800,3.5,2053,Kurll,21.82,52.1,Kurll,1447,21.82,52.1,,,,
 1447,3461,Return to Tymor,52,45,7600,0,3.8,2015,Pilot Xiggs Fuselighter,77.81,91.4,Tymor,1455,30.96,4.83,[3449],,,
 1447,92066,The Twin Bears,55,47,1400,0,0.7,2000,Lorekeeper Nok,41.31,20.1,Lorekeeper Nok,1447,41.31,20.1,,,,no location: Totem of Ursoc; no location: Totem of Ursol
 1447,97327,Blackmaw Pouches,60,55,6600,1880,4.3,1954,Ekkal,42.0,38.88,Ekkal,1447,42.0,38.88,,96246,,
 1447,86813,Potential Panacea,53,47,2650,237,1.5,1952,Elder Bramblesnap,41.67,19.54,Elder Bramblesnap,1447,41.67,19.54,[86812],,,
-1447,86792,Thinning Their Forces,54,47,5450,5850,6.1,1850,Korsa,63.01,21.43,Korsa,1447,63.01,21.43,[86791],,,
 1447,86804,An Unlikely Source,53,47,3950,0,2.1,1847,Elder Bramblesnap,41.67,19.54,Legashi Cauldron,1447,57.7,21.02,[86799],86925,,
 1447,86812,Transmuted Tincture,53,47,3950,813,2.6,1841,Elder Bramblesnap,41.67,19.54,Elder Bramblesnap,1447,41.67,19.54,[86927],86813,,
+1447,86792,Thinning Their Forces,54,47,5450,5850,6.1,1840,Korsa,63.01,21.43,Korsa,1447,63.01,21.43,[86791],,,
 1447,3561,Delivery to Archmage Xylem,52,45,2550,0,1.4,1807,Jediga,22.56,51.42,Archmage Xylem,1447,29.25,40.21,[3517],3565,,
-1447,86926,"Felfire Burn, Cauldron Bubble",53,47,5250,0,3.0,1751,Legashi Cauldron,57.7,21.02,Legashi Cauldron,1447,57.7,21.02,[86925],86927,,
+1447,86926,"Felfire Burn, Cauldron Bubble",53,47,5250,0,3.0,1750,Legashi Cauldron,57.7,21.02,Legashi Cauldron,1447,57.7,21.02,[86925],86927,,
 1447,3507,Betrayed,56,44,7300,0,4.2,1738,Ag'tor Bloodfist,22.26,51.48,Belgrom Rockmaul,1454,75.23,34.24,[3506],,,
 1447,88917,Slithering Looters,52,47,5100,0,3.0,1697,Saria Fairmoon,50.56,42.7,Saria Fairmoon,1447,50.56,42.7,[88821],88884,,
 1447,9362,Warlord Krellian,60,60,9950,150,6.1,1653,Archmage Xylem,29.25,40.21,Archmage Xylem,1447,29.25,40.21,,9364,,
@@ -3006,7 +3006,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1447,8257,Blood of Morphaz,52,50,6350,630,10.6,657,Ogtinc,42.4,42.62,Greta Mosshoof,1448,51.21,82.11,[8256],,,no location: Blood of Morphaz
 1447,3541,Delivery to Jes'rimon,52,45,2550,0,4.1,618,Jediga,22.56,51.42,Jes'rimon,1454,55.52,34.08,[3517],3563,,
 1447,89038,A Monumental Task,55,47,5650,0,9.4,601,Saria Fairmoon,50.56,42.7,Saria Fairmoon,1447,50.56,42.7,[89037],89053,,
-1447,89037,Murloc Thieves,52,47,5100,630,10.1,569,Saria Fairmoon,50.56,42.7,Saria Fairmoon,1447,50.56,42.7,[88884],89038,,
+1447,89037,Murloc Thieves,52,47,5100,630,10.0,570,Saria Fairmoon,50.56,42.7,Saria Fairmoon,1447,50.56,42.7,[88884],89038,,
 1447,89470,Ill Tidings,55,47,2800,0,5.6,499,Saria's Knapsack,49.42,41.81,Commander Truesong,1447,11.81,78.36,[89053],,,
 1447,5141,Dragonscale Leatherworking,55,40,4200,2520,15.6,432,Peter Galen,37.59,65.42,Peter Galen,1447,37.59,65.42,,,,no location: Tough Scorpid Breastplate; no location: Tough Scorpid Gloves
 1447,8251,Magic Dust,52,50,5100,0,12.8,398,Archmage Xylem,29.25,40.21,Archmage Xylem,1447,29.25,40.21,,8252,,
@@ -3409,7 +3409,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,6182,The First and the Last,60,56,660,0,1.1,602,Highlord Bolvar Fordragon,80.21,38.35,Master Mathias Shaw,1453,78.31,70.74,,6183,,
 1453,95065,Fishin' Time,12,7,680,800,2.6,569,Gilbert Gray,26.12,47.06,Gilbert Gray,1453,26.12,47.06,,,,no location: Shiny Bauble; no location: Nightcrawlers
 1453,84396,Magma or Lava?,60,1,6600,0,11.8,557,Jennea Cannon,49.56,85.8,Jennea Cannon,1453,49.56,85.8,,,,
-1453,81949,Legends of the Tidesages,45,1,3900,0,7.5,519,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,81951,The Liminal and the Arcane,45,1,3900,0,7.5,519,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,389,Bazil Thredd,22,16,435,0,0.8,513,Baros Alexston,57.74,47.86,Warden Thelwater,1453,51.49,69.38,[373],391,,
 1453,95194,Our Man in Theramore,53,48,1300,1659,5.9,504,Master Mathias Shaw,78.31,70.74,Sully McCleary,1445,66.21,45.08,,95196,,
@@ -3427,9 +3426,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,3765,The Corruption Abroad,24,18,1450,0,3.8,384,Argos Nightwhisper,36.24,67.61,Gershala Nightwhisper,1439,38.33,43.04,,1275,,
 1453,1705,Burning Blood,28,20,2300,12800,39.9,379,Grimand Elmore,59.73,33.78,Grimand Elmore,1453,59.73,33.78,[1782],1706,,
 1453,1078,Retrieval for Mauren,26,17,2100,2416,12.1,372,Collin Mauren,53.02,86.64,Collin Mauren,1453,53.02,86.64,,,,
-1453,79947,Geomancy: The Stone-Cold Truth,35,1,2750,0,7.5,366,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
-1453,79950,Demons and You,35,1,2750,0,7.5,366,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
-1453,79952,RwlRwlRwlRwl!,35,1,2750,0,7.5,366,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,97222,Gatehouse Goods,15,9,270,0,0.7,365,Elaine Trias,66.56,73.37,Elaine Trias,1453,66.56,73.37,[97220],,,
 1453,4968,Knowledge of the Orb of Orahil,35,35,1350,0,3.8,358,Demisette Cloyce,39.24,84.96,Menara Voidrender,1413,62.51,35.45,,1799,,
 1453,6261,Dungar Longdrink,10,10,210,0,0.6,354,Osric Strang,77.17,60.99,Dungar Longdrink,1453,71.29,72.23,[6281],6285,,
@@ -3449,7 +3445,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,1475,Into The Temple of Atal'Hakkar,50,41,7100,0,24.7,287,Brohann Caskbelly,69.45,40.4,Brohann Caskbelly,1453,69.45,40.4,[1469],,,
 1453,7642,Collection of Goods,60,60,1650,4080,20.1,285,Grimand Elmore,59.73,33.78,Grimand Elmore,1453,59.73,33.78,[7641],,,no location: Stratholme Holy Water; no location: Runecloth; no location: Arcanite Bar
 1453,2928,Gyrodrillmatic Excavationators,30,20,2450,6048,30.6,278,Shoni the Shilent,62.63,34.11,Shoni the Shilent,1453,62.63,34.11,,,,
-1453,81955,A Mind of Metal,45,1,3900,0,14.5,269,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,332,Wine Shop Advert,2,1,130,0,0.4,260,Renato Gallina,63.76,73.59,Suzetta Gallina,1453,60.28,76.75,,,,
 1453,97220,Philmor's Favor,15,9,540,0,2.1,253,Manifest Clerk Philmor,30.49,28.75,Elaine Trias,1453,66.56,73.37,,97222,,
 1453,1650,The Tome of Valor,23,20,1850,0,7.4,250,Duthorian Rall,50.48,47.49,Daphne Stilwell,1436,41.69,89.24,[1649],1651,,
@@ -3474,6 +3469,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,78143,Secrets of the Dreamers,20,1,1550,0,7.5,206,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,78145,Arcanic Systems Manual,20,1,1550,0,7.5,206,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,78149,Fury of the Land,20,1,1550,0,7.5,206,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79094,The Lessons of Ta'zo,20,1,1550,0,7.5,206,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,79097,Baxtan: On Destructive Magics,20,1,1550,0,7.5,206,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,2745,Infiltrating the Castle,31,16,250,0,1.3,192,Elling Trias,66.03,74.1,Tyrion,1453,73.23,35.58,[350],2746,,
 1453,2609,The Touch of Zanzil,20,20,1150,952,11.0,191,Doc Mixilpixil,80.06,69.9,Doc Mixilpixil,1453,80.06,69.9,[2608],,,Simple Wildflowers level 30; no location: Leaded Vial; Bronze Tube level 32
@@ -3482,8 +3478,9 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,1260,Morgan Stern,38,33,710,0,3.8,188,Angus Stern,51.79,93.64,Morgan Stern,1445,66.34,45.47,,1204,,
 1453,334,Package for Thurman,2,1,130,0,0.7,187,Rema Schneider,58.09,67.49,Thurman Schneider,1453,52.59,83.4,,,,
 1453,558,Jaina's Autograph,60,10,660,816,7.9,186,Human Orphan,56.29,54.29,Human Orphan,1453,56.29,54.29,"[1687, 1479, 1558]",,,Jaina's Autograph level 63
+1453,79093,Rumi of Gnomeregan: The Collected Works,20,1,1550,0,8.4,185,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79092,Archmage Theocritus' Research Journal,20,1,1550,0,8.5,183,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,6187,Order Must Be Restored,60,56,9950,390,57.4,180,Highlord Bolvar Fordragon,80.21,38.35,Highlord Bolvar Fordragon,1453,80.21,38.35,[6186],,elite,
-1453,81956,Conjurer's Codex,45,1,3900,0,22.2,176,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,82084,A Lesson in Literacy,45,42,3900,1556,31.6,172,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,no location: Farraki Papyrus
 1453,1241,The Missing Diplomat,28,28,230,0,1.3,171,Bishop DeLavey,80.24,44.07,Jorgen,1453,76.29,85.12,[1274],1242,,
 1453,333,Harlan Needs a Resupply,2,1,85,0,0.4,170,Harlan Bagley,62.32,67.95,Rema Schneider,1453,58.09,67.49,,,,
@@ -3513,7 +3510,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,543,The Perenolde Tiara,40,30,4700,480,43.9,118,Count Remington Ridgewell,76.94,47.83,Count Remington Ridgewell,1453,76.94,47.83,,,,
 1453,7562,Mor'zul Bloodbringer,58,60,620,0,5.3,117,Spackle Thornberry,39.53,84.53,Mor'zul Bloodbringer,1428,12.69,31.64,,7563,,
 1453,1938,Ur's Treatise on Shadow Magic,28,26,2300,0,20.2,114,High Sorcerer Andromath,48.71,87.62,High Sorcerer Andromath,1453,48.71,87.62,,1940,,
-1453,79951,Mummies: A Guide to the Unsavory Undead,35,1,2750,0,24.2,114,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,4181,Goblin Engineering,47,30,420,0,3.8,111,Lilliam Sparkspindle,62.09,30.31,Nixx Sprocketspring,1446,52.48,27.33,,3638,,
 1453,84400,The Knight and the Lady,60,1,6600,0,60.2,110,Jennea Cannon,49.56,85.8,Jennea Cannon,1453,49.56,85.8,,,,
 1453,2759,In Search of Galvan,40,40,1550,0,14.4,108,Hank the Hammer,62.85,36.81,McGavan,1434,28.87,75.42,[2758],2760,,
@@ -3532,7 +3528,6 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,1653,The Test of Righteousness,21,20,830,0,9.3,89,Duthorian Rall,50.48,47.49,Jordan Stilwell,1426,52.49,36.92,[1652],1654,,
 1453,93963,Exploring the Alliance,13,7,1150,504,18.9,88,Highlord Bolvar Fordragon,80.21,38.35,Highlord Bolvar Fordragon,1453,80.21,38.35,[94947],,,Randal Emerson level 40; High Tinker Mekkatorque level 63; King Magni Bronzebeard level 63; Tyrande Whisperwind level 63
 1453,4766,Mayara Brightwing,60,57,660,0,7.7,86,Count Remington Ridgewell,76.94,47.83,Mayara Brightwing,1428,84.84,69.12,,4764,elite,
-1453,81954,Venomous Journeys,45,1,3900,0,45.2,86,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,1666,Marshal Haggard,10,10,420,0,5.0,84,Harry Burlguard,77.13,53.26,Marshal Haggard,1429,84.61,69.38,[1665],1667,,
 1453,4488,Summon Felsteed,40,40,315,0,3.8,84,Demisette Cloyce,39.24,84.96,Strahad Farsan,1413,62.63,35.5,,4490,,
 1453,98021,Journey to Sentinel Hill,13,7,455,0,5.4,84,Highlord Bolvar Fordragon,80.21,38.35,Gryan Stoutmantle,1436,56.33,47.52,[94947],,,
@@ -3544,20 +3539,21 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,92751,Detonation at a Distance,16,9,115,0,1.5,75,Jasper Fel,80.28,70.07,Sprite Jumpsprocket,1453,61.88,30.56,[92750],,,
 1453,1688,Surena Caledon,10,10,630,180,11.0,74,Gakin the Darkbinder,39.22,85.23,Gakin the Darkbinder,1453,39.22,85.23,,1689,,
 1453,2360,Mathias and the Defias,20,20,390,0,5.5,71,Master Mathias Shaw,78.31,70.74,Agent Kearnen,1436,68.49,70.08,,2359,,
-1453,79949,A Web of Lies: Debunking Myths and Legends,35,1,2750,0,40.9,67,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,335,A Noble Brew,30,25,2450,0,37.1,66,Zardeth of the Black Claw,40.14,85.31,Zardeth of the Black Claw,1453,40.14,85.31,,336,,
 1453,79091,Archmage Antonidas: The Unabridged Autobiography,20,1,1550,0,23.7,66,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,7023,Greatfather Winter is Here!,60,10,660,0,10.2,64,Khole Jinglepocket,62.24,70.29,Greatfather Winter,1455,33.2,65.41,,,,
 1453,7637,Emphasis on Sacrifice,60,60,660,0,10.6,63,Lord Grayson Shadowbreaker,48.43,50.22,High Priest Rohan,1455,24.73,8.16,[7638],7639,,
 1453,2746,Items of Some Consequence,31,16,630,0,10.2,62,Tyrion,73.23,35.58,Tyrion,1453,73.23,35.58,[2745],434,,
-1453,79948,Defensive Magics 101,35,1,2750,0,45.8,60,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,1704,Klockmort Spannerspan,28,20,570,0,9.9,58,Furen Longbeard,64.62,37.23,Klockmort Spannerspan,1455,67.92,46.1,[1782],1708,,
 1453,5631,Returning Home,10,10,210,0,3.8,56,High Priestess Laurena,49.53,44.6,Priestess Alathea,1457,39.52,81.2,,,,
 1453,5632,Returning Home,10,10,210,0,3.8,56,Nara Meideros,35.68,63.18,Priestess Alathea,1457,39.52,81.2,,,,
 1453,94914,Moonglade,10,10,210,0,3.8,56,Sheldras Moontree,35.84,67.38,Dendrite Starblaze,1450,56.21,30.64,,,,
 1453,1248,The Missing Diplomat,33,28,660,0,12.6,52,Elling Trias,66.03,74.1,Mikhail,1437,10.6,60.77,[1247],1249,,
+1453,78146,Goaz Scrolls,20,1,1550,0,29.6,52,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,81949,Legends of the Tidesages,45,1,390,0,7.5,52,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,81952,Everyday Etiquette,45,1,390,0,7.5,52,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,1301,James Hyal,35,30,690,0,13.4,51,Connor Rivers,51.12,95.52,Vincent Hyal,1437,10.8,60.4,,1302,,
+1453,78148,Runes of the Sorcerer-Kings,20,1,1550,0,31.6,49,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,1687,Spooky Lighthouse,60,10,660,0,14.6,45,Human Orphan,56.29,54.29,Human Orphan,1453,56.29,54.29,[1468],,,
 1453,7791,A Donation of Wool,60,12,660,0,15.0,44,Clavicus Knavingham,53.93,81.69,Clavicus Knavingham,1453,53.93,81.69,,,,
 1453,3630,Gnome Engineering,47,30,420,0,9.7,43,Lilliam Sparkspindle,62.09,30.31,Tinkmaster Overspark,1455,69.55,50.33,,3640,,
@@ -3565,11 +3561,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,1243,The Missing Diplomat,28,28,230,0,6.0,39,Elling Trias,66.03,74.1,Watcher Backus,1431,74.83,44.22,[1242],1244,,
 1453,5645,Chastise,20,20,390,0,10.4,38,High Priestess Laurena,49.53,44.6,High Priest Rohan,1455,24.73,8.16,,,,
 1453,94819,Contingency Plan,20,20,390,0,10.4,38,High Priestess Laurena,49.53,44.6,High Priestess Mims,1455,24.59,10.0,,,,
+1453,79947,Geomancy: The Stone-Cold Truth,35,1,275,0,7.5,37,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79950,Demons and You,35,1,275,0,7.5,37,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79952,RwlRwlRwlRwl!,35,1,275,0,7.5,37,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,121,Messenger to Stormwind,14,14,245,0,6.8,36,General Marcus Jonathan,69.17,82.72,Magistrate Solomon,1433,24.9,44.45,[120],143,,
 1453,79096,Ataeric: On Arcane Curiosities,20,1,1550,0,45.8,34,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,78127,The Dalaran Digest,20,1,1550,0,46.4,33,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,81953,Stonewrought Design,45,1,390,0,11.9,33,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,79095,The Apothecary's Metaphysical Primer,20,1,1550,0,54.0,29,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,81955,A Mind of Metal,45,1,390,0,14.5,27,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,95161,Remember That I Love You,22,15,175,0,6.6,27,Orphan Matron Nightingale,56.31,53.99,Avette Fellwood,1431,73.03,44.42,[92415],,,
 1453,1558,The Stonewrought Dam,60,10,660,0,26.9,25,Human Orphan,56.29,54.29,Human Orphan,1453,56.29,54.29,[1468],,,
 1453,1921,Gathering Materials,15,15,800,0,31.4,25,Jennea Cannon,49.56,85.8,Wynne Larson,1453,51.84,83.51,[1920],1941,,
@@ -3578,19 +3578,19 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1453,6073,The Hunter's Path,10,10,85,0,3.8,23,Einris Brightspear,67.35,36.25,Dazalar,1438,56.68,59.49,,6063,,
 1453,8415,Chillwind Point,52,50,510,0,23.6,22,Lord Grayson Shadowbreaker,48.43,50.22,Commander Ashlam Valorfist,1422,42.7,84.03,,8414,,
 1453,3000,Tome of Divinity,12,12,225,0,10.5,21,Lord Grayson Shadowbreaker,48.43,50.22,Tiza Battleforge,1455,27.63,12.18,,1646,,
-1453,79094,The Lessons of Ta'zo,20,1,155,0,7.5,21,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,2923,Tinkmaster Overspark,26,20,210,0,10.4,20,Brother Sarno,51.05,48.39,Tinkmaster Overspark,1455,69.55,50.33,,2922,,
 1453,94821,Confounding Flash,10,10,210,0,10.4,20,High Priestess Laurena,49.53,44.6,High Priestess Mims,1455,24.59,10.0,,,,
 1453,5066,A Call to Arms: The Plaguelands!,50,50,470,0,24.1,19,Crier Goodman,56.39,74.09,Commander Ashlam Valorfist,1422,42.7,84.03,,5092,,
 1453,2281,Redridge Rendezvous,16,16,115,0,6.4,18,"Renzik ""The Shiv""",78.29,71.14,Lucius,1433,22.97,52.04,,2282,,
-1453,79092,Archmage Theocritus' Research Journal,20,1,155,0,8.5,18,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
-1453,79093,Rumi of Gnomeregan: The Collected Works,20,1,155,0,8.4,18,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,81956,Conjurer's Codex,45,1,390,0,22.2,18,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,81947,Sanguine Sorcery,45,1,390,0,23.7,16,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,79535,Basilisks: Should Petrification be Feared?,35,1,275,0,21.9,13,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1453,98219,The Shamed Lieutenant,30,20,245,0,18.9,13,Lord Grayson Shadowbreaker,48.43,50.22,Lieutenant Farren Orinelle,1424,51.46,58.39,[98191],536,,
 1453,6076,The Hunter's Path,10,10,85,0,7.3,12,Einris Brightspear,67.35,36.25,Grif Wildheart,1426,45.81,53.04,,6064,,
-1453,78146,Goaz Scrolls,20,1,155,0,29.6,5,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
-1453,78148,Runes of the Sorcerer-Kings,20,1,155,0,31.6,5,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79951,Mummies: A Guide to the Unsavory Undead,35,1,275,0,24.2,11,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,81954,Venomous Journeys,45,1,390,0,45.2,9,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79949,A Web of Lies: Debunking Myths and Legends,35,1,275,0,40.9,7,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
+1453,79948,Defensive Magics 101,35,1,275,0,45.8,6,Garion Wendell,48.94,86.54,Garion Wendell,1453,48.94,86.54,,,,
 1454,4974,For The Horde!,60,55,9950,780,0.8,13412,Thrall,31.73,37.82,Thrall,1454,31.73,37.82,[4941],6566,elite,no location: Head of Rend Blackhand
 1454,8258,The Darkreaver Menace,60,60,9950,780,0.8,13412,Sagorne Creststrider,38.66,35.92,Sagorne Creststrider,1454,38.66,35.92,[7667],,,no location: Darkreaver's Head
 1454,172,Children's Week,60,10,6600,0,0.2,13200,Orphan Matron Battlewail,70.72,25.19,Orcish Orphan,1454,70.92,25.62,,,,
@@ -3604,9 +3604,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,7668,The Darkreaver Menace,60,58,6600,780,0.8,9225,Sagorne Creststrider,38.66,35.92,Sagorne Creststrider,1454,38.66,35.92,[7667],,,no location: Darkreaver's Head
 1454,99204,Swift as the Wind,60,60,6600,0,0.7,9177,Kildar,69.41,13.1,Ogunaro Wolfrunner,1454,69.38,12.24,,,,
 1454,84178,Just Compensation,60,58,9950,1352,1.4,8073,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Belt of Valor; no location: Gauntlets of Valor
+1454,84177,Just Compensation,60,58,9950,1284,1.4,8024,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Dreadmist Belt; no location: Dreadmist Wraps
 1454,84173,Just Compensation,60,58,9950,1132,1.4,7916,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Magister's Belt; no location: Magister's Gloves
 1454,7784,The Lord of Blackrock,60,60,9950,0,1.3,7896,Thrall,31.73,37.82,High Overlord Saurfang,1454,50.95,75.7,[7783],,,
 1454,84174,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Devout Belt; no location: Devout Gloves
+1454,84176,Just Compensation,60,58,9950,1090,1.4,7886,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Cord of Elements; no location: Gauntlets of Elements
 1454,7491,For All To See,60,60,9950,0,1.3,7826,Thrall,31.73,37.82,Overlord Runthak,1454,51.71,75.46,[7490],7493,,
 1454,84175,Just Compensation,60,58,9950,980,1.4,7807,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Shadowcraft Belt; no location: Shadowcraft Gloves
 1454,84171,Just Compensation,60,58,9950,904,1.4,7753,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Wildheart Belt; no location: Wildheart Gloves
@@ -3621,9 +3623,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,84209,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Dreadmist Mask; no location: Dreadmist Robe
 1454,84210,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Helm of Valor; no location: Breastplate of Valor
 1454,97414,Saving the Best for Last,60,58,6600,1528,1.4,5806,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8998],,,no location: Lightforge Helm; no location: Lightforge Breastplate
-1454,84177,Just Compensation,60,58,6600,1284,1.4,5631,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Dreadmist Belt; no location: Dreadmist Wraps
 1454,97412,Just Compensation,60,58,6600,1208,1.4,5577,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Lightforge Belt; no location: Lightforge Gauntlets
-1454,84176,Just Compensation,60,58,6600,1090,1.4,5493,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Cord of Elements; no location: Gauntlets of Elements
 1454,84172,Just Compensation,60,58,6600,1056,1.4,5469,Mokvar,34.96,38.26,Mokvar,1454,34.96,38.26,[8978],8930,,no location: Beaststalker's Belt; no location: Beaststalker's Gloves
 1454,2284,"Necklace Recovery, Take 2",41,37,2450,0,0.2,4900,Dran Droffers,59.49,36.57,Remains of a Paladin,,,,[2283],2318,,
 1454,97194,Learning to Ride,40,40,3150,288,0.7,4780,Kildar,69.41,13.1,Ogunaro Wolfrunner,1454,69.38,12.24,,,,Kildar level 50
@@ -3641,7 +3641,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1454,5761,Slaying the Beast,16,9,1150,252,0.8,1752,Neeru Fireblade,49.47,50.59,Neeru Fireblade,1454,49.47,50.59,,,,no location: Taragaman the Hungerer's Heart
 1454,7241,In Defense of Frostwolf,60,51,6600,0,3.8,1750,Frostwolf Ambassador Rokhstrom,49.61,71.19,Warmaster Laggrond,1416,62.27,58.89,,7161,elite,
 1454,8900,"Dearest Elenia,",60,1,6600,0,3.8,1750,Orok Deathbane,51.29,70.19,Elenia Haydon,1458,66.93,45.24,,8979,,
-1454,8930,In Search of Anthion,60,58,6600,0,3.8,1750,Mokvar,34.96,38.26,Anthion Harmon,1423,26.11,11.3,"[84171, 84172, 84173, 84174, 84175, 84176, 84177, 84178, 97412]",8945,,
+1454,8930,In Search of Anthion,60,58,6600,0,3.8,1750,Mokvar,34.96,38.26,Anthion Harmon,1423,26.11,11.66,"[84171, 84172, 84173, 84174, 84175, 84176, 84177, 84178, 97412]",8945,,
 1454,79483,Stolen Winter Veil Treats,60,25,6600,0,3.8,1750,Kaymard Copperpinch,53.2,66.4,Strange Snowman,1416,35.4,72.4,,,,
 1454,97177,Acts of Mercy,60,60,6600,0,3.8,1750,Zayus,35.72,86.9,Danitha Morr,1420,22.09,44.66,[97175],,,
 1454,5730,Hidden Enemies,16,9,1450,0,0.9,1692,Neeru Fireblade,49.47,50.59,Thrall,1454,31.73,37.82,[5729],,,
@@ -3901,7 +3901,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1455,8528,The Alliance Needs Spotted Yellowtail!,60,1,6600,0,19.3,341,Huntress Swiftriver,73.0,68.5,Huntress Swiftriver,1455,73.0,68.5,,8529,,
 1455,3450,An Easy Pickup,52,45,510,0,1.6,328,Tymor,30.96,4.83,Xiggs Fuselighter,1455,70.87,94.56,,3451,,
 1455,3701,The Smoldering Ruins of Thaurissan,54,50,5450,0,16.6,328,Royal Historian Archesonus,38.37,55.31,Royal Historian Archesonus,1455,38.37,55.31,[3702],4341,,
-1455,8929,In Search of Anthion,60,58,6600,0,20.5,322,Deliana,43.56,52.65,Anthion Harmon,1423,26.11,11.3,"[84163, 84164, 84165, 84166, 84167, 84168, 84169, 84170, 97448]",8945,,
+1455,8929,In Search of Anthion,60,58,6600,0,20.5,322,Deliana,43.56,52.65,Anthion Harmon,1423,26.11,11.66,"[84163, 84164, 84165, 84166, 84167, 84168, 84169, 84170, 97448]",8945,,
 1455,1360,Reclaimed Treasures,43,33,3600,0,11.6,311,Krom Stoutarm,74.19,9.39,Krom Stoutarm,1455,74.19,9.39,,,,
 1455,737,Forbidden Knowledge,40,30,2350,0,8.3,283,Gerrig Bonegrip,50.83,5.62,Theldurin the Lost,1418,51.22,76.78,"[735, 736]",,,
 1455,1578,Supplying the Front,12,1,910,2400,11.9,279,Tormus Deepforge,48.64,42.48,Thorvald Deepforge,1432,23.67,74.32,,,,no location: Copper Axe; no location: Copper Chain Belt
@@ -4181,7 +4181,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 1458,1113,Hearts of Zeal,33,30,3300,6360,20.4,474,Master Apothecary Faranell,48.82,69.28,Master Apothecary Faranell,1458,48.82,69.28,[1109],,,
 1458,515,Elixir of Agony,30,24,3050,5700,18.5,472,Master Apothecary Faranell,48.82,69.28,Apothecary Lydon,1424,61.44,19.06,[513],517,,no location: Strong Troll's Blood Potion
 1458,97985,Thundering Hearts,33,25,3300,318,7.9,456,Calder Gray,49.11,70.14,Calder Gray,1458,49.11,70.14,,,,
-1458,6145,The Crimson Courier,60,56,6600,714,16.5,442,Varimathras,56.25,92.2,Nathanos Blightcaller,1423,22.23,63.51,[6144],6146,,
+1458,6145,The Crimson Courier,60,56,6600,714,16.6,442,Varimathras,56.25,92.2,Nathanos Blightcaller,1423,22.23,63.51,[6144],6146,,
 1458,5658,Touch of Weakness,10,10,210,0,0.2,420,Aelthalyste,49.0,18.31,Aelthalyste,1458,49.0,18.31,,,,
 1458,6322,Michael Garrett,10,10,210,0,0.3,420,Gordon Wendham,61.49,41.79,Michael Garrett,1458,63.25,48.56,[6323],6324,,
 1458,97884,Armory of Sunnyglade,40,36,3150,0,7.5,419,Mirelle Tremayne,61.64,28.95,Mirelle Tremayne,1458,61.64,28.95,,,,
@@ -4264,7 +4264,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,92329,Drum Up Trouble,60,54,8300,374,0.8,10426,Kaylaena Springwhisper,60.1,61.18,Kaylaena Springwhisper,2482,60.1,61.18,[92328],,,
 2482,93127,Summit Sentries,60,54,4950,0,0.2,9900,Tiala Whitemane,68.85,50.6,Tiala Whitemane,2482,68.85,50.6,[93407],,,
 2482,95108,Mystic Mix,58,54,4650,0,0.2,9300,Elder Pinespeaker,21.77,79.37,Elder Mistpaw,2482,21.77,78.98,,,,
-2482,95379,A Revenge So Sweet,58,54,6200,346,0.9,7354,Felflick,48.58,73.54,Felflick,2482,48.58,73.54,[95319],,,
+2482,95379,A Revenge So Sweet,58,54,6200,346,0.9,7343,Felflick,48.58,73.54,Felflick,2482,48.58,73.54,[95319],,,
 2482,96959,Blademaster's Bonfires,59,56,3200,0,0.2,6400,Yashiro,49.33,32.63,Yashiro,2482,49.33,32.63,,96983,,
 2482,93828,Herbs of the Hollow,57,54,3000,0,0.2,6000,Fennar Mossmane,20.16,77.99,Fennar Mossmane,2482,20.16,77.99,,,,
 2482,94504,Barkskin Beginnings,57,54,3000,0,0.2,6000,Elder Mistpaw,21.77,78.98,Elder Mistpaw,2482,21.77,78.98,[92111],,,
@@ -4276,11 +4276,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,99027,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Harbinger; no location: Crown Jewels of Eldre'Thalas
 2482,99030,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Sentinel; no location: Crown Jewels of Eldre'Thalas
 2482,99033,A Kingly Tribute,60,60,6600,1360,1.4,5686,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Leggings of the Warden; no location: Crown Jewels of Eldre'Thalas
-2482,91698,Barkskin Breakout,58,54,4650,692,1.0,5184,Barkskin Matriarch,31.5,58.59,Barkskin Matriarch,2482,31.5,58.59,,91696,,
+2482,91698,Barkskin Breakout,58,54,4650,692,1.0,5179,Barkskin Matriarch,31.5,58.59,Barkskin Matriarch,2482,31.5,58.59,,91696,,
 2482,96322,A Revenge Now Bitter,58,54,7750,293,1.7,4824,Felflick,48.58,73.54,Curious Crow,2482,48.26,85.72,"[96255, 95379]",,,
 2482,96255,Amalgamated Marrow,58,54,7750,346,1.7,4721,Bone Pile,40.83,80.24,Felflick,2482,48.58,73.54,[96435],96322,,
 2482,93830,Water of Hyjal,57,54,3000,650,0.8,4562,Fennar Mossmane,20.16,77.99,Fennar Mossmane,2482,20.16,77.99,,,,no location: Filled Hyjal Waterskin
-2482,93617,Prey and Predator,57,54,3000,357,0.7,4496,Kala'th,28.68,43.04,Kala'th,2482,28.68,43.04,[96978],,,
+2482,93617,Prey and Predator,57,54,3000,357,0.7,4494,Kala'th,28.68,43.04,Kala'th,2482,28.68,43.04,[96978],,,
 2482,98969,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Helm of the Harbinger; no location: Eye of Blackhand; no location: Eye of Drakkisath
 2482,98970,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Eye of Blackhand; no location: Eye of Drakkisath; no location: Corrupted Helm of the Warden
 2482,98974,The Eyes of the Spire,60,60,6600,2376,2.0,4488,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Helm of the Sentinel; no location: Eye of Blackhand; no location: Eye of Drakkisath
@@ -4291,11 +4291,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,99019,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Harbinger; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
 2482,99020,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Warden; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
 2482,99025,"Heart of Flesh, Heart of Stone",60,60,6600,2040,2.0,4320,Loren Ravenlock,68.5,47.75,Loren Ravenlock,2482,68.5,47.75,,,,no location: Corrupted Chestguard of the Sentinel; no location: Direhorn Matriarch's Heart; no location: Stone Heart of the Watcher
-2482,91883,Spear of the Skylord,59,55,4800,702,1.4,3914,Skylord Omnuron,54.31,63.95,Skylord Omnuron,2482,54.31,63.95,,,,
-2482,93422,Blackthorne Blackout,60,54,8300,1071,2.5,3802,Rhylin Stonethorn,70.66,51.25,Rhylin Stonethorn,2482,70.66,51.25,,,,
-2482,90702,Disturbed Grave,58,54,6200,692,1.8,3754,Unmarked Grave,22.51,48.64,Sefira Everbright,2482,15.67,54.66,,,,
+2482,91883,Spear of the Skylord,59,55,4800,702,1.4,3894,Skylord Omnuron,54.31,63.95,Skylord Omnuron,2482,54.31,63.95,,,,
+2482,90702,Disturbed Grave,58,54,6200,692,1.8,3753,Unmarked Grave,22.51,48.63,Sefira Everbright,2482,15.67,54.66,,,,
+2482,93422,Blackthorne Blackout,60,54,8300,1071,2.5,3743,Rhylin Stonethorn,70.66,51.25,Rhylin Stonethorn,2482,70.66,51.25,,,,
 2482,93407,A Thorn in the Paw,60,57,6600,0,1.9,3524,Tiala Whitemane,68.85,50.6,Tiala Whitemane,2482,68.85,50.6,,93547,,
-2482,92533,Twisted Tools,60,56,6600,1428,2.3,3437,Toron Rockhoof,68.9,47.31,Toron Rockhoof,2482,68.9,47.31,,,,
+2482,92533,Twisted Tools,60,56,6600,1428,2.3,3434,Toron Rockhoof,68.9,47.31,Toron Rockhoof,2482,68.9,47.31,,,,
 2482,93547,A Thorny Solution,60,57,1650,0,0.2,3300,Tiala Whitemane,68.85,50.6,Tiala Whitemane,2482,68.85,50.6,[93407],,elite,
 2482,92959,The Dying Ancients,56,55,7300,336,2.4,3244,Fraxinus,53.33,84.26,Fraxinus,2482,53.33,84.26,[91770],,,
 2482,96983,Yashiro's Windwalk,60,56,8300,374,3.0,2923,Yashiro,49.33,32.63,Yashiro,2482,49.33,32.63,[96959],,,
@@ -4303,7 +4303,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,92328,Siegecraft,56,54,1450,0,0.2,2900,Kaylaena Springwhisper,60.1,61.18,Kaylaena Springwhisper,2482,60.1,61.18,[92011],92329,,
 2482,93747,Violence Into Verdure,56,54,1450,0,0.2,2900,Ketharas,73.34,81.88,Ketharas,2482,73.34,81.88,[95568],,,
 2482,92189,Back to the Grind,57,54,4500,2600,2.6,2731,Trigg Ironhand,15.75,50.73,Trigg Ironhand,2482,15.75,50.73,,,,no location: Dense Sharpening Stone; no location: Dense Grinding Stone
-2482,95318,Taste of Ash,57,54,6000,4092,3.9,2583,Felflick,48.58,73.54,Felflick,2482,48.58,73.54,[95320],95319,,
+2482,95318,Taste of Ash,57,54,6000,4092,3.9,2585,Felflick,48.58,73.54,Felflick,2482,48.58,73.54,[95320],95319,,
 2482,95793,Stemming the Demon Tide,59,54,6400,4212,4.1,2572,Witherbeard,43.74,31.94,Witherbeard,2482,43.74,31.94,,,,
 2482,95769,Threading a Solution,57,54,3000,0,1.2,2500,Kal'tinzan,13.77,53.06,Kal'tinzan,2482,13.77,53.06,,,,no location: Bolt of Runecloth
 2482,92833,Ve'han's Fall,60,54,8300,357,3.5,2483,Tiala Whitemane,68.85,50.6,Tiala Whitemane,2482,68.85,50.6,[92169],93848,,
@@ -4316,29 +4316,29 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,95380,A Prolific Source,57,54,6000,5456,5.2,2204,Curious Crow,48.26,85.72,Curious Crow,2482,48.26,85.72,[95317],,,
 2482,90647,The Staff of the Mountain,57,54,6000,0,2.7,2190,Ketharas,73.34,81.88,Tiala Whitemane,2482,68.85,50.6,"[92317, 92335, 92500]",92169,,
 2482,96296,Fetid Corruption,58,55,4650,0,2.1,2184,Corrupted Growth,48.55,56.29,Phoebe Highfeather,2482,54.48,63.91,,,,
-2482,93444,Bait the Beast,60,56,8300,1122,4.4,2146,Fayran Elthas,68.6,44.08,Fayran Elthas,2482,68.6,44.08,"[92329, 92533, 93407]",,,
+2482,93444,Bait the Beast,60,56,8300,1122,4.4,2145,Fayran Elthas,68.6,44.08,Fayran Elthas,2482,68.6,44.08,"[92329, 92533, 93407]",,,
 2482,92960,Siphoned Ephemeral Essence,59,54,6400,4212,5.0,2142,Elaena Moonwhisper,43.77,32.24,Elaena Moonwhisper,2482,43.77,32.24,,96003,,
 2482,92014,Fox Hole,57,54,6000,6138,5.7,2140,"Johun ""Punchy"" Dillas",43.91,37.81,"Johun ""Punchy"" Dillas",2482,43.91,37.81,[92015],96992,,
-2482,95027,Feathers in Flight,57,54,6000,576,3.1,2136,Hnaz Blunderflame,15.64,49.99,Hnaz Blunderflame,2482,15.64,49.99,,,,
+2482,95027,Feathers in Flight,57,54,6000,576,3.1,2135,Hnaz Blunderflame,15.64,49.99,Hnaz Blunderflame,2482,15.64,49.99,,,,
 2482,96550,Battle Recall,58,54,1550,0,0.7,2105,Embroidered Scabbard,8.73,46.45,Veteran of the Third War,2482,8.8,46.48,[92100],,,
 2482,92591,Final Death,59,57,6400,736,3.4,2090,Sefira Everbright,15.67,54.66,Sefira Everbright,2482,15.67,54.66,,,,
-2482,93952,Balance Through Strength,57,54,4500,3069,3.7,2058,Brerufa,20.56,71.73,Brerufa,2482,20.56,71.73,,,,
+2482,93952,Balance Through Strength,57,54,4500,3069,3.7,2065,Brerufa,20.56,71.73,Brerufa,2482,20.56,71.73,,,,
 2482,96262,Prickly Pinecones,57,54,4500,0,2.2,2011,Curious Crow,48.26,85.72,Curious Crow,2482,48.26,85.72,[95317],,,
 2482,93383,Contents Under Pressure,57,54,1500,0,0.7,2006,Personal Survival Pack,25.46,74.62,Personal Survival Pack,2482,25.46,74.62,[96559],,,
 2482,97009,Maerion's Misery,59,56,6400,8424,7.6,1941,Maerion Thaelemaches,63.32,25.82,Maerion Thaelemaches,2482,63.32,25.82,,97010,,
-2482,92017,Cleansing Winds,59,56,4800,5616,5.4,1929,Marn Euhorn,68.3,46.71,Marn Euhorn,2482,68.3,46.71,,,,
+2482,92017,Cleansing Winds,59,56,4800,5616,5.4,1930,Marn Euhorn,68.3,46.71,Marn Euhorn,2482,68.3,46.71,,,,
 2482,95319,Crystalline Collection,57,54,6000,0,3.2,1876,Felflick,48.58,73.54,Felflick,2482,48.58,73.54,[95318],,,
+2482,92449,Blight No More,58,54,6200,5190,6.1,1875,Sefira Everbright,15.67,54.66,Sefira Everbright,2482,15.67,54.66,,,,
 2482,93584,Cult Closure,60,56,6600,7140,7.3,1874,Thisalee Crow,68.99,49.99,Thisalee Crow,2482,68.99,49.99,,,,
-2482,92449,Blight No More,58,54,6200,5190,6.1,1870,Sefira Everbright,15.67,54.66,Sefira Everbright,2482,15.67,54.66,,,,
 2482,91754,Rub Some Dirt In It,56,54,2900,0,1.6,1855,Hyacinth,54.05,84.39,Hyacinth,2482,54.05,84.39,,,,
 2482,92592,Final Death,59,57,6400,736,3.9,1852,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,,,,
-2482,93826,Deal Dread to Deadwood,57,54,6000,5456,6.3,1825,Elder Mistpaw,21.77,78.98,Elder Pinespeaker,2482,21.77,79.37,[91697],,,
-2482,90865,Eyes of the Watchers,58,54,6200,5536,6.4,1824,Eluneth,18.78,62.01,Eluneth,2482,18.78,62.01,,,,
+2482,90865,Eyes of the Watchers,58,54,6200,5536,6.4,1825,Eluneth,18.78,62.01,Eluneth,2482,18.78,62.01,,,,
 2482,92433,Now We're Cooking,57,54,3000,3900,3.8,1816,Hnaz Blunderflame,15.64,49.99,Hnaz Blunderflame,2482,15.64,49.99,,,,no location: Savory Stag Sliders
 2482,97119,Now We're Cooking,57,54,3000,3900,3.8,1816,Ortak Lomgok,12.93,52.85,Ortak Lomgok,2482,12.93,52.85,,,,no location: Savory Stag Sliders
+2482,93826,Deal Dread to Deadwood,57,54,6000,5456,6.3,1813,Elder Mistpaw,21.77,78.98,Elder Pinespeaker,2482,21.77,79.37,[91697],,,
 2482,93833,Wicked Wisdom,57,54,4500,2880,4.1,1803,Elder Pinespeaker,21.77,79.37,Elder Pinespeaker,2482,21.77,79.37,,,,
-2482,96303,Memory Mist,60,54,3300,1700,2.8,1795,Thisalee Crow,68.99,49.99,Thisalee Crow,2482,68.99,49.99,[93584],,,
-2482,95026,Blight No More,58,54,6200,5190,6.4,1770,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,,,,
+2482,96303,Memory Mist,60,54,3300,1700,2.8,1791,Thisalee Crow,68.99,49.99,Thisalee Crow,2482,68.99,49.99,[93584],,,
+2482,95026,Blight No More,58,54,6200,5190,6.4,1776,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,,,,
 2482,93825,Barkbound Blessings,57,54,6000,0,3.4,1767,Suma Mossmane,20.82,79.81,Suma Mossmane,2482,20.82,79.81,[91697],,,
 2482,93759,The Bounty of Nature,56,54,4350,1408,3.3,1729,Ketharas,73.34,81.88,Ketharas,2482,73.34,81.88,"[94479, 95568, 95569]",,,
 2482,92015,Area Denial Skunks,56,54,1450,0,0.8,1714,"Johun ""Punchy"" Dillas",43.91,37.81,"Johun ""Punchy"" Dillas",2482,43.91,37.81,,92014,,
@@ -4350,15 +4350,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,96999,Wrap Return,58,54,6200,0,3.8,1644,Zet'gan,13.82,54.75,Tai'tasi,1411,56.41,73.79,[96998],,,
 2482,92101,Lifted by Legacy,58,54,6200,0,3.8,1641,Veteran of the Third War,8.8,46.48,Carving,1441,31.93,24.0,[96550],,,
 2482,93510,Wake Memories,58,54,6200,0,3.8,1633,Veteran of the Third War,8.8,46.48,Weathered Anchor,1433,30.44,56.98,[96550],,,
-2482,96003,Drawing Down the Malevolent,60,54,6600,714,4.6,1602,Elaena Moonwhisper,43.77,32.24,Elaena Moonwhisper,2482,43.77,32.24,[92960],96025,,
+2482,96003,Drawing Down the Malevolent,60,54,6600,714,4.6,1606,Elaena Moonwhisper,43.77,32.24,Elaena Moonwhisper,2482,43.77,32.24,[92960],96025,,
 2482,97001,Sawyer's Legacy,57,54,6000,0,3.8,1591,Old Wardrobe,33.29,40.96,Abigail Sawyer,1458,54.7,38.76,[97000],,,
 2482,93834,Burrow Beetles,57,54,3000,6820,6.2,1580,Dala Fairmaw,21.08,78.51,Dala Fairmaw,2482,21.08,78.51,,,,
 2482,95273,Water of Hyjal,59,54,6400,0,4.1,1542,Fennar Mossmane,20.16,77.99,Fennar Mossmane,2482,20.16,77.99,[93830],,,
 2482,95568,Seeds for a New Season,56,54,4350,6400,7.0,1533,Ketharas,73.34,81.88,Ketharas,2482,73.34,81.88,,,,
 2482,96971,To Outfox a Demon,59,54,4800,0,3.1,1527,Renalard,60.04,49.35,Renalard,2482,60.04,49.35,[96964],,,
 2482,92147,Highfeather Helper,58,55,6200,10548,11.2,1501,Phoebe Highfeather,54.48,63.91,Phoebe Highfeather,2482,54.48,63.91,,,,
-2482,92446,Head Scratcher,60,54,8300,714,6.0,1494,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,[92609],,,
 2482,92609,Feathers in Flight,57,54,6000,5184,7.5,1489,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,,,,
+2482,92446,Head Scratcher,60,54,8300,714,6.1,1487,Zet'gan,13.82,54.75,Zet'gan,2482,13.82,54.75,[92609],,,
 2482,91697,Meet the Elders,57,54,600,780,0.9,1475,Osi Mistpaw,21.08,80.19,Elder Mistpaw,2482,21.77,78.98,[93831],,,Elder Pinespeaker level 61; Elder Mistpaw level 61
 2482,92016,Rootwork,60,56,3300,0,2.4,1397,Marn Euhorn,68.3,46.71,Marn Euhorn,2482,68.3,46.71,[92017],,,
 2482,91770,Bark Bite,56,54,580,384,0.7,1377,Hyacinth,54.05,84.39,Fraxinus,2482,53.33,84.26,"[91754, 91755]",,,Fraxinus level 60
@@ -4381,11 +4381,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2482,92011,Rubble Rummage,58,54,6200,0,6.5,950,Kaylaena Springwhisper,60.1,61.18,Kaylaena Springwhisper,2482,60.1,61.18,[92009],92328,,
 2482,93521,Challenger of the Gods,60,57,1650,0,1.7,947,Bookshelf,76.92,35.4,Tiala Whitemane,2482,68.85,50.6,[92169],,,
 2482,91696,Open Season,58,54,6200,0,6.9,903,Barkskin Matriarch,31.5,58.59,Brerufa,2482,20.56,71.73,[91698],,,
-2482,91794,Flags of Our Forebears,59,54,8050,2106,11.9,851,Kal'tinzan,13.77,53.06,Kal'tinzan,2482,13.77,53.06,,,,
+2482,91794,Flags of Our Forebears,59,54,8050,2106,12.0,849,Kal'tinzan,13.77,53.06,Kal'tinzan,2482,13.77,53.06,,,,
 2482,96622,A Rest Without Pain,57,54,600,780,1.6,840,Ortak Lomgok,12.93,52.85,Ortak Lomgok,2482,12.93,52.85,[96616],,,Enho Runehoof level 60; Maruke level 60
 2482,93197,Mending Communications,58,56,3100,0,3.8,822,Sebelia,70.87,51.55,Innkeeper Vizzie,1452,61.36,38.83,,93406,,
 2482,95611,Rites of Respect,56,54,1450,0,1.8,788,Ketharas,73.34,81.88,Ketharas,2482,73.34,81.88,[93759],,,
-2482,92317,Stolen Life,58,54,4650,692,6.9,778,Marrosis,27.1,49.99,Ketharas,2482,73.34,81.88,[96939],,,
+2482,92317,Stolen Life,58,54,4650,692,6.9,777,Marrosis,27.1,49.99,Ketharas,2482,73.34,81.88,[96939],,,
 2482,92008,Premiere Parts,56,54,2900,0,3.8,769,Kaylaena Springwhisper,60.1,61.18,Nami,1452,61.32,36.9,,92009,,
 2482,93831,Sweetpaw Jam,57,54,4500,0,6.2,731,Osi Mistpaw,21.08,80.19,Osi Mistpaw,2482,21.08,80.19,[92111],,,
 2482,95766,Fine Feathered Friend,56,54,580,0,0.8,712,Fraxinus,53.33,84.26,Curious Crow,2482,48.26,85.72,[91770],,,
@@ -4430,9 +4430,9 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2521,97205,Learning to Ride,40,40,3150,0,0.7,4500,Genn Fairweather,53.83,81.33,Genn Fairweather,2521,53.83,81.33,,,,
 2521,96996,Your First Riding Galestrider,40,40,3150,0,1.1,2743,Genn Fairweather,53.83,81.33,Genn Fairweather,2521,53.83,81.33,,,,
 2521,93958,The Inner Sanctum,12,7,910,0,0.4,1820,Hyusaa Quickbreeze,63.79,50.54,Valennia Stormfist,2521,65.19,50.35,[92947],,,
-2521,94013,Taming the Beast,10,10,840,94,0.7,1294,Quel'ana Quickgale,59.56,72.63,Quel'ana Quickgale,2521,59.56,72.63,[94979],94050,,
+2521,94013,Taming the Beast,10,10,840,94,0.7,1292,Quel'ana Quickgale,59.56,72.63,Quel'ana Quickgale,2521,59.56,72.63,[94979],94050,,
 2521,94979,Taming the Beast,10,10,840,90,0.8,1206,Quel'ana Quickgale,59.56,72.63,Quel'ana Quickgale,2521,59.56,72.63,[94978],94013,,
-2521,92645,Breaking the Breaker,11,6,660,95,0.9,853,Yorana Windyreed,69.65,67.07,Yorana Windyreed,2521,69.65,67.07,[93320],,,
+2521,92645,Breaking the Breaker,11,6,660,95,0.9,854,Yorana Windyreed,69.65,67.07,Yorana Windyreed,2521,69.65,67.07,[93320],,,
 2521,94050,Training the Beast,10,10,420,0,0.2,840,Quel'ana Quickgale,59.56,72.63,Quel'dora Quickgale,2521,59.92,72.87,[94013],,,
 2521,93735,The Broken Construct,9,4,590,0,0.7,798,Ayessa Dawnsinger,59.15,79.78,Riaani Nightwind,2521,59.06,72.98,[92700],93737,,
 2521,93738,The Broken Construct,9,4,590,0,0.7,798,Riaani Nightwind,59.06,72.98,Ayessa Dawnsinger,2521,59.15,79.78,[93737],93746,,
@@ -4447,7 +4447,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2521,98512,Al'Aketh Assassins,11,6,880,950,3.3,561,Fendaal Windstone,56.81,61.11,Fendaal Windstone,2521,56.81,61.11,,,,
 2521,98285,Camping 101: Engineering,6,4,270,84,0.7,506,Strange Hermit,53.96,38.9,Strange Hermit,2521,53.96,38.9,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Strange Hermit level 10
 2521,97965,Camping 101: First Aid,6,4,270,84,0.7,501,Raan Wildwind,41.66,44.8,Naleeia Tattermend,2521,43.08,46.31,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Naleeia Tattermend level 10
-2521,93949,Bugged,8,6,700,672,2.8,489,Valennia Stormfist,66.14,76.67,Valennia Stormfist,2521,66.14,76.67,[93948],,,
+2521,93949,Bugged,8,6,700,672,2.8,490,Valennia Stormfist,66.14,76.67,Valennia Stormfist,2521,66.14,76.67,[93948],,,
 2521,97971,Camping 101: Skinning,6,4,270,84,0.7,488,Raan Wildwind,41.66,44.8,Mendalass Tattermend,2521,43.29,43.37,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Mendalass Tattermend level 10
 2521,98284,Camping 101: Enchanting,6,4,270,84,0.7,485,Raan Wildwind,41.66,44.8,Nasalanna Windsinger,2521,43.24,43.15,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Nasalanna Windsinger level 10
 2521,98286,Camping 101: Enchanting,6,4,270,84,0.7,485,Raan Wildwind,41.66,44.8,Nasalanna Windsinger,2521,43.24,43.15,"[95998, 96101, 96604, 96605, 96606, 96607, 96608]",,,Nasalanna Windsinger level 10
@@ -4510,11 +4510,11 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2521,97245,Call of Fire,10,10,840,188,4.3,241,Olariaan Swiftburn,51.24,86.19,Olariaan Swiftburn,2521,51.24,86.19,[97244],97257,,
 2521,92516,Hippogryph Harassment,7,4,630,1848,10.3,240,Teeri Wellwind,44.46,44.96,Teeri Wellwind,2521,44.46,44.96,"[92514, 93461]",,,
 2521,92470,Foul Matriarch,5,2,560,1608,9.2,236,Aetheen of the Gales,42.76,23.66,Aetheen of the Gales,2521,42.76,23.66,[92471],92472,,
-2521,92465,Agitators,3,2,250,741,4.3,232,Yala Windwatcher,47.25,21.98,Yala Windwatcher,2521,47.25,21.98,,92469,,
+2521,92465,Agitators,3,2,250,741,4.2,233,Yala Windwatcher,47.25,21.98,Yala Windwatcher,2521,47.25,21.98,,92469,,
 2521,94003,The Skybreaker Bulwark,10,10,840,188,4.5,231,Seena Skybreaker,59.89,72.87,Seena Skybreaker,2521,59.89,72.87,,,,
 2521,92528,Among the Faithful,8,5,350,0,1.6,224,Missionary Jasaan,46.89,56.23,Constable Aonda,2521,45.67,45.5,[92529],92550,,
+2521,92466,Call of Earth,4,3,270,120,1.8,221,Windshaper Boro,42.79,23.58,Windshaper Boro,2521,42.79,23.58,,92467,,
 2521,92644,Unfortunate News,11,6,440,0,2.0,219,Dead Cultist,56.29,59.2,Talaanis Shadowsong,2521,66.17,76.51,[92643],94568,,
-2521,92466,Call of Earth,4,3,270,120,1.8,217,Windshaper Boro,42.79,23.58,Windshaper Boro,2521,42.79,23.58,,92467,,
 2521,94638,Strength and Mercy,10,10,840,94,4.3,217,Urs'endris,69.81,61.71,Urs'endris,2521,69.81,61.71,[94006],,,
 2521,92741,Unwelcome Visitors,13,8,910,1456,11.0,216,Iaadaria Bitterwind,66.34,79.5,Iaadaria Bitterwind,2521,66.34,79.5,[92699],,,
 2521,96638,The Adventurer,6,4,405,0,1.9,215,Aetheen of the Gales,42.76,23.66,Raan Wildwind,2521,41.66,44.8,[92470],96101,,
@@ -4524,7 +4524,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2521,92871,In Service of Zephras,11,6,220,0,1.1,206,Ayessa Dawnsinger,59.15,79.78,Valennia Stormfist,2521,66.14,76.67,[93746],93320,,
 2521,92463,The Cirrusfly Queen,3,2,315,57,1.8,204,Elatrell Featherlight,43.44,24.79,Elatrell Featherlight,2521,43.44,24.79,[92462],,,
 2521,93797,Boughs in the Wind,10,10,840,0,4.1,204,Belann Windwood,62.89,77.44,Belann Windwood,2521,62.89,77.44,[93791],,,
-2521,92462,Infestation Investigation,2,1,170,400,2.9,198,Elatrell Featherlight,43.44,24.79,Elatrell Featherlight,2521,43.44,24.79,[92460],92463,,
+2521,92462,Infestation Investigation,2,1,170,400,2.9,197,Elatrell Featherlight,43.44,24.79,Elatrell Featherlight,2521,43.44,24.79,[92460],92463,,
 2521,92514,Welcome to Shen'dar Village,6,4,135,168,1.6,194,Constable Aonda,45.67,45.5,Constable Aonda,2521,45.67,45.5,,,,Illaya Amberwind level 20; Coriella Calmbreeze level 10
 2521,93461,Welcome to Shen'dar Village,6,4,135,168,1.6,188,Constable Aonda,45.67,45.5,Constable Aonda,2521,45.67,45.5,,,,Rathiril Sunlance level 20; Coriella Calmbreeze level 10
 2521,93927,A Last Request,8,5,530,84,3.3,188,Peacekeeper Vaaniel,42.34,61.98,Constable Aonda,2521,45.67,45.5,[93926],,,
@@ -4583,7 +4583,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2548,94984,Tome of Twilight,44,39,3750,520,0.8,5338,Ashe Amberhall,66.75,81.1,Ashe Amberhall,2548,66.75,81.1,[94907],,,no location: Tome of Twilight
 2548,94670,Bloodmaster's Ring,41,36,4100,257,0.8,5264,Jezap Jinglesprocket,65.59,21.32,Jezap Jinglesprocket,2548,65.59,21.32,[94669],94739,,
 2548,95063,Bloodmaster's Ring,45,36,4850,278,1.3,4094,Jezap Jinglesprocket,65.59,21.32,Clugfist,2548,64.5,14.69,[94965],,,
-2548,95992,WANTED: Ghostmaw,42,38,4300,524,1.2,3930,WANTED!,59.46,47.02,Tan'jani,2548,58.13,45.32,,,,
+2548,95992,WANTED: Ghostmaw,42,38,4300,524,1.2,3919,WANTED!,59.46,47.02,Tan'jani,2548,58.13,45.32,,,,
 2548,94992,Rescue Roundup,38,36,2850,0,0.8,3658,Lost Horse,53.67,66.27,Benjy Wheeler,2548,54.89,73.0,[94618],,,
 2548,96067,Rock 'em and Sock 'em,40,36,2350,213,0.7,3586,Sleebo Fizzlespout,68.15,48.57,Sleebo Fizzlespout,2548,68.15,48.57,[96063],,,
 2548,96104,Song of the Strider,39,36,3000,470,1.0,3573,Neza Bloodsnout,60.46,47.86,Neza Bloodsnout,2548,60.46,47.86,[96103],96105,,
@@ -4612,15 +4612,15 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2548,94983,Twilight Mementos,42,38,3450,4000,5.0,1490,Sergeant Riftan,30.71,49.06,Sergeant Riftan,2548,30.71,49.06,[94890],94997,,no location: Twilight Bangle
 2548,96109,A Hunter's Quiver,40,36,3150,2880,4.1,1468,Neza Bloodsnout,60.46,47.86,Neza Bloodsnout,2548,60.46,47.86,[96108],,,
 2548,94924,Hunting the Hunters,39,36,3000,2952,4.2,1410,Watcher Cornelius,59.53,63.97,Watcher Cornelius,2548,59.53,63.97,,,,
+2548,95601,The Purple Ones,40,36,3150,3840,5.0,1391,Twilight Brute,47.95,48.02,Clubtoe,2548,49.95,46.99,[95417],,,
 2548,95613,Keeping the Light On,38,36,2150,2300,3.2,1391,Sister Rowland,61.82,83.08,Sister Rowland,2548,61.82,83.08,[95603],95615,,no location: Holy Candle
-2548,95601,The Purple Ones,40,36,3150,3840,5.0,1390,Twilight Brute,47.95,48.02,Clubtoe,2548,49.95,46.99,[95417],,,
 2548,95602,Sickening Lights,40,36,3150,0,2.3,1382,Clubtoe,49.95,46.99,Clubtoe,2548,49.95,46.99,[94727],,,
 2548,95792,Clear 'em Out,42,36,3450,3872,5.3,1377,Gelinda Coppergleam,30.21,69.07,Gelinda Coppergleam,2548,30.21,69.07,,,,
 2548,94843,From Seed to Sprout,38,36,2150,0,1.6,1366,Halligan Turner,41.18,62.92,Halligan Turner,2548,41.18,62.92,[94842],,,
 2548,94481,A Serving of Strength,38,36,2150,2024,3.1,1360,Gorg,58.58,44.61,Gorg,2548,58.58,44.61,[94480],,,
 2548,95988,Goes Down Smooth,38,36,2850,2964,4.4,1328,Innkeeper Zizplink,78.77,53.98,Innkeeper Zizplink,2548,78.77,53.98,[95961],95957,,no location: Fresh Chum; no location: Goblin Degreaser; no location: Expired Poison
 2548,95184,The Sharpest of Blades,38,36,2850,3680,5.0,1306,Ember Bladewhisper,66.15,79.62,Ember Bladewhisper,2548,66.15,79.62,[95156],,,no location: Solid Sharpening Stone
-2548,94617,Coyote Huntin',38,36,2850,482,2.6,1300,Benjy Wheeler,54.89,73.0,Benjy Wheeler,2548,54.89,73.0,[94615],,,
+2548,94617,Coyote Huntin',38,36,2850,482,2.6,1299,Benjy Wheeler,54.89,73.0,Benjy Wheeler,2548,54.89,73.0,[94615],,,
 2548,94889,Carving a Path,44,38,3750,6344,7.8,1296,Sergeant Riftan,30.71,49.06,Sergeant Riftan,2548,30.71,49.06,[94886],,,
 2548,94894,The Twilight Threat,45,38,4850,0,3.8,1286,Demar Brant,66.67,81.01,Highlord Bolvar Fordragon,1453,80.21,38.35,[94891],,,
 2548,96107,Feathers for Fletching,40,36,3150,2556,4.5,1264,Neza Bloodsnout,60.46,47.86,Neza Bloodsnout,2548,60.46,47.86,,96108,,
@@ -4632,36 +4632,36 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2548,96026,Step Two: More Rock,41,38,2450,4900,6.2,1185,Hamur,67.24,21.75,Hamur,2548,67.24,21.75,[95183],,,no location: Heavy Weightstone
 2548,94745,Carving a Path,44,38,3750,6344,8.5,1183,Da'grosh,33.47,37.93,Da'grosh,2548,33.47,37.93,[94744],,,
 2548,95163,Drive Them Back,40,38,3150,1860,4.3,1169,Na'zok,70.73,28.09,Na'zok,2548,70.73,28.09,,,,
-2548,94925,A Fur Trade,39,36,3000,3936,6.0,1163,Watcher Cornelius,59.53,63.97,Watcher Cornelius,2548,59.53,63.97,,94928,,
-2548,95119,Unfriendly Competition,43,38,3600,5220,7.6,1157,Wharfmaster Whizzbuzz,79.45,52.71,Wharfmaster Whizzbuzz,2548,79.45,52.71,,,,
+2548,94925,A Fur Trade,39,36,3000,3936,6.0,1164,Watcher Cornelius,59.53,63.97,Watcher Cornelius,2548,59.53,63.97,,94928,,
 2548,95288,Smuggler's Paradise,43,38,3600,4080,6.6,1156,Friz Frazzlespark,77.1,52.9,Friz Frazzlespark,2548,77.1,52.9,"[93976, 94928]",95293,,
-2548,95642,Abominable Magics,40,36,3150,6000,7.9,1153,Apprentice Claire,47.7,47.3,Apprentice Claire,2548,47.7,47.3,,,,
+2548,95119,Unfriendly Competition,43,38,3600,5220,7.6,1155,Wharfmaster Whizzbuzz,79.45,52.71,Wharfmaster Whizzbuzz,2548,79.45,52.71,,,,
+2548,95642,Abominable Magics,40,36,3150,6000,7.9,1154,Apprentice Claire,47.7,47.3,Apprentice Claire,2548,47.7,47.3,,,,
 2548,96108,Poison Tips,40,36,2350,1704,3.5,1152,Neza Bloodsnout,60.46,47.86,Neza Bloodsnout,2548,60.46,47.86,[96107],96109,,
 2548,95122,Unchecked Expansion,44,38,3750,4472,7.2,1144,Wharfmaster Whizzbuzz,79.45,52.71,Wharfmaster Whizzbuzz,2548,79.45,52.71,[95119],,,
 2548,94974,Key Ingredients,41,38,3300,7840,9.8,1137,Kreza Darkthorn,59.92,45.97,Kreza Darkthorn,2548,59.92,45.97,[94973],,,no location: Thick Leather; no location: Iron Bar
 2548,94981,Key Ingredients,41,38,3300,7840,9.8,1137,Alphonse Dumas,64.46,82.03,Alphonse Dumas,2548,64.46,82.03,[94980],,,no location: Thick Leather; no location: Iron Bar
 2548,94923,Hats Off,38,36,2150,0,1.9,1123,Robbie Holmsby,43.33,82.68,Robbie Holmsby,2548,43.33,82.68,,,,
 2548,94893,Delivering Closure,47,36,4200,0,3.8,1114,Demar Brant,66.67,81.01,Abigail Lawson,1453,50.12,51.55,[94892],,,
-2548,94614,Freshwater Fiends,38,36,2850,3768,6.0,1104,Benjy Wheeler,54.89,73.0,Benjy Wheeler,2548,54.89,73.0,,,,
+2548,94614,Freshwater Fiends,38,36,2850,3768,6.0,1105,Benjy Wheeler,54.89,73.0,Benjy Wheeler,2548,54.89,73.0,,,,
 2548,96015,A Miner Problem,43,38,3600,2610,5.7,1092,Sergeant Riftan,30.71,49.06,Sergeant Riftan,2548,30.71,49.06,[94886],,,
 2548,94829,What We Lost,40,36,2350,0,2.2,1076,Farmer Elbrim,52.79,42.35,Farmer Elbrim,2548,52.79,42.35,,94858,,
 2548,95425,Unworthy Champion,42,36,3450,524,3.7,1066,Clugfist,64.5,14.69,Clugfist,2548,64.5,14.69,[95420],,,
-2548,95121,A Taste of the Sea,40,36,3150,2658,5.5,1059,Fimbo Greasemitz,79.02,54.2,Fimbo Greasemitz,2548,79.02,54.2,,,,
 2548,95561,Apple of My Eye,38,36,1450,0,1.4,1056,Tessa Dawnbright,63.84,82.22,Tessa Dawnbright,2548,63.84,82.22,[94877],95913,,
 2548,94927,Dunston Checks Out,44,38,4650,0,4.4,1055,Dunston Willis,68.5,12.85,Watcher Cornelius,2548,59.53,63.97,[96126],,,
 2548,95118,Saltwater Savages,41,36,3300,3792,6.8,1046,Wharfmaster Whizzbuzz,79.45,52.71,Wharfmaster Whizzbuzz,2548,79.45,52.71,,,,
+2548,95121,A Taste of the Sea,40,36,3150,2658,5.6,1045,Fimbo Greasemitz,79.02,54.2,Fimbo Greasemitz,2548,79.02,54.2,,,,
 2548,95983,A Feast for Buzzards,38,36,710,0,0.7,1045,Picked Carcass,61.64,58.82,Watcher Cornelius,2548,59.53,63.97,,95984,,
 2548,95913,Fit for a Princess,38,36,2850,1380,4.1,1042,Tessa Dawnbright,63.84,82.22,Tessa Dawnbright,2548,63.84,82.22,[95561],95961,,
 2548,95951,Fetch 'n' Fletch,38,36,2850,9200,12.2,988,Tan'jani,58.13,45.32,Tan'jani,2548,58.13,45.32,,95955,,no location: Makeshift Stickin' Spear
 2548,95882,WANTED: Scoutmaster Vargas,43,38,4450,510,5.0,986,Wanted,59.6,47.0,Neza Bloodsnout,2548,60.46,47.86,,,,
 2548,95123,A Blast Ye Scurvy Dogs!,44,38,3750,0,3.8,984,Wharfmaster Whizzbuzz,79.45,52.71,Wharfmaster Whizzbuzz,2548,79.45,52.71,[95119],,,
-2548,94680,Twilight Missives,41,36,2450,1470,4.0,970,Tran'gul,59.51,43.96,Tran'gul,2548,59.51,43.96,[94483],,,
+2548,94680,Twilight Missives,41,36,2450,1470,4.1,967,Tran'gul,59.51,43.96,Tran'gul,2548,59.51,43.96,[94483],,,
 2548,95433,Death to the Executioner,46,36,5050,566,5.9,949,Crag'rog,27.32,36.98,Clugfist,2548,64.5,14.69,[95432],,,
 2548,95267,The Monster Surfaces,42,38,3450,524,4.3,934,Argo Brinewhistle,79.95,52.49,Argo Brinewhistle,2548,79.95,52.49,[95261],,,
-2548,94672,Encroaching Twilight,41,36,3300,5440,9.4,925,Tran'gul,59.51,43.96,Tran'gul,2548,59.51,43.96,[94483],,,
+2548,94672,Encroaching Twilight,41,36,3300,5440,9.5,922,Tran'gul,59.51,43.96,Tran'gul,2548,59.51,43.96,[94483],,,
 2548,95424,Might Makes Right,41,36,3300,3682,7.6,921,Clugfist,64.5,14.69,Clugfist,2548,64.5,14.69,[95420],,,
 2548,94961,Biting the Hand,40,36,2350,8520,12.2,888,Fuzzle,47.31,51.41,Fuzzle,2548,47.31,51.41,,94963,,
-2548,94678,Gnoll Infestation,38,36,2850,5608,9.8,861,Cedric Dalton,39.57,74.67,Cedric Dalton,2548,39.57,74.67,,,,
+2548,94678,Gnoll Infestation,38,36,2850,5608,9.8,862,Cedric Dalton,39.57,74.67,Cedric Dalton,2548,39.57,74.67,,,,
 2548,96063,Gaseous Gold,38,36,2850,0,3.4,840,Sleebo Fizzlespout,68.15,48.57,Sleebo Fizzlespout,2548,68.15,48.57,,96067,,
 2548,95066,The Rog'mar Situation,39,36,1500,0,1.8,835,Watcher Cornelius,59.53,63.97,Demar Brant,2548,66.67,81.01,"[95064, 95426]",,,
 2548,95064,Preventative Measures,39,36,3000,2952,7.3,811,Watcher Cornelius,59.53,63.97,Watcher Cornelius,2548,59.53,63.97,[94924],,,
@@ -4671,10 +4671,10 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2548,94842,Unsavory Plant Food,38,36,2850,5792,11.3,762,Halligan Turner,41.18,62.92,Halligan Turner,2548,41.18,62.92,,94843,,
 2548,94483,Show Them How It's Done,39,36,3000,3936,9.1,761,Krom'rosh,59.39,45.63,Krom'rosh,2548,59.39,45.63,"[93786, 93787]",,,
 2548,94881,Curious Trinkets,38,36,2850,12050,20.9,714,Ashe Amberhall,66.75,81.1,Ashe Amberhall,2548,66.75,81.1,,,,
-2548,93788,Borrowed Blades,38,36,2850,4820,10.8,711,Kreza Darkthorn,59.92,45.97,Kreza Darkthorn,2548,59.92,45.97,,,,
+2548,93788,Borrowed Blades,38,36,2850,4820,10.8,710,Kreza Darkthorn,59.92,45.97,Kreza Darkthorn,2548,59.92,45.97,,,,
 2548,94892,Dying Wish,47,36,4200,0,6.0,702,Marshal Ryan,26.15,40.8,Demar Brant,2548,66.67,81.01,[94887],94893,,
 2548,96084,Something's in the Water,40,36,3150,0,4.6,681,Sister Rowland,61.82,83.08,Sister Rowland,2548,61.82,83.08,[96083],96085,,
-2548,95912,WANTED: Blademaster Kaijo,42,38,4300,524,7.2,671,Wanted,65.9,81.11,Ember Bladewhisper,2548,66.15,79.62,,,,
+2548,95912,WANTED: Blademaster Kaijo,42,38,4300,524,7.2,670,Wanted,65.9,81.11,Ember Bladewhisper,2548,66.15,79.62,,,,
 2548,94997,Lingering Essence,42,38,3450,0,5.2,665,Sergeant Riftan,30.71,49.06,Ashe Amberhall,2548,66.75,81.1,[94983],94998,,
 2548,94669,Pay to Play,41,36,330,0,0.2,660,Jezap Jinglesprocket,65.59,21.32,Jezap Jinglesprocket,2548,65.59,21.32,[94668],94670,,
 2548,94556,Jom-jom's Escape,42,36,4300,0,6.5,659,Jom-jom,73.39,24.72,Clugfist,2548,64.5,14.69,,,,
@@ -4694,7 +4694,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2548,94679,Snargl's Snout,40,36,3150,504,6.4,569,Cedric Dalton,39.57,74.67,Cedric Dalton,2548,39.57,74.67,,,,
 2548,94480,A Gift From Our Enemies,36,36,280,0,0.3,560,Krom'rosh,59.39,45.63,Gorg,2548,58.58,44.61,[93787],94481,,
 2548,95426,Rog'mar Supplies,39,36,3000,0,5.4,553,Watcher Cornelius,59.53,63.97,Watcher Cornelius,2548,59.53,63.97,[94924],,,
-2548,95162,Paletusk Harvesting,41,38,3300,0,6.2,530,Na'zok,70.73,28.09,Na'zok,2548,70.73,28.09,,,,
+2548,95162,Paletusk Harvesting,41,38,3300,0,6.2,529,Na'zok,70.73,28.09,Na'zok,2548,70.73,28.09,,,,
 2548,96085,Upstream Contamination,42,36,4300,262,8.6,529,Sister Rowland,61.82,83.08,Sister Rowland,2548,61.82,83.08,[96084],,,
 2548,95975,Her World,41,36,3300,0,6.9,481,Gray Dawnbright,78.85,54.23,Tessa Dawnbright,2548,63.84,82.22,[95957],,,
 2548,94931,Stolen Saws,38,36,2850,0,6.3,449,Halligan Turner,41.18,62.92,Halligan Turner,2548,41.18,62.92,,,,
@@ -4741,8 +4741,8 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2652,99258,Mana Mania,43,35,4450,267,2.1,2282,Historian Biraxas,46.0,78.22,Historian Biraxas,2652,46.0,78.22,[99257],,,
 2652,93450,Phantasmal Problems,42,35,860,500,0.8,1700,Vindael,42.0,79.02,Vindael,2652,42.0,79.02,[93394],93546,,no location: Phantasmal Blade
 2652,93606,Not on Squealing Terms,45,35,3900,530,3.0,1492,Kog'thug the Brave,72.73,31.17,Quolga the Wise,2652,58.15,14.78,[93604],93609,,no location: Benevolent Bouquet
-2652,93362,What They've Done to My Peonies,43,35,3600,765,3.2,1354,Mithera,53.32,76.02,Mithera,2652,53.32,76.02,[93341],,,
-2652,96060,Tempered Expectations,42,35,3450,2096,4.4,1257,Vindael,42.0,79.02,Vindael,2652,42.0,79.02,[93546],,,
+2652,93362,What They've Done to My Peonies,43,35,3600,765,3.2,1355,Mithera,53.32,76.02,Mithera,2652,53.32,76.02,[93341],,,
+2652,96060,Tempered Expectations,42,35,3450,2096,4.4,1264,Vindael,42.0,79.02,Vindael,2652,42.0,79.02,[93546],,,
 2652,93546,Spectral Iron Ore,42,35,2550,0,2.2,1158,Vindael,42.0,79.02,Vindael,2652,42.0,79.02,[93450],96060,,
 2652,93016,A Brief History Lesson,43,35,360,306,0.7,951,Mordent Evenshade,35.17,46.61,Mordent Evenshade,2652,35.17,46.61,[96018],93394,,Mordent Evenshade level 60
 2652,93062,Bone Burying,42,35,3450,2000,6.7,815,Nerlokh,20.93,22.68,Nerlokh,2652,20.93,22.68,[93045],,,
@@ -4750,7 +4750,7 @@ zone,quest,name,level,req,xp,kill_xp,minutes,xp_per_min,giver,gx,gy,ender,ez,ex,
 2652,99257,A Heart of Crystal,43,35,3600,534,7.5,550,Historian Biraxas,46.0,78.22,Historian Biraxas,2652,46.0,78.22,[93394],99258,,
 2652,93604,Agamaggan's Blood,45,35,3900,412,7.9,543,Kog'thug the Brave,72.73,31.17,Kog'thug the Brave,2652,72.73,31.17,[93601],93606,,
 2652,93128,Khan Jehn,42,35,3450,262,7.3,512,Nerlokh,20.93,22.68,Uthek the Wise,1443,36.22,79.25,[93122],,,
-2652,93058,Saving Our Own,42,35,2550,1310,7.7,505,Nerlokh,20.93,22.68,Nerlokh,2652,20.93,22.68,[93045],,,
+2652,93058,Saving Our Own,42,35,2550,1310,7.6,505,Nerlokh,20.93,22.68,Nerlokh,2652,20.93,22.68,[93045],,,
 2652,93072,Long-Term Solutions,43,30,3600,1440,11.0,457,Hagiak,59.27,53.93,Hagiak,2652,59.27,53.93,[93066],,,
 2652,93341,Forlorn Gardens,43,35,1800,0,4.3,420,Mithera,53.32,76.02,Mithera,2652,53.32,76.02,[93394],,,
 2652,92914,Strange Pylons,43,35,3600,0,9.2,393,Shen'dralar Pylon,43.68,34.74,Mordent Evenshade,2652,35.17,46.61,,96010,,
