@@ -4,14 +4,14 @@ Forever client build 1.60.1.71619.
 
 - Equippable items: 13025 (by quality: {0: 439, 1: 1196, 2: 5125, 3: 3895, 4: 2346, 5: 14, 6: 10})
 - Item sets: 235
-- Items with a known source: 12175
-- Items with no known source yet: 850
+- Items with a known source: 12177
+- Items with no known source yet: 848
 - Items with a display id (3D model): 12617
 - New in Forever (not in the classic item list): 3781
 - Changed in Forever: 566
 - Gear the client lists without stats: 11129. Stats from wowsims: 5704; classic stats only: 737; left out (no source has it): 4688
-- Sources from wowsims (no other database lists one): 1963
-- Other items (consumables, trade goods, recipes, quest items...): 10215 (10178 with an icon)
+- Sources from wowsims (no other database lists one): 1874
+- Other items (consumables, trade goods, recipes, quest items...): 10221 (10183 with an icon)
 
 Dungeon journal:
 - JournalInstance: unavailable (HTTP Error 400: Bad Request)
@@ -56,4 +56,4 @@ Examples:
 - Icefury Wand (7514): sp_frost 0 here, 9 in wowsims
 - Phantom Blade (7961): dps 32.9 here, 32.5 in wowsims
 
-Sources: cmangos c68b2b7, AtlasLoot 8e99341, opendata 4f68475, wowsims 1f6f62f, Questie 406706f
+Sources: cmangos c68b2b7, AtlasLoot 8e99341, opendata 4f68475, wowsims 8987581, Questie 1212918
